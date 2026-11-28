@@ -892,7 +892,7 @@
     "name": "Tim Keenan III",
     "position": "DT",
     "team": "LV",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "13302": {
@@ -3601,7 +3601,7 @@
     "name": "Patrick Johnson",
     "position": "LB",
     "team": "LV",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "7373": {
@@ -6226,7 +6226,7 @@
     "name": "Jackson Powers-Johnson",
     "position": "OL",
     "team": "LV",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "12703": {
@@ -21171,7 +21171,7 @@
     "name": "Alijah Vera-Tucker",
     "position": "OL",
     "team": "NE",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "733": {
@@ -28598,7 +28598,7 @@
     "name": "Andrei Iosivas",
     "position": "WR",
     "team": "CIN",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "12177": {
@@ -29858,7 +29858,7 @@
     "name": "Bill Murray",
     "position": "DT",
     "team": "LAR",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "1173": {
@@ -29963,7 +29963,7 @@
     "name": "A.J. Brown",
     "position": "WR",
     "team": "NE",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "374": {
@@ -30040,7 +30040,7 @@
     "name": "T'Vondre Sweat",
     "position": "DL",
     "team": "NYJ",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "988": {
@@ -38166,7 +38166,7 @@
   "6268": {
     "name": "Matthew Wright",
     "position": "K",
-    "team": null,
+    "team": "TEN",
     "status": "Active",
     "active": true
   },
@@ -43031,7 +43031,7 @@
   "12997": {
     "name": "Wyatt Bowles",
     "position": "OL",
-    "team": null,
+    "team": "LAR",
     "status": "Active",
     "active": true
   },
@@ -43312,7 +43312,7 @@
     "name": "Ronnie Harrison Jr.",
     "position": "DB",
     "team": "MIA",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "3617": {
@@ -46112,7 +46112,7 @@
     "name": "Austen Pleasants",
     "position": "OL",
     "team": "SF",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "13486": {
@@ -57668,7 +57668,7 @@
   "13965": {
     "name": "Kenneth Harris",
     "position": "CB",
-    "team": "IND",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -58110,7 +58110,7 @@
     "name": "Raheim Sanders",
     "position": "RB",
     "team": "CLE",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "7420": {
@@ -71172,7 +71172,7 @@
     "name": "Cam Taylor-Britt",
     "position": "DB",
     "team": "IND",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "1988": {
@@ -71291,7 +71291,7 @@
     "name": "Benjamin Morrison",
     "position": "DB",
     "team": "TB",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "12803": {

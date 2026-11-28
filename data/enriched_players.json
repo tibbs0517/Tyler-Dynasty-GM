@@ -1658,7 +1658,7 @@
     "age": 23,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": "IR",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -3192,7 +3192,7 @@
     "age": 31,
     "years_exp": 8,
     "active": true,
-    "injury_status": null,
+    "injury_status": "Out",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -6689,7 +6689,7 @@
     "age": 28,
     "years_exp": 5,
     "active": true,
-    "injury_status": "IR",
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -11564,7 +11564,7 @@
     "age": 23,
     "years_exp": 2,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": "IR",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -30960,7 +30960,7 @@
     "age": 28,
     "years_exp": 5,
     "active": true,
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -39319,7 +39319,7 @@
     "age": 27,
     "years_exp": 5,
     "active": true,
-    "injury_status": "IR",
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -43128,7 +43128,7 @@
     "age": 26,
     "years_exp": 5,
     "active": true,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -44246,7 +44246,7 @@
     "age": 30,
     "years_exp": 7,
     "active": true,
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -51604,7 +51604,7 @@
     "age": 28,
     "years_exp": 4,
     "active": true,
-    "injury_status": "NA",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -53112,7 +53112,7 @@
     "age": 27,
     "years_exp": 3,
     "active": true,
-    "injury_status": "IR",
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -55452,7 +55452,7 @@
     "age": 29,
     "years_exp": 6,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": "IR",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -55647,7 +55647,7 @@
     "age": 29,
     "years_exp": 7,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": "IR",
     "bye_week": null,
     "rostered": true,
     "roster_id": 10
@@ -55790,7 +55790,7 @@
     "age": 25,
     "years_exp": 2,
     "active": true,
-    "injury_status": "IR",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -65865,7 +65865,7 @@
     "age": 23,
     "years_exp": 1,
     "active": true,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -68621,7 +68621,7 @@
     "age": 24,
     "years_exp": 2,
     "active": true,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -70879,8 +70879,8 @@
     "id": "6268",
     "name": "Matthew Wright",
     "position": "K",
-    "team": null,
-    "age": 29,
+    "team": "TEN",
+    "age": 30,
     "years_exp": 7,
     "active": true,
     "injury_status": null,
@@ -78345,7 +78345,7 @@
     "age": 25,
     "years_exp": 3,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": "IR",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -79914,7 +79914,7 @@
     "id": "12997",
     "name": "Wyatt Bowles",
     "position": "OL",
-    "team": null,
+    "team": "LAR",
     "age": 26,
     "years_exp": 1,
     "active": true,
@@ -80438,7 +80438,7 @@
     "age": 29,
     "years_exp": 8,
     "active": true,
-    "injury_status": "IR",
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -85638,7 +85638,7 @@
     "age": 29,
     "years_exp": 6,
     "active": true,
-    "injury_status": "IR",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -95583,7 +95583,7 @@
     "age": 27,
     "years_exp": 5,
     "active": true,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -97078,7 +97078,7 @@
     "age": 23,
     "years_exp": 1,
     "active": true,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "bye_week": null,
     "rostered": true,
     "roster_id": 2
@@ -104124,7 +104124,7 @@
     "age": 26,
     "years_exp": 3,
     "active": true,
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -107097,7 +107097,7 @@
     "id": "13965",
     "name": "Kenneth Harris",
     "position": "CB",
-    "team": "IND",
+    "team": null,
     "age": 24,
     "years_exp": 0,
     "active": true,
@@ -107920,7 +107920,7 @@
     "age": 24,
     "years_exp": 1,
     "active": true,
-    "injury_status": "IR",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -116929,7 +116929,7 @@
     "age": 30,
     "years_exp": 7,
     "active": true,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -132399,7 +132399,7 @@
     "age": 22,
     "years_exp": 1,
     "active": true,
-    "injury_status": "Questionable",
+    "injury_status": "IR",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -142045,7 +142045,7 @@
     "age": 34,
     "years_exp": 11,
     "active": true,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "bye_week": null,
     "rostered": true,
     "roster_id": 7
@@ -144489,7 +144489,7 @@
     "age": 28,
     "years_exp": 6,
     "active": true,
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
