@@ -65,6 +65,8 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
+    "last_message_id": "1432315497113743360",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -112,20 +114,18 @@
       "st_ff": 1.0
     },
     "season": "2026",
-    "sport": "nfl",
     "season_type": "regular",
     "shard": 470,
-    "last_message_id": "1432315497113743360",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "draft_id": "1326711861202161664",
     "last_message_time": 1795853134948,
     "last_pinned_message_id": null,
     "last_read_id": null,
+    "draft_id": "1326711861202161664",
     "previous_league_id": "1228352285197746179",
     "bracket_id": null,
     "bracket_overrides_id": null,
@@ -745,14 +745,14 @@
       },
       "starters": [
         "12522",
-        "12490",
+        "12491",
         "4866",
-        "1479",
+        "13346",
         "12526",
         "9997",
         "8130",
-        "0",
-        "7567",
+        "7543",
+        "13286",
         "11647"
       ],
       "taxi": null
@@ -30737,7 +30737,7 @@
     "7946": {
       "name": "Jack Stoll",
       "position": "TE",
-      "team": "SF",
+      "team": "LAR",
       "status": "Active",
       "active": true
     },
@@ -43555,7 +43555,7 @@
       "name": "Davis Allen",
       "position": "TE",
       "team": "LAR",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "6771": {
@@ -91718,7 +91718,7 @@
       "name": "Davis Allen",
       "position": "TE",
       "team": "LAR",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "id": "8560",
@@ -94881,7 +94881,7 @@
       "id": "7946",
       "name": "Jack Stoll",
       "position": "TE",
-      "team": "SF",
+      "team": "LAR",
       "status": "Active"
     },
     {
