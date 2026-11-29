@@ -116,7 +116,6 @@
       "st_ff": 1.0
     },
     "last_message_id": "1432677942965571584",
-    "draft_id": "1326711861202161664",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -125,6 +124,7 @@
     "last_message_text_map": null,
     "last_message_time": 1795939548773,
     "last_pinned_message_id": null,
+    "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
     "roster_positions": [
@@ -1055,7 +1055,7 @@
         "11632",
         "8131",
         "5967",
-        "12495",
+        "10219",
         "3294"
       ],
       "taxi": null
@@ -1292,7 +1292,7 @@
         "6794",
         "8112",
         "1466",
-        "6801",
+        "8210",
         "9753",
         "11559"
       ],
@@ -1364,7 +1364,7 @@
         "7569",
         "8146",
         "12519",
-        "11604",
+        "4993",
         "13345",
         "12527",
         "11566"

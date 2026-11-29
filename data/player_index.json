@@ -849,7 +849,7 @@
   "11439": {
     "name": "Jaleel McLaughlin",
     "position": "RB",
-    "team": "CLE",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -6113,7 +6113,7 @@
   "11311": {
     "name": "Jason Brownlee",
     "position": "WR",
-    "team": "TEN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -9760,7 +9760,7 @@
   "6768": {
     "name": "Tua Tagovailoa",
     "position": "QB",
-    "team": "ATL",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -24824,7 +24824,7 @@
   "11644": {
     "name": "Cody Schrader",
     "position": "RB",
-    "team": "DEN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -40973,7 +40973,7 @@
   "7039": {
     "name": "Cody White",
     "position": "WR",
-    "team": "LV",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -63471,7 +63471,7 @@
   "8510": {
     "name": "Russ Yeast",
     "position": "DB",
-    "team": "CIN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -73740,7 +73740,7 @@
   "11842": {
     "name": "Tatum Bethune",
     "position": "LB",
-    "team": "SF",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -77079,7 +77079,7 @@
   "5086": {
     "name": "Marquez Valdes-Scantling",
     "position": "WR",
-    "team": "PIT",
+    "team": null,
     "status": "Active",
     "active": true
   },

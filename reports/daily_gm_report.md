@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-11-29 14:57:17
+Generated: 2026-11-29 22:02:11
 
 ---
 

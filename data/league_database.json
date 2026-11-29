@@ -116,7 +116,6 @@
       "st_ff": 1.0
     },
     "last_message_id": "1432677942965571584",
-    "draft_id": "1326711861202161664",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -125,6 +124,7 @@
     "last_message_text_map": null,
     "last_message_time": 1795939548773,
     "last_pinned_message_id": null,
+    "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
     "roster_positions": [
@@ -1055,7 +1055,7 @@
         "11632",
         "8131",
         "5967",
-        "12495",
+        "10219",
         "3294"
       ],
       "taxi": null
@@ -1292,7 +1292,7 @@
         "6794",
         "8112",
         "1466",
-        "6801",
+        "8210",
         "9753",
         "11559"
       ],
@@ -1364,7 +1364,7 @@
         "7569",
         "8146",
         "12519",
-        "11604",
+        "4993",
         "13345",
         "12527",
         "11566"
@@ -2223,7 +2223,7 @@
     "11439": {
       "name": "Jaleel McLaughlin",
       "position": "RB",
-      "team": "CLE",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -7487,7 +7487,7 @@
     "11311": {
       "name": "Jason Brownlee",
       "position": "WR",
-      "team": "TEN",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -11134,7 +11134,7 @@
     "6768": {
       "name": "Tua Tagovailoa",
       "position": "QB",
-      "team": "ATL",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -26198,7 +26198,7 @@
     "11644": {
       "name": "Cody Schrader",
       "position": "RB",
-      "team": "DEN",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -42347,7 +42347,7 @@
     "7039": {
       "name": "Cody White",
       "position": "WR",
-      "team": "LV",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -64845,7 +64845,7 @@
     "8510": {
       "name": "Russ Yeast",
       "position": "DB",
-      "team": "CIN",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -75114,7 +75114,7 @@
     "11842": {
       "name": "Tatum Bethune",
       "position": "LB",
-      "team": "SF",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -78453,7 +78453,7 @@
     "5086": {
       "name": "Marquez Valdes-Scantling",
       "position": "WR",
-      "team": "PIT",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -90349,7 +90349,7 @@
       "id": "11644",
       "name": "Cody Schrader",
       "position": "RB",
-      "team": "DEN",
+      "team": null,
       "status": "Active"
     },
     {
@@ -90363,7 +90363,7 @@
       "id": "7039",
       "name": "Cody White",
       "position": "WR",
-      "team": "LV",
+      "team": null,
       "status": "Active"
     },
     {
@@ -95347,7 +95347,7 @@
       "id": "11439",
       "name": "Jaleel McLaughlin",
       "position": "RB",
-      "team": "CLE",
+      "team": null,
       "status": "Active"
     },
     {
@@ -95991,7 +95991,7 @@
       "id": "11311",
       "name": "Jason Brownlee",
       "position": "WR",
-      "team": "TEN",
+      "team": null,
       "status": "Active"
     },
     {
@@ -100261,7 +100261,7 @@
       "id": "5086",
       "name": "Marquez Valdes-Scantling",
       "position": "WR",
-      "team": "PIT",
+      "team": null,
       "status": "Active"
     },
     {
@@ -105532,7 +105532,7 @@
       "id": "6768",
       "name": "Tua Tagovailoa",
       "position": "QB",
-      "team": "ATL",
+      "team": null,
       "status": "Active"
     },
     {
