@@ -14462,13 +14462,6 @@
     "status": "Active"
   },
   {
-    "id": "13288",
-    "name": "Nicholas Singleton",
-    "position": "RB",
-    "team": "TEN",
-    "status": "Active"
-  },
-  {
     "id": "7308",
     "name": "Nick Bowers",
     "position": "TE",
@@ -16755,13 +16748,6 @@
     "name": "Shea Patterson",
     "position": "QB",
     "team": null,
-    "status": "Active"
-  },
-  {
-    "id": "12524",
-    "name": "Shedeur Sanders",
-    "position": "QB",
-    "team": "CLE",
     "status": "Active"
   },
   {

@@ -14,6 +14,20 @@
     "gm_score": 100
   },
   {
+    "id": "12524",
+    "name": "Shedeur Sanders",
+    "position": "QB",
+    "team": "CLE",
+    "age": 24,
+    "years_exp": 1,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": true,
+    "roster_id": 5,
+    "gm_score": 100
+  },
+  {
     "id": "13272",
     "name": "Carson Beck",
     "position": "QB",
@@ -1582,6 +1596,20 @@
     "gm_score": 90
   },
   {
+    "id": "13288",
+    "name": "Nicholas Singleton",
+    "position": "RB",
+    "team": "TEN",
+    "age": 22,
+    "years_exp": 0,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": true,
+    "roster_id": 5,
+    "gm_score": 90
+  },
+  {
     "id": "13305",
     "name": "Mike Washington Jr.",
     "position": "RB",
@@ -2679,20 +2707,6 @@
     "position": "QB",
     "team": null,
     "age": 26,
-    "years_exp": 1,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": false,
-    "roster_id": null,
-    "gm_score": 80
-  },
-  {
-    "id": "12524",
-    "name": "Shedeur Sanders",
-    "position": "QB",
-    "team": "CLE",
-    "age": 24,
     "years_exp": 1,
     "active": true,
     "injury_status": null,
@@ -14678,20 +14692,6 @@
     "team": null,
     "age": 23,
     "years_exp": 1,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": false,
-    "roster_id": null,
-    "gm_score": 70
-  },
-  {
-    "id": "13288",
-    "name": "Nicholas Singleton",
-    "position": "RB",
-    "team": "TEN",
-    "age": 22,
-    "years_exp": 0,
     "active": true,
     "injury_status": null,
     "bye_week": null,
