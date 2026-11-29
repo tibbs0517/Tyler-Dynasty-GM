@@ -65,10 +65,6 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
-    "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
-    "shard": 470,
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -115,18 +111,25 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 470,
+    "sport": "nfl",
     "last_message_id": "1432516235865624576",
     "last_author_avatar": "644359a5592533b5a1571ff2beb6e938",
     "last_author_display_name": "HebrewsHeroes",
     "last_author_id": "434689597088198656",
-    "draft_id": "1326711861202161664",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
     "last_message_time": 1795900994799,
+    "draft_id": "1326711861202161664",
     "last_pinned_message_id": null,
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -151,9 +154,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -948,7 +948,9 @@
       ],
       "reserve": [
         "11638",
-        "12508"
+        "12508",
+        "7002",
+        "9756"
       ],
       "roster_id": 5,
       "settings": {
@@ -18263,7 +18265,7 @@
     "13744": {
       "name": "Cameron Ross",
       "position": "WR",
-      "team": null,
+      "team": "KC",
       "status": "Active",
       "active": true
     },
@@ -89540,7 +89542,7 @@
       "id": "13744",
       "name": "Cameron Ross",
       "position": "WR",
-      "team": null,
+      "team": "KC",
       "status": "Active"
     },
     {
