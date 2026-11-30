@@ -17732,19 +17732,6 @@
     "roster_id": null
   },
   {
-    "id": "12473",
-    "name": "Mitchell Evans",
-    "position": "TE",
-    "team": "CAR",
-    "age": 23,
-    "years_exp": 1,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": false,
-    "roster_id": null
-  },
-  {
     "id": "6894",
     "name": "Mitchell Wilcox",
     "position": "TE",

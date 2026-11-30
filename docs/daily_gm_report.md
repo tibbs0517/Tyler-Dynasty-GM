@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-11-30 03:54:29
+Generated: 2026-11-30 14:50:50
 
 ---
 
@@ -9,14 +9,14 @@ Generated: 2026-11-30 03:54:29
 League: The Fantasy Football League
 Season: 2026
 Teams: 10
-Available Players: 2800
+Available Players: 2799
 
 ---
 
 ## League Activity
 
 Trades: 0
-Waiver Claims: 9
+Waiver Claims: 10
 Free Agent Moves: 4
 
 ---
@@ -37,6 +37,7 @@ No trades.
 
 ## Top Waiver Claims
 
+- Mitchell Evans → HebrewsHeroes
 - Nicholas Singleton → tylergratz
 - Shedeur Sanders → tylergratz
 - DJ Uiagalelei → tylerhjensen
@@ -63,8 +64,8 @@ No trades.
 
 ## Most Active Managers
 
+- HebrewsHeroes: 6 moves
 - tylergratz: 5 moves
-- HebrewsHeroes: 5 moves
 - tylerhjensen: 2 moves
 - jmikolay: 1 moves
 
