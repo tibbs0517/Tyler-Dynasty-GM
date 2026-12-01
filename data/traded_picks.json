@@ -175,6 +175,20 @@
     "previous_owner_id": 4
   },
   {
+    "round": 1,
+    "season": "2027",
+    "roster_id": 7,
+    "owner_id": 2,
+    "previous_owner_id": 7
+  },
+  {
+    "round": 2,
+    "season": "2027",
+    "roster_id": 7,
+    "owner_id": 2,
+    "previous_owner_id": 7
+  },
+  {
     "round": 3,
     "season": "2027",
     "roster_id": 7,

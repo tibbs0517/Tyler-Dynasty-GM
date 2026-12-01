@@ -113,23 +113,20 @@
     },
     "season": "2026",
     "season_type": "regular",
-    "sport": "nfl",
     "shard": 470,
-    "last_message_id": "1433108918925545472",
-    "last_author_avatar": "e3ce63b9b89745fd3909185246f956a2",
-    "last_author_display_name": "tylergratz",
-    "last_author_id": "472427763857354752",
-    "draft_id": "1326711861202161664",
+    "sport": "nfl",
+    "last_message_id": "1433349487572553728",
+    "last_author_avatar": "644359a5592533b5a1571ff2beb6e938",
+    "last_author_display_name": "HebrewsHeroes",
+    "last_author_id": "434689597088198656",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796042301453,
+    "last_message_time": 1796099657484,
     "last_pinned_message_id": null,
+    "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -154,6 +151,9 @@
       "BN",
       "BN"
     ],
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -701,7 +701,6 @@
       "players": [
         "11647",
         "12483",
-        "12490",
         "12491",
         "12522",
         "12526",
@@ -1080,6 +1079,7 @@
         "11583",
         "12473",
         "12487",
+        "12490",
         "12492",
         "13289",
         "13296",
@@ -1099,7 +1099,6 @@
         "8183",
         "9221",
         "9484",
-        "9504",
         "9511"
       ],
       "reserve": [
@@ -2224,7 +2223,7 @@
     "11439": {
       "name": "Jaleel McLaughlin",
       "position": "RB",
-      "team": null,
+      "team": "LAC",
       "status": "Active",
       "active": true
     },
@@ -9847,7 +9846,7 @@
     "5870": {
       "name": "Daniel Jones",
       "position": "QB",
-      "team": null,
+      "team": "ATL",
       "status": "Active",
       "active": true
     },
@@ -10044,7 +10043,7 @@
       "name": "Devin White",
       "position": "LB",
       "team": "DET",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "3568": {
@@ -23519,7 +23518,7 @@
       "name": "Thomas Incoom",
       "position": "LB",
       "team": "CAR",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "6889": {
@@ -33220,7 +33219,7 @@
     "10217": {
       "name": "Clayton Tune",
       "position": "QB",
-      "team": null,
+      "team": "BUF",
       "status": "Active",
       "active": true
     },
@@ -36622,7 +36621,7 @@
     "6920": {
       "name": "Isaiah Hodgins",
       "position": "WR",
-      "team": null,
+      "team": "PIT",
       "status": "Active",
       "active": true
     },
@@ -39849,7 +39848,7 @@
     "8322": {
       "name": "Jesse Luketa",
       "position": "LB",
-      "team": null,
+      "team": "HOU",
       "status": "Active",
       "active": true
     },
@@ -40466,7 +40465,7 @@
       "name": "Christian Rozeboom",
       "position": "LB",
       "team": "TB",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "1192": {
@@ -42348,7 +42347,7 @@
     "7039": {
       "name": "Cody White",
       "position": "WR",
-      "team": null,
+      "team": "MIN",
       "status": "Active",
       "active": true
     },
@@ -52099,8 +52098,8 @@
     "8129": {
       "name": "Dameon Pierce",
       "position": "RB",
-      "team": null,
-      "status": "Inactive",
+      "team": "CHI",
+      "status": "Active",
       "active": true
     },
     "8434": {
@@ -54031,7 +54030,7 @@
     "12795": {
       "name": "Jake Majors",
       "position": "OL",
-      "team": null,
+      "team": "PHI",
       "status": "Active",
       "active": true
     },
@@ -59043,7 +59042,7 @@
     "13965": {
       "name": "Kenneth Harris",
       "position": "CB",
-      "team": null,
+      "team": "IND",
       "status": "Active",
       "active": true
     },
@@ -62445,7 +62444,7 @@
     "11251": {
       "name": "Shaka Heyward",
       "position": "LB",
-      "team": null,
+      "team": "NE",
       "status": "Active",
       "active": true
     },
@@ -68535,7 +68534,7 @@
     "7050": {
       "name": "Josiah Deguara",
       "position": "TE",
-      "team": null,
+      "team": "SF",
       "status": "Active",
       "active": true
     },
@@ -75115,7 +75114,7 @@
     "11842": {
       "name": "Tatum Bethune",
       "position": "LB",
-      "team": null,
+      "team": "TEN",
       "status": "Active",
       "active": true
     },
@@ -78216,8 +78215,8 @@
     "8506": {
       "name": "Nazeeh Johnson",
       "position": "DB",
-      "team": null,
-      "status": "Inactive",
+      "team": "TEN",
+      "status": "Active",
       "active": true
     },
     "5236": {
@@ -83131,7 +83130,7 @@
       "name": "Delarrin Turner-Yell",
       "position": "DB",
       "team": "ATL",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "13097": {
@@ -85958,7 +85957,7 @@
     "13035": {
       "name": "Amari Kight",
       "position": "OT",
-      "team": null,
+      "team": "LV",
       "status": "Active",
       "active": true
     },
@@ -90259,7 +90258,7 @@
       "id": "10217",
       "name": "Clayton Tune",
       "position": "QB",
-      "team": null,
+      "team": "BUF",
       "status": "Active"
     },
     {
@@ -90364,7 +90363,7 @@
       "id": "7039",
       "name": "Cody White",
       "position": "WR",
-      "team": null,
+      "team": "MIN",
       "status": "Active"
     },
     {
@@ -91071,8 +91070,8 @@
       "id": "8129",
       "name": "Dameon Pierce",
       "position": "RB",
-      "team": null,
-      "status": "Inactive"
+      "team": "CHI",
+      "status": "Active"
     },
     {
       "id": "13440",
@@ -91267,7 +91266,7 @@
       "id": "5870",
       "name": "Daniel Jones",
       "position": "QB",
-      "team": null,
+      "team": "ATL",
       "status": "Active"
     },
     {
@@ -94487,7 +94486,7 @@
       "id": "6920",
       "name": "Isaiah Hodgins",
       "position": "WR",
-      "team": null,
+      "team": "PIT",
       "status": "Active"
     },
     {
@@ -95348,7 +95347,7 @@
       "id": "11439",
       "name": "Jaleel McLaughlin",
       "position": "RB",
-      "team": null,
+      "team": "LAC",
       "status": "Active"
     },
     {
@@ -97686,7 +97685,7 @@
       "id": "7050",
       "name": "Josiah Deguara",
       "position": "TE",
-      "team": null,
+      "team": "SF",
       "status": "Active"
     },
     {
@@ -98205,6 +98204,13 @@
       "name": "Kayron Lynch-Adams",
       "position": "RB",
       "team": null,
+      "status": "Active"
+    },
+    {
+      "id": "9504",
+      "name": "Kayshon Boutte",
+      "position": "WR",
+      "team": "HOU",
       "status": "Active"
     },
     {

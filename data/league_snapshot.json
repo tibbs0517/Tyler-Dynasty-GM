@@ -113,23 +113,20 @@
     },
     "season": "2026",
     "season_type": "regular",
-    "sport": "nfl",
     "shard": 470,
-    "last_message_id": "1433108918925545472",
-    "last_author_avatar": "e3ce63b9b89745fd3909185246f956a2",
-    "last_author_display_name": "tylergratz",
-    "last_author_id": "472427763857354752",
-    "draft_id": "1326711861202161664",
+    "sport": "nfl",
+    "last_message_id": "1433349487572553728",
+    "last_author_avatar": "644359a5592533b5a1571ff2beb6e938",
+    "last_author_display_name": "HebrewsHeroes",
+    "last_author_id": "434689597088198656",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796042301453,
+    "last_message_time": 1796099657484,
     "last_pinned_message_id": null,
+    "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -154,6 +151,9 @@
       "BN",
       "BN"
     ],
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -701,7 +701,6 @@
       "players": [
         "11647",
         "12483",
-        "12490",
         "12491",
         "12522",
         "12526",
@@ -1080,6 +1079,7 @@
         "11583",
         "12473",
         "12487",
+        "12490",
         "12492",
         "13289",
         "13296",
@@ -1099,7 +1099,6 @@
         "8183",
         "9221",
         "9484",
-        "9504",
         "9511"
       ],
       "reserve": [
@@ -1550,6 +1549,20 @@
       "previous_owner_id": 4
     },
     {
+      "round": 1,
+      "season": "2027",
+      "roster_id": 7,
+      "owner_id": 2,
+      "previous_owner_id": 7
+    },
+    {
+      "round": 2,
+      "season": "2027",
+      "roster_id": 7,
+      "owner_id": 2,
+      "previous_owner_id": 7
+    },
+    {
       "round": 3,
       "season": "2027",
       "roster_id": 7,
@@ -1686,10 +1699,10 @@
     }
   ],
   "nfl_state": {
-    "week": 12,
-    "season_type": "regular",
+    "week": 13,
+    "leg": 13,
     "season": "2026",
-    "leg": 12,
+    "season_type": "regular",
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",

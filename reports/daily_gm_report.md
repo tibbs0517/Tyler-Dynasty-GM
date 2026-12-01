@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-11-30 14:50:50
+Generated: 2026-12-01 05:26:07
 
 ---
 
@@ -9,15 +9,15 @@ Generated: 2026-11-30 14:50:50
 League: The Fantasy Football League
 Season: 2026
 Teams: 10
-Available Players: 2799
+Available Players: 2800
 
 ---
 
 ## League Activity
 
-Trades: 0
+Trades: 1
 Waiver Claims: 10
-Free Agent Moves: 4
+Free Agent Moves: 5
 
 ---
 
@@ -31,7 +31,7 @@ Players on Roster: 26
 
 ## Recent Trades
 
-No trades.
+- jaredgratz ↔ HebrewsHeroes
 
 ---
 
@@ -51,6 +51,8 @@ No trades.
 
 ## Recently Dropped Players
 
+- Kayshon Boutte
+- Bhayshul Tuten
 - Jalon Daniels
 - Eli Raridon
 - Tommy DeVito
@@ -64,9 +66,10 @@ No trades.
 
 ## Most Active Managers
 
-- HebrewsHeroes: 6 moves
+- HebrewsHeroes: 8 moves
 - tylergratz: 5 moves
 - tylerhjensen: 2 moves
+- jaredgratz: 1 moves
 - jmikolay: 1 moves
 
 ---

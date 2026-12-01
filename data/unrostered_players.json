@@ -3279,7 +3279,7 @@
     "id": "10217",
     "name": "Clayton Tune",
     "position": "QB",
-    "team": null,
+    "team": "BUF",
     "status": "Active"
   },
   {
@@ -3384,7 +3384,7 @@
     "id": "7039",
     "name": "Cody White",
     "position": "WR",
-    "team": null,
+    "team": "MIN",
     "status": "Active"
   },
   {
@@ -4091,8 +4091,8 @@
     "id": "8129",
     "name": "Dameon Pierce",
     "position": "RB",
-    "team": null,
-    "status": "Inactive"
+    "team": "CHI",
+    "status": "Active"
   },
   {
     "id": "13440",
@@ -4287,7 +4287,7 @@
     "id": "5870",
     "name": "Daniel Jones",
     "position": "QB",
-    "team": null,
+    "team": "ATL",
     "status": "Active"
   },
   {
@@ -7507,7 +7507,7 @@
     "id": "6920",
     "name": "Isaiah Hodgins",
     "position": "WR",
-    "team": null,
+    "team": "PIT",
     "status": "Active"
   },
   {
@@ -8368,7 +8368,7 @@
     "id": "11439",
     "name": "Jaleel McLaughlin",
     "position": "RB",
-    "team": null,
+    "team": "LAC",
     "status": "Active"
   },
   {
@@ -10706,7 +10706,7 @@
     "id": "7050",
     "name": "Josiah Deguara",
     "position": "TE",
-    "team": null,
+    "team": "SF",
     "status": "Active"
   },
   {
@@ -11225,6 +11225,13 @@
     "name": "Kayron Lynch-Adams",
     "position": "RB",
     "team": null,
+    "status": "Active"
+  },
+  {
+    "id": "9504",
+    "name": "Kayshon Boutte",
+    "position": "WR",
+    "team": "HOU",
     "status": "Active"
   },
   {
