@@ -38,7 +38,7 @@
     "id": "6828",
     "name": "AJ Dillon",
     "position": "RB",
-    "team": null,
+    "team": "PHI",
     "status": "Active"
   },
   {
@@ -592,13 +592,6 @@
     "name": "Andre Roberts",
     "position": "WR",
     "team": null,
-    "status": "Active"
-  },
-  {
-    "id": "10226",
-    "name": "Andrei Iosivas",
-    "position": "WR",
-    "team": "CIN",
     "status": "Active"
   },
   {
@@ -2282,6 +2275,13 @@
     "status": "Active"
   },
   {
+    "id": "13270",
+    "name": "CJ Daniels",
+    "position": "WR",
+    "team": "LAR",
+    "status": "Active"
+  },
+  {
     "id": "12984",
     "name": "CJ Dippre",
     "position": "TE",
@@ -3769,7 +3769,7 @@
     "id": "6659",
     "name": "Craig Reynolds",
     "position": "RB",
-    "team": null,
+    "team": "TB",
     "status": "Active"
   },
   {
@@ -4378,7 +4378,7 @@
     "id": "4718",
     "name": "Dare Ogunbowale",
     "position": "RB",
-    "team": null,
+    "team": "HOU",
     "status": "Active"
   },
   {
@@ -4555,6 +4555,13 @@
     "position": "RB",
     "team": null,
     "status": "Injured Reserve"
+  },
+  {
+    "id": "2505",
+    "name": "Darren Waller",
+    "position": "TE",
+    "team": "CAR",
+    "status": "Active"
   },
   {
     "id": "4676",
@@ -4826,7 +4833,7 @@
     "id": "11964",
     "name": "Dayton Wade",
     "position": "WR",
-    "team": null,
+    "team": "MIN",
     "status": "Active"
   },
   {
@@ -5072,6 +5079,13 @@
     "name": "DeeJay Dallas",
     "position": "RB",
     "team": "MIN",
+    "status": "Active"
+  },
+  {
+    "id": "13333",
+    "name": "Deion Burks",
+    "position": "WR",
+    "team": "IND",
     "status": "Active"
   },
   {
@@ -5379,7 +5393,7 @@
     "id": "6847",
     "name": "Devin Duvernay",
     "position": "WR",
-    "team": "ARI",
+    "team": null,
     "status": "Active"
   },
   {
@@ -6251,13 +6265,6 @@
     "status": "Active"
   },
   {
-    "id": "13421",
-    "name": "Eli Raridon",
-    "position": "TE",
-    "team": "NE",
-    "status": "Active"
-  },
-  {
     "id": "7935",
     "name": "Eli Stove",
     "position": "WR",
@@ -6795,6 +6802,13 @@
     "position": "TE",
     "team": null,
     "status": "Active"
+  },
+  {
+    "id": "6011",
+    "name": "Gardner Minshew II",
+    "position": "QB",
+    "team": "ARI",
+    "status": "Inactive"
   },
   {
     "id": "11528",
@@ -8488,7 +8502,7 @@
     "name": "Jalen Royals",
     "position": "WR",
     "team": "KC",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "11158",
@@ -9159,7 +9173,7 @@
     "id": "12457",
     "name": "Jaydon Blue",
     "position": "RB",
-    "team": "PHI",
+    "team": null,
     "status": "Active"
   },
   {
@@ -9460,7 +9474,7 @@
     "id": "7599",
     "name": "Jermar Jefferson",
     "position": "RB",
-    "team": null,
+    "team": "ARI",
     "status": "Active"
   },
   {
@@ -9614,6 +9628,13 @@
     "id": "12834",
     "name": "Jimmy Bell",
     "position": "TE",
+    "team": null,
+    "status": "Active"
+  },
+  {
+    "id": "1837",
+    "name": "Jimmy Garoppolo",
+    "position": "QB",
     "team": null,
     "status": "Active"
   },
@@ -10888,8 +10909,8 @@
     "id": "9489",
     "name": "Justin Shorter",
     "position": "WR",
-    "team": null,
-    "status": "Inactive"
+    "team": "PHI",
+    "status": "Active"
   },
   {
     "id": "2886",
@@ -10945,6 +10966,13 @@
     "name": "Juwan Green",
     "position": "WR",
     "team": null,
+    "status": "Active"
+  },
+  {
+    "id": "7002",
+    "name": "Juwan Johnson",
+    "position": "TE",
+    "team": "NO",
     "status": "Active"
   },
   {
@@ -11291,6 +11319,13 @@
     "status": "Active"
   },
   {
+    "id": "9511",
+    "name": "Keaton Mitchell",
+    "position": "RB",
+    "team": "LAC",
+    "status": "Active"
+  },
+  {
     "id": "11648",
     "name": "Kedon Slovis",
     "position": "QB",
@@ -11623,7 +11658,7 @@
     "id": "7597",
     "name": "Kenny Yeboah",
     "position": "TE",
-    "team": "ARI",
+    "team": null,
     "status": "Active"
   },
   {
@@ -12065,6 +12100,13 @@
     "name": "Kyle Markway",
     "position": "TE",
     "team": null,
+    "status": "Active"
+  },
+  {
+    "id": "12494",
+    "name": "Kyle McCord",
+    "position": "QB",
+    "team": "MIA",
     "status": "Active"
   },
   {
@@ -13296,7 +13338,7 @@
     "id": "5086",
     "name": "Marquez Valdes-Scantling",
     "position": "WR",
-    "team": null,
+    "team": "DAL",
     "status": "Active"
   },
   {
@@ -14140,6 +14182,13 @@
     "status": "Active"
   },
   {
+    "id": "12473",
+    "name": "Mitchell Evans",
+    "position": "TE",
+    "team": "CAR",
+    "status": "Active"
+  },
+  {
     "id": "4727",
     "name": "Mitchell Paige",
     "position": "WR",
@@ -14563,7 +14612,7 @@
     "id": "4464",
     "name": "Nick Mullens",
     "position": "QB",
-    "team": "JAX",
+    "team": "SEA",
     "status": "Active"
   },
   {
@@ -16352,13 +16401,6 @@
     "status": "Active"
   },
   {
-    "id": "13322",
-    "name": "Sam Roush",
-    "position": "TE",
-    "team": "CHI",
-    "status": "Active"
-  },
-  {
     "id": "11957",
     "name": "Sam Schnee",
     "position": "WR",
@@ -16761,7 +16803,7 @@
     "id": "11257",
     "name": "Shedrick Jackson",
     "position": "WR",
-    "team": "ARI",
+    "team": null,
     "status": "Active"
   },
   {
@@ -16849,13 +16891,6 @@
     "status": "Active"
   },
   {
-    "id": "11729",
-    "name": "Sione Vaki",
-    "position": "RB",
-    "team": "DET",
-    "status": "Active"
-  },
-  {
     "id": "8206",
     "name": "Skylar Thompson",
     "position": "QB",
@@ -16923,13 +16958,6 @@
     "name": "Spencer Brown",
     "position": "RB",
     "team": null,
-    "status": "Active"
-  },
-  {
-    "id": "11562",
-    "name": "Spencer Rattler",
-    "position": "QB",
-    "team": "NO",
     "status": "Active"
   },
   {
@@ -18473,13 +18501,6 @@
     "status": "Inactive"
   },
   {
-    "id": "8135",
-    "name": "Treylon Burks",
-    "position": "WR",
-    "team": "WAS",
-    "status": "Active"
-  },
-  {
     "id": "12320",
     "name": "Treyton Pickering",
     "position": "TE",
@@ -18963,13 +18984,6 @@
     "status": "Active"
   },
   {
-    "id": "11655",
-    "name": "Tyrone Tracy Jr.",
-    "position": "RB",
-    "team": "NYG",
-    "status": "Inactive"
-  },
-  {
     "id": "8656",
     "name": "Tyshaun James",
     "position": "WR",
@@ -19215,13 +19229,6 @@
     "status": "Active"
   },
   {
-    "id": "11577",
-    "name": "Will Shipley",
-    "position": "RB",
-    "team": "PHI",
-    "status": "Active"
-  },
-  {
     "id": "3157",
     "name": "William Fuller",
     "position": "WR",
@@ -19317,7 +19324,7 @@
     "name": "Xavier Legette",
     "position": "WR",
     "team": "CAR",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "13916",

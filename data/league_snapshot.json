@@ -56,20 +56,15 @@
       "trade_review_days": 0,
       "bench_lock": 0,
       "offseason_adds": 1,
-      "leg": 12,
+      "leg": 13,
       "daily_waivers_base": 4,
       "reserve_slots": 4,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 1
+      "daily_waivers_last_ran": 2
     },
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
-    "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
-    "shard": 470,
-    "last_message_id": "1433657358168383488",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -116,16 +111,21 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "last_author_avatar": "e3ce63b9b89745fd3909185246f956a2",
-    "last_author_display_name": "tylergratz",
-    "last_author_id": "472427763857354752",
-    "last_author_is_bot": false,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
+    "shard": 470,
+    "last_message_id": "1433887136498618368",
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796173059555,
+    "last_message_time": 1796227842977,
     "last_pinned_message_id": null,
-    "last_read_id": null,
     "draft_id": "1326711861202161664",
+    "last_read_id": null,
     "previous_league_id": "1228352285197746179",
     "bracket_id": null,
     "bracket_overrides_id": null,
@@ -638,6 +638,7 @@
         "12634",
         "13311",
         "13317",
+        "13322",
         "13330",
         "2449",
         "3214",
@@ -670,7 +671,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 5,
-        "waiver_position": 4,
+        "waiver_position": 7,
         "wins": 6
       },
       "starters": [
@@ -739,7 +740,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 55,
-        "waiver_position": 5,
+        "waiver_position": 4,
         "wins": 5
       },
       "starters": [
@@ -777,7 +778,6 @@
         "11834",
         "12474",
         "12481",
-        "12494",
         "12506",
         "12512",
         "12773",
@@ -799,7 +799,6 @@
       "reserve": [
         "13276",
         "5927",
-        "8110",
         "8161"
       ],
       "roster_id": 3,
@@ -814,7 +813,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 44,
-        "waiver_position": 8,
+        "waiver_position": 5,
         "wins": 4
       },
       "starters": [
@@ -933,16 +932,15 @@
         "13285",
         "13288",
         "13305",
-        "13333",
         "3163",
         "4217",
         "4983",
         "5844",
         "5849",
-        "7002",
         "7049",
         "7525",
         "7571",
+        "8135",
         "8138",
         "9501",
         "9756"
@@ -950,8 +948,7 @@
       "reserve": [
         "11610",
         "11638",
-        "12508",
-        "7002"
+        "12508"
       ],
       "roster_id": 5,
       "settings": {
@@ -965,7 +962,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 7
       },
       "starters": [
@@ -1000,11 +997,11 @@
         "10219",
         "10232",
         "11565",
+        "11577",
         "11632",
         "12495",
         "12509",
         "12540",
-        "13270",
         "13414",
         "13424",
         "2133",
@@ -1041,7 +1038,7 @@
         "ppts_decimal": 46,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 24,
+        "waiver_budget_used": 30,
         "waiver_position": 6,
         "wins": 10
       },
@@ -1077,7 +1074,8 @@
         "10236",
         "11564",
         "11583",
-        "12473",
+        "11655",
+        "11729",
         "12487",
         "12490",
         "12492",
@@ -1086,7 +1084,7 @@
         "13301",
         "13394",
         "13413",
-        "2505",
+        "13421",
         "4199",
         "5846",
         "5995",
@@ -1098,14 +1096,13 @@
         "8155",
         "8183",
         "9221",
-        "9484",
-        "9511"
+        "9484"
       ],
       "reserve": [
         "11564",
         "11583",
         "12487",
-        "8183"
+        "13301"
       ],
       "roster_id": 7,
       "settings": {
@@ -1129,7 +1126,7 @@
         "7547",
         "7564",
         "13394",
-        "9484",
+        "10236",
         "5846",
         "12490",
         "7527"
@@ -1200,16 +1197,16 @@
         "wins": 3
       },
       "starters": [
-        "1373",
+        "4943",
         "7588",
         "5892",
         "8148",
         "12514",
         "5872",
-        "12518",
         "9480",
+        "8132",
         "7611",
-        "13269"
+        "0"
       ],
       "taxi": null
     },
@@ -1235,18 +1232,18 @@
       "owner_id": "326192785587699712",
       "player_map": null,
       "players": [
+        "10226",
         "11559",
+        "11562",
         "11575",
         "11576",
         "12489",
         "12493",
         "13275",
         "1466",
-        "1837",
         "4881",
         "4972",
         "5022",
-        "6011",
         "6783",
         "6786",
         "6794",
@@ -1265,8 +1262,8 @@
       "reserve": [
         "12489",
         "4881",
-        "6011",
-        "8126"
+        "8126",
+        "9508"
       ],
       "roster_id": 9,
       "settings": {
@@ -1279,20 +1276,20 @@
         "ppts_decimal": 72,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 81,
-        "waiver_position": 7,
+        "waiver_budget_used": 92,
+        "waiver_position": 9,
         "wins": 6
       },
       "starters": [
         "7523",
-        "6813",
-        "11576",
+        "8151",
+        "9753",
         "6786",
         "6794",
         "8112",
         "1466",
         "8210",
-        "9753",
+        "6783",
         "11559"
       ],
       "taxi": null
@@ -1705,7 +1702,7 @@
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
-    "display_week": 12,
+    "display_week": 13,
     "league_create_season": "2027",
     "season_has_scores": true
   }
