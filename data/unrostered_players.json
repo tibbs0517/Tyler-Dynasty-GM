@@ -38,7 +38,7 @@
     "id": "6828",
     "name": "AJ Dillon",
     "position": "RB",
-    "team": "CAR",
+    "team": null,
     "status": "Active"
   },
   {
@@ -101,6 +101,13 @@
     "id": "4384",
     "name": "Aaron Peck",
     "position": "TE",
+    "team": null,
+    "status": "Active"
+  },
+  {
+    "id": "96",
+    "name": "Aaron Rodgers",
+    "position": "QB",
     "team": null,
     "status": "Active"
   },
@@ -3370,7 +3377,7 @@
     "id": "11644",
     "name": "Cody Schrader",
     "position": "RB",
-    "team": null,
+    "team": "DEN",
     "status": "Active"
   },
   {
@@ -5624,7 +5631,7 @@
     "id": "13621",
     "name": "Dillon Bell",
     "position": "WR",
-    "team": "MIN",
+    "team": "CLE",
     "status": "Active"
   },
   {
@@ -5961,7 +5968,7 @@
     "name": "Drew Lock",
     "position": "QB",
     "team": "SEA",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "4396",
@@ -8746,7 +8753,7 @@
     "id": "6957",
     "name": "James Proche II",
     "position": "WR",
-    "team": null,
+    "team": "TEN",
     "status": "Active"
   },
   {
@@ -11252,7 +11259,7 @@
     "id": "12971",
     "name": "Ke'Shawn Williams",
     "position": "WR",
-    "team": "CIN",
+    "team": "ARI",
     "status": "Active"
   },
   {
@@ -12190,7 +12197,7 @@
     "id": "12699",
     "name": "LaJohntay Wester",
     "position": "WR",
-    "team": null,
+    "team": "NYG",
     "status": "Active"
   },
   {

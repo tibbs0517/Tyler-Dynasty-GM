@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-12-01 05:26:07
+Generated: 2026-12-02 01:01:30
 
 ---
 
@@ -9,7 +9,7 @@ Generated: 2026-12-01 05:26:07
 League: The Fantasy Football League
 Season: 2026
 Teams: 10
-Available Players: 2800
+Available Players: 2801
 
 ---
 
@@ -17,7 +17,7 @@ Available Players: 2800
 
 Trades: 1
 Waiver Claims: 10
-Free Agent Moves: 5
+Free Agent Moves: 6
 
 ---
 
@@ -51,6 +51,7 @@ Players on Roster: 26
 
 ## Recently Dropped Players
 
+- Aaron Rodgers
 - Kayshon Boutte
 - Bhayshul Tuten
 - Jalon Daniels
@@ -69,6 +70,7 @@ Players on Roster: 26
 - HebrewsHeroes: 8 moves
 - tylergratz: 5 moves
 - tylerhjensen: 2 moves
+- HoNeYmOOnBaBy: 1 moves
 - jaredgratz: 1 moves
 - jmikolay: 1 moves
 
