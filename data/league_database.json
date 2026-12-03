@@ -60,11 +60,15 @@
       "daily_waivers_base": 4,
       "reserve_slots": 4,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 2
+      "daily_waivers_last_ran": 3
     },
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
+    "shard": 470,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -111,21 +115,17 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
-    "shard": 470,
-    "last_message_id": "1433887136498618368",
-    "last_author_avatar": null,
-    "last_author_display_name": "sys",
-    "last_author_id": "166666666666666666",
-    "last_author_is_bot": true,
+    "last_message_id": "1434276682809737216",
+    "last_author_avatar": "644359a5592533b5a1571ff2beb6e938",
+    "last_author_display_name": "HebrewsHeroes",
+    "last_author_id": "434689597088198656",
+    "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796227842977,
+    "last_message_time": 1796320718055,
     "last_pinned_message_id": null,
-    "draft_id": "1326711861202161664",
     "last_read_id": null,
+    "draft_id": "1326711861202161664",
     "previous_league_id": "1228352285197746179",
     "bracket_id": null,
     "bracket_overrides_id": null,
@@ -671,7 +671,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 5,
-        "waiver_position": 7,
+        "waiver_position": 6,
         "wins": 6
       },
       "starters": [
@@ -818,14 +818,14 @@
       },
       "starters": [
         "4984",
-        "12481",
-        "9224",
+        "11586",
+        "12512",
         "9488",
         "2216",
         "11637",
         "12506",
-        "12512",
-        "11586",
+        "12474",
+        "9224",
         "4892"
       ],
       "taxi": null
@@ -901,10 +901,10 @@
         "10229",
         "11646",
         "12501",
-        "12517",
-        "11625",
+        "12498",
+        "13294",
         "11783",
-        "12545"
+        "11557"
       ],
       "taxi": null
     },
@@ -962,7 +962,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 8,
+        "waiver_position": 7,
         "wins": 7
       },
       "starters": [
@@ -1000,7 +1000,6 @@
         "11577",
         "11632",
         "12495",
-        "12509",
         "12540",
         "13414",
         "13424",
@@ -1019,6 +1018,7 @@
         "8144",
         "8150",
         "9225",
+        "9506",
         "9509"
       ],
       "reserve": [
@@ -1038,8 +1038,8 @@
         "ppts_decimal": 46,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 30,
-        "waiver_position": 6,
+        "waiver_budget_used": 35,
+        "waiver_position": 10,
         "wins": 10
       },
       "starters": [
@@ -1051,7 +1051,7 @@
         "11632",
         "8131",
         "5967",
-        "10219",
+        "12495",
         "3294"
       ],
       "taxi": null
@@ -1116,7 +1116,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 75,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 9
       },
       "starters": [
@@ -1277,7 +1277,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 92,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 6
       },
       "starters": [
@@ -1335,7 +1335,9 @@
         "9758"
       ],
       "reserve": [
+        "11604",
         "11618",
+        "4017",
         "5859"
       ],
       "roster_id": 10,
@@ -7161,7 +7163,7 @@
     "12155": {
       "name": "Nate Lynn",
       "position": "DL",
-      "team": null,
+      "team": "NYJ",
       "status": "Active",
       "active": true
     },
@@ -20224,7 +20226,7 @@
       "name": "Tyler Shough",
       "position": "QB",
       "team": "NO",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "2006": {
@@ -26579,7 +26581,7 @@
     "5048": {
       "name": "Isaac Yiadom",
       "position": "CB",
-      "team": null,
+      "team": "CHI",
       "status": "Active",
       "active": true
     },
@@ -29428,7 +29430,7 @@
     "5057": {
       "name": "Tyquan Lewis",
       "position": "DE",
-      "team": null,
+      "team": "DET",
       "status": "Active",
       "active": true
     },
@@ -37597,7 +37599,7 @@
     "12125": {
       "name": "Mark Perry",
       "position": "DB",
-      "team": null,
+      "team": "SEA",
       "status": "Active",
       "active": true
     },
@@ -39390,7 +39392,7 @@
       "name": "Jalen Davis",
       "position": "CB",
       "team": "CIN",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "7901": {
@@ -41384,7 +41386,7 @@
     "13923": {
       "name": "Joshua Pitsenberger",
       "position": "RB",
-      "team": "HOU",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -42112,7 +42114,7 @@
     "12457": {
       "name": "Jaydon Blue",
       "position": "RB",
-      "team": null,
+      "team": "PHI",
       "status": "Active",
       "active": true
     },
@@ -62643,7 +62645,7 @@
     "10908": {
       "name": "BJ Ojulari",
       "position": "DE",
-      "team": null,
+      "team": "MIA",
       "status": "Active",
       "active": true
     },
@@ -69524,8 +69526,8 @@
     "11851": {
       "name": "Carter Bradley",
       "position": "QB",
-      "team": null,
-      "status": "Inactive",
+      "team": "JAX",
+      "status": "Active",
       "active": true
     },
     "8837": {
@@ -74900,7 +74902,7 @@
     "8901": {
       "name": "Ja'Marcus Ingram",
       "position": "CB",
-      "team": null,
+      "team": "HOU",
       "status": "Active",
       "active": true
     },
@@ -84658,7 +84660,7 @@
     "6806": {
       "name": "J.K. Dobbins",
       "position": "RB",
-      "team": "DEN",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -84915,7 +84917,7 @@
       "active": false
     },
     "6828": {
-      "name": "AJ Dillon",
+      "name": "A.J. Dillon",
       "position": "RB",
       "team": "PHI",
       "status": "Active",
@@ -85275,7 +85277,7 @@
       "name": "Chris Stoll",
       "position": "LS",
       "team": "SEA",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "2517": {
@@ -86548,7 +86550,7 @@
     "8397": {
       "name": "Juanyeh Thomas",
       "position": "DB",
-      "team": null,
+      "team": "DAL",
       "status": "Active",
       "active": true
     },
@@ -86975,6 +86977,13 @@
   },
   "unrostered_players": [
     {
+      "id": "6828",
+      "name": "A.J. Dillon",
+      "position": "RB",
+      "team": "PHI",
+      "status": "Active"
+    },
+    {
       "id": "830",
       "name": "A.J. Green",
       "position": "WR",
@@ -87007,13 +87016,6 @@
       "name": "A.T. Perry",
       "position": "WR",
       "team": null,
-      "status": "Active"
-    },
-    {
-      "id": "6828",
-      "name": "AJ Dillon",
-      "position": "RB",
-      "team": "PHI",
       "status": "Active"
     },
     {
@@ -89659,8 +89661,8 @@
       "id": "11851",
       "name": "Carter Bradley",
       "position": "QB",
-      "team": null,
-      "status": "Inactive"
+      "team": "JAX",
+      "status": "Active"
     },
     {
       "id": "13122",
@@ -96148,7 +96150,7 @@
       "id": "12457",
       "name": "Jaydon Blue",
       "position": "RB",
-      "team": null,
+      "team": "PHI",
       "status": "Active"
     },
     {
@@ -97695,7 +97697,7 @@
       "id": "13923",
       "name": "Joshua Pitsenberger",
       "position": "RB",
-      "team": "HOU",
+      "team": null,
       "status": "Active"
     },
     {
@@ -103558,13 +103560,6 @@
       "status": "Active"
     },
     {
-      "id": "9506",
-      "name": "Sean Tucker",
-      "position": "RB",
-      "team": "TB",
-      "status": "Active"
-    },
-    {
       "id": "4475",
       "name": "Sefo Liufau",
       "position": "QB",
@@ -105214,6 +105209,13 @@
       "name": "Tre Watson",
       "position": "TE",
       "team": "MIA",
+      "status": "Active"
+    },
+    {
+      "id": "12509",
+      "name": "Tre' Harris",
+      "position": "WR",
+      "team": "LAC",
       "status": "Active"
     },
     {

@@ -50,7 +50,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 5,
-      "waiver_position": 7,
+      "waiver_position": 6,
       "wins": 6
     },
     "starters": [
@@ -197,14 +197,14 @@
     },
     "starters": [
       "4984",
-      "12481",
-      "9224",
+      "11586",
+      "12512",
       "9488",
       "2216",
       "11637",
       "12506",
-      "12512",
-      "11586",
+      "12474",
+      "9224",
       "4892"
     ],
     "taxi": null
@@ -280,10 +280,10 @@
       "10229",
       "11646",
       "12501",
-      "12517",
-      "11625",
+      "12498",
+      "13294",
       "11783",
-      "12545"
+      "11557"
     ],
     "taxi": null
   },
@@ -341,7 +341,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 8,
+      "waiver_position": 7,
       "wins": 7
     },
     "starters": [
@@ -379,7 +379,6 @@
       "11577",
       "11632",
       "12495",
-      "12509",
       "12540",
       "13414",
       "13424",
@@ -398,6 +397,7 @@
       "8144",
       "8150",
       "9225",
+      "9506",
       "9509"
     ],
     "reserve": [
@@ -417,8 +417,8 @@
       "ppts_decimal": 46,
       "ties": 0,
       "total_moves": 0,
-      "waiver_budget_used": 30,
-      "waiver_position": 6,
+      "waiver_budget_used": 35,
+      "waiver_position": 10,
       "wins": 10
     },
     "starters": [
@@ -430,7 +430,7 @@
       "11632",
       "8131",
       "5967",
-      "10219",
+      "12495",
       "3294"
     ],
     "taxi": null
@@ -495,7 +495,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 75,
-      "waiver_position": 10,
+      "waiver_position": 9,
       "wins": 9
     },
     "starters": [
@@ -656,7 +656,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 92,
-      "waiver_position": 9,
+      "waiver_position": 8,
       "wins": 6
     },
     "starters": [
@@ -714,7 +714,9 @@
       "9758"
     ],
     "reserve": [
+      "11604",
       "11618",
+      "4017",
       "5859"
     ],
     "roster_id": 10,

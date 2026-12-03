@@ -1,5 +1,12 @@
 [
   {
+    "id": "6828",
+    "name": "A.J. Dillon",
+    "position": "RB",
+    "team": "PHI",
+    "status": "Active"
+  },
+  {
     "id": "830",
     "name": "A.J. Green",
     "position": "WR",
@@ -32,13 +39,6 @@
     "name": "A.T. Perry",
     "position": "WR",
     "team": null,
-    "status": "Active"
-  },
-  {
-    "id": "6828",
-    "name": "AJ Dillon",
-    "position": "RB",
-    "team": "PHI",
     "status": "Active"
   },
   {
@@ -2684,8 +2684,8 @@
     "id": "11851",
     "name": "Carter Bradley",
     "position": "QB",
-    "team": null,
-    "status": "Inactive"
+    "team": "JAX",
+    "status": "Active"
   },
   {
     "id": "13122",
@@ -9173,7 +9173,7 @@
     "id": "12457",
     "name": "Jaydon Blue",
     "position": "RB",
-    "team": null,
+    "team": "PHI",
     "status": "Active"
   },
   {
@@ -10720,7 +10720,7 @@
     "id": "13923",
     "name": "Joshua Pitsenberger",
     "position": "RB",
-    "team": "HOU",
+    "team": null,
     "status": "Active"
   },
   {
@@ -16583,13 +16583,6 @@
     "status": "Active"
   },
   {
-    "id": "9506",
-    "name": "Sean Tucker",
-    "position": "RB",
-    "team": "TB",
-    "status": "Active"
-  },
-  {
     "id": "4475",
     "name": "Sefo Liufau",
     "position": "QB",
@@ -18239,6 +18232,13 @@
     "name": "Tre Watson",
     "position": "TE",
     "team": "MIA",
+    "status": "Active"
+  },
+  {
+    "id": "12509",
+    "name": "Tre' Harris",
+    "position": "WR",
+    "team": "LAC",
     "status": "Active"
   },
   {

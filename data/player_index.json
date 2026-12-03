@@ -5791,7 +5791,7 @@
   "12155": {
     "name": "Nate Lynn",
     "position": "DL",
-    "team": null,
+    "team": "NYJ",
     "status": "Active",
     "active": true
   },
@@ -18854,7 +18854,7 @@
     "name": "Tyler Shough",
     "position": "QB",
     "team": "NO",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "2006": {
@@ -25209,7 +25209,7 @@
   "5048": {
     "name": "Isaac Yiadom",
     "position": "CB",
-    "team": null,
+    "team": "CHI",
     "status": "Active",
     "active": true
   },
@@ -28058,7 +28058,7 @@
   "5057": {
     "name": "Tyquan Lewis",
     "position": "DE",
-    "team": null,
+    "team": "DET",
     "status": "Active",
     "active": true
   },
@@ -36227,7 +36227,7 @@
   "12125": {
     "name": "Mark Perry",
     "position": "DB",
-    "team": null,
+    "team": "SEA",
     "status": "Active",
     "active": true
   },
@@ -38020,7 +38020,7 @@
     "name": "Jalen Davis",
     "position": "CB",
     "team": "CIN",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "7901": {
@@ -40014,7 +40014,7 @@
   "13923": {
     "name": "Joshua Pitsenberger",
     "position": "RB",
-    "team": "HOU",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -40742,7 +40742,7 @@
   "12457": {
     "name": "Jaydon Blue",
     "position": "RB",
-    "team": null,
+    "team": "PHI",
     "status": "Active",
     "active": true
   },
@@ -61273,7 +61273,7 @@
   "10908": {
     "name": "BJ Ojulari",
     "position": "DE",
-    "team": null,
+    "team": "MIA",
     "status": "Active",
     "active": true
   },
@@ -68154,8 +68154,8 @@
   "11851": {
     "name": "Carter Bradley",
     "position": "QB",
-    "team": null,
-    "status": "Inactive",
+    "team": "JAX",
+    "status": "Active",
     "active": true
   },
   "8837": {
@@ -73530,7 +73530,7 @@
   "8901": {
     "name": "Ja'Marcus Ingram",
     "position": "CB",
-    "team": null,
+    "team": "HOU",
     "status": "Active",
     "active": true
   },
@@ -83288,7 +83288,7 @@
   "6806": {
     "name": "J.K. Dobbins",
     "position": "RB",
-    "team": "DEN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -83545,7 +83545,7 @@
     "active": false
   },
   "6828": {
-    "name": "AJ Dillon",
+    "name": "A.J. Dillon",
     "position": "RB",
     "team": "PHI",
     "status": "Active",
@@ -83905,7 +83905,7 @@
     "name": "Chris Stoll",
     "position": "LS",
     "team": "SEA",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "2517": {
@@ -85178,7 +85178,7 @@
   "8397": {
     "name": "Juanyeh Thomas",
     "position": "DB",
-    "team": null,
+    "team": "DAL",
     "status": "Active",
     "active": true
   },
