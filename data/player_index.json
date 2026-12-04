@@ -7583,8 +7583,8 @@
   "11007": {
     "name": "Bryce Baringer",
     "position": "P",
-    "team": null,
-    "status": "Inactive",
+    "team": "NYG",
+    "status": "Active",
     "active": true
   },
   "11571": {
@@ -28058,7 +28058,7 @@
   "5057": {
     "name": "Tyquan Lewis",
     "position": "DE",
-    "team": "DET",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -41766,7 +41766,7 @@
     "position": "ILB",
     "team": null,
     "status": "Inactive",
-    "active": true
+    "active": false
   },
   "12914": {
     "name": "Aydan White",
@@ -69519,7 +69519,7 @@
   "12709": {
     "name": "Myles Hinton",
     "position": "OT",
-    "team": "CIN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -78220,7 +78220,7 @@
   "11065": {
     "name": "Adrian Martinez",
     "position": "QB",
-    "team": "SEA",
+    "team": null,
     "status": "Active",
     "active": true
   },
