@@ -60,15 +60,14 @@
       "daily_waivers_base": 4,
       "reserve_slots": 4,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 3
+      "daily_waivers_last_ran": 4
     },
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
-    "shard": 470,
-    "season": "2026",
-    "season_type": "regular",
     "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -115,23 +114,19 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1434276682809737216",
-    "last_author_avatar": "644359a5592533b5a1571ff2beb6e938",
-    "last_author_display_name": "HebrewsHeroes",
-    "last_author_id": "434689597088198656",
-    "last_author_is_bot": false,
+    "shard": 470,
+    "last_message_id": "1434489716278845440",
+    "draft_id": "1326711861202161664",
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796320718055,
+    "last_message_time": 1796371509192,
     "last_pinned_message_id": null,
     "last_read_id": null,
-    "draft_id": "1326711861202161664",
     "previous_league_id": "1228352285197746179",
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -156,6 +151,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "users": [
@@ -679,11 +679,11 @@
         "4034",
         "7594",
         "8137",
-        "9487",
+        "11620",
         "2449",
         "3214",
         "8228",
-        "11620",
+        "8408",
         "11563"
       ],
       "taxi": null
@@ -744,16 +744,16 @@
         "wins": 5
       },
       "starters": [
-        "12522",
+        "6804",
         "12491",
         "4866",
-        "12483",
+        "8167",
         "12526",
-        "9997",
+        "13346",
         "8130",
         "7543",
         "13286",
-        "11647"
+        "12522"
       ],
       "taxi": null
     },
@@ -1039,7 +1039,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 35,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 10
       },
       "starters": [
@@ -1079,7 +1079,7 @@
         "12487",
         "12490",
         "12492",
-        "13289",
+        "13282",
         "13296",
         "13301",
         "13394",
@@ -1100,7 +1100,7 @@
       ],
       "reserve": [
         "11564",
-        "11583",
+        "11655",
         "12487",
         "13301"
       ],
@@ -1116,7 +1116,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 75,
-        "waiver_position": 9,
+        "waiver_position": 10,
         "wins": 9
       },
       "starters": [
@@ -1126,10 +1126,10 @@
         "7547",
         "7564",
         "13394",
-        "10236",
+        "9484",
         "5846",
-        "12490",
-        "7527"
+        "13296",
+        "8183"
       ],
       "taxi": null
     },
@@ -1206,7 +1206,7 @@
         "9480",
         "8132",
         "7611",
-        "0"
+        "5947"
       ],
       "taxi": null
     },
@@ -1289,7 +1289,7 @@
         "8112",
         "1466",
         "8210",
-        "6783",
+        "6801",
         "11559"
       ],
       "taxi": null
@@ -92920,6 +92920,13 @@
       "status": "Active"
     },
     {
+      "id": "13289",
+      "name": "Drew Allar",
+      "position": "QB",
+      "team": "PIT",
+      "status": "Active"
+    },
+    {
       "id": "6371",
       "name": "Drew Anderson",
       "position": "QB",
@@ -94870,13 +94877,6 @@
       "name": "Jack Doyle",
       "position": "TE",
       "team": "IND",
-      "status": "Active"
-    },
-    {
-      "id": "13282",
-      "name": "Jack Endries",
-      "position": "TE",
-      "team": "CIN",
       "status": "Active"
     },
     {

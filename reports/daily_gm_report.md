@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-12-03 23:28:03
+Generated: 2026-12-04 12:42:24
 
 ---
 
@@ -16,7 +16,7 @@ Available Players: 2802
 ## League Activity
 
 Trades: 0
-Waiver Claims: 1
+Waiver Claims: 2
 Free Agent Moves: 2
 
 ---
@@ -37,12 +37,14 @@ No trades.
 
 ## Top Waiver Claims
 
+- Jack Endries → HebrewsHeroes
 - Sean Tucker → SammyA
 
 ---
 
 ## Recently Dropped Players
 
+- Drew Allar
 - Tre' Harris
 - Kyle McCord
 - Juwan Johnson
@@ -51,6 +53,7 @@ No trades.
 
 ## Most Active Managers
 
+- HebrewsHeroes: 1 moves
 - SammyA: 1 moves
 - tylerhjensen: 1 moves
 - tylergratz: 1 moves

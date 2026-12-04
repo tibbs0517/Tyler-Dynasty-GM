@@ -5943,6 +5943,13 @@
     "status": "Active"
   },
   {
+    "id": "13289",
+    "name": "Drew Allar",
+    "position": "QB",
+    "team": "PIT",
+    "status": "Active"
+  },
+  {
     "id": "6371",
     "name": "Drew Anderson",
     "position": "QB",
@@ -7893,13 +7900,6 @@
     "name": "Jack Doyle",
     "position": "TE",
     "team": "IND",
-    "status": "Active"
-  },
-  {
-    "id": "13282",
-    "name": "Jack Endries",
-    "position": "TE",
-    "team": "CIN",
     "status": "Active"
   },
   {
