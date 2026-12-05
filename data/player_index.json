@@ -248,7 +248,7 @@
     "name": "Jake Hummel",
     "position": "LB",
     "team": "HOU",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "13221": {
@@ -18308,7 +18308,7 @@
     "name": "Jalen McMillan",
     "position": "WR",
     "team": "TB",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "8392": {
@@ -33644,7 +33644,7 @@
   "13928": {
     "name": "Geno VanDeMark",
     "position": "OL",
-    "team": "NYG",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -44046,7 +44046,7 @@
   "8569": {
     "name": "Arron Mosby",
     "position": "LB",
-    "team": "GB",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -60329,7 +60329,7 @@
     "name": "Romeo Doubs",
     "position": "WR",
     "team": "NE",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "8123": {

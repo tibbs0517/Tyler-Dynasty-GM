@@ -63,8 +63,8 @@
       "daily_waivers_last_ran": 5
     },
     "avatar": null,
-    "company_id": null,
     "league_id": "1326711861197938688",
+    "company_id": null,
     "shard": 470,
     "season": "2026",
     "season_type": "regular",
@@ -127,6 +127,8 @@
     "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
+    "bracket_id": null,
+    "bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -152,8 +154,6 @@
       "BN"
     ],
     "group_id": null,
-    "bracket_id": null,
-    "bracket_overrides_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -798,6 +798,7 @@
         "9502"
       ],
       "reserve": [
+        "12481",
         "13276",
         "5927",
         "8161"
@@ -1048,7 +1049,7 @@
         "8150",
         "9509",
         "8144",
-        "5045",
+        "4039",
         "11632",
         "8131",
         "5967",
@@ -1129,7 +1130,7 @@
         "13394",
         "9484",
         "5846",
-        "13296",
+        "10236",
         "8183"
       ],
       "taxi": null
@@ -1203,8 +1204,8 @@
         "5892",
         "8148",
         "12514",
-        "5872",
-        "9480",
+        "4037",
+        "0",
         "8132",
         "7611",
         "5947"
@@ -1621,7 +1622,7 @@
       "name": "Jake Hummel",
       "position": "LB",
       "team": "HOU",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "13221": {
@@ -19681,7 +19682,7 @@
       "name": "Jalen McMillan",
       "position": "WR",
       "team": "TB",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "8392": {
@@ -35017,7 +35018,7 @@
     "13928": {
       "name": "Geno VanDeMark",
       "position": "OL",
-      "team": "NYG",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -45419,7 +45420,7 @@
     "8569": {
       "name": "Arron Mosby",
       "position": "LB",
-      "team": "GB",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -61702,7 +61703,7 @@
       "name": "Romeo Doubs",
       "position": "WR",
       "team": "NE",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "8123": {

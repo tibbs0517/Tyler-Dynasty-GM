@@ -62,8 +62,8 @@
     "daily_waivers_last_ran": 5
   },
   "avatar": null,
-  "company_id": null,
   "league_id": "1326711861197938688",
+  "company_id": null,
   "shard": 470,
   "season": "2026",
   "season_type": "regular",
@@ -126,6 +126,8 @@
   "draft_id": "1326711861202161664",
   "last_read_id": null,
   "previous_league_id": "1228352285197746179",
+  "bracket_id": null,
+  "bracket_overrides_id": null,
   "roster_positions": [
     "QB",
     "RB",
@@ -151,8 +153,6 @@
     "BN"
   ],
   "group_id": null,
-  "bracket_id": null,
-  "bracket_overrides_id": null,
   "loser_bracket_id": null,
   "loser_bracket_overrides_id": null,
   "total_rosters": 10
