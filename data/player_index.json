@@ -8690,7 +8690,7 @@
     "name": "Patrick Mekari",
     "position": "OL",
     "team": "JAX",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "4625": {
@@ -8871,7 +8871,7 @@
   "7816": {
     "name": "Jason Pinnock",
     "position": "CB",
-    "team": null,
+    "team": "GB",
     "status": "Active",
     "active": true
   },
@@ -52699,7 +52699,7 @@
     "name": "Jarrian Jones",
     "position": "DB",
     "team": "JAX",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "2120": {
@@ -64018,7 +64018,7 @@
     "name": "Caleb Ransaw",
     "position": "DB",
     "team": "JAX",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "1499": {
@@ -65971,7 +65971,7 @@
     "name": "Walker Little",
     "position": "T",
     "team": "JAX",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "12029": {
@@ -69519,7 +69519,7 @@
   "12709": {
     "name": "Myles Hinton",
     "position": "OT",
-    "team": null,
+    "team": "CIN",
     "status": "Active",
     "active": true
   },
