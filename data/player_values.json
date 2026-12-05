@@ -784,20 +784,6 @@
     "gm_score": 93
   },
   {
-    "id": "12540",
-    "name": "Chimere Dike",
-    "position": "WR",
-    "team": "TEN",
-    "age": 24,
-    "years_exp": 1,
-    "active": true,
-    "injury_status": "Out",
-    "bye_week": null,
-    "rostered": true,
-    "roster_id": 6,
-    "gm_score": 93
-  },
-  {
     "id": "10213",
     "name": "Tre Tucker",
     "position": "WR",
@@ -2279,6 +2265,20 @@
     "bye_week": null,
     "rostered": false,
     "roster_id": null,
+    "gm_score": 80
+  },
+  {
+    "id": "829",
+    "name": "Andy Dalton",
+    "position": "QB",
+    "team": "ATL",
+    "age": 39,
+    "years_exp": 15,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": true,
+    "roster_id": 9,
     "gm_score": 80
   },
   {
@@ -9324,6 +9324,20 @@
     "gm_score": 73
   },
   {
+    "id": "12540",
+    "name": "Chimere Dike",
+    "position": "WR",
+    "team": "TEN",
+    "age": 24,
+    "years_exp": 1,
+    "active": true,
+    "injury_status": "Out",
+    "bye_week": null,
+    "rostered": false,
+    "roster_id": null,
+    "gm_score": 73
+  },
+  {
     "id": "7056",
     "name": "Darrell Stewart",
     "position": "WR",
@@ -10427,6 +10441,20 @@
     "bye_week": null,
     "rostered": false,
     "roster_id": null,
+    "gm_score": 73
+  },
+  {
+    "id": "4039",
+    "name": "Cooper Kupp",
+    "position": "WR",
+    "team": "SEA",
+    "age": 33,
+    "years_exp": 9,
+    "active": true,
+    "injury_status": "Questionable",
+    "bye_week": null,
+    "rostered": true,
+    "roster_id": 6,
     "gm_score": 73
   },
   {
@@ -15022,6 +15050,20 @@
     "gm_score": 70
   },
   {
+    "id": "5001",
+    "name": "Dalton Schultz",
+    "position": "TE",
+    "team": "HOU",
+    "age": 30,
+    "years_exp": 8,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": true,
+    "roster_id": 1,
+    "gm_score": 70
+  },
+  {
     "id": "11643",
     "name": "Jaylen Wright",
     "position": "RB",
@@ -15985,20 +16027,6 @@
     "bye_week": null,
     "rostered": false,
     "roster_id": null,
-    "gm_score": 65
-  },
-  {
-    "id": "7561",
-    "name": "Elijah Mitchell",
-    "position": "RB",
-    "team": null,
-    "age": 28,
-    "years_exp": 5,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": true,
-    "roster_id": 9,
     "gm_score": 65
   },
   {
@@ -24002,20 +24030,6 @@
     "team": null,
     "age": null,
     "years_exp": 4,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": false,
-    "roster_id": null,
-    "gm_score": 60
-  },
-  {
-    "id": "829",
-    "name": "Andy Dalton",
-    "position": "QB",
-    "team": "ATL",
-    "age": 39,
-    "years_exp": 15,
     "active": true,
     "injury_status": null,
     "bye_week": null,
@@ -32032,20 +32046,6 @@
     "gm_score": 53
   },
   {
-    "id": "4039",
-    "name": "Cooper Kupp",
-    "position": "WR",
-    "team": "SEA",
-    "age": 33,
-    "years_exp": 9,
-    "active": true,
-    "injury_status": "Questionable",
-    "bye_week": null,
-    "rostered": false,
-    "roster_id": null,
-    "gm_score": 53
-  },
-  {
     "id": "536",
     "name": "Antonio Brown",
     "position": "WR",
@@ -38780,20 +38780,6 @@
     "gm_score": 50
   },
   {
-    "id": "5001",
-    "name": "Dalton Schultz",
-    "position": "TE",
-    "team": "HOU",
-    "age": 30,
-    "years_exp": 8,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": false,
-    "roster_id": null,
-    "gm_score": 50
-  },
-  {
     "id": "6181",
     "name": "Trevon Wesco",
     "position": "TE",
@@ -39524,6 +39510,20 @@
   {
     "id": "4797",
     "name": "Josh Rounds",
+    "position": "RB",
+    "team": null,
+    "age": 28,
+    "years_exp": 5,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": false,
+    "roster_id": null,
+    "gm_score": 45
+  },
+  {
+    "id": "7561",
+    "name": "Elijah Mitchell",
     "position": "RB",
     "team": null,
     "age": 28,

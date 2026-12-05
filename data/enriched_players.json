@@ -10955,8 +10955,8 @@
     "active": true,
     "injury_status": null,
     "bye_week": null,
-    "rostered": false,
-    "roster_id": null
+    "rostered": true,
+    "roster_id": 9
   },
   "7248": {
     "id": "7248",
@@ -18781,8 +18781,8 @@
     "active": true,
     "injury_status": null,
     "bye_week": null,
-    "rostered": true,
-    "roster_id": 9
+    "rostered": false,
+    "roster_id": null
   },
   "1556": {
     "id": "1556",
@@ -55415,8 +55415,8 @@
     "active": true,
     "injury_status": "Out",
     "bye_week": null,
-    "rostered": true,
-    "roster_id": 6
+    "rostered": false,
+    "roster_id": null
   },
   "2622": {
     "id": "2622",
@@ -80674,8 +80674,8 @@
     "active": true,
     "injury_status": "Questionable",
     "bye_week": null,
-    "rostered": false,
-    "roster_id": null
+    "rostered": true,
+    "roster_id": 6
   },
   "3688": {
     "id": "3688",
@@ -147936,8 +147936,8 @@
     "active": true,
     "injury_status": null,
     "bye_week": null,
-    "rostered": false,
-    "roster_id": null
+    "rostered": true,
+    "roster_id": 1
   },
   "9485": {
     "id": "9485",

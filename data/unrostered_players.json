@@ -644,13 +644,6 @@
     "status": "Active"
   },
   {
-    "id": "829",
-    "name": "Andy Dalton",
-    "position": "QB",
-    "team": "ATL",
-    "status": "Active"
-  },
-  {
     "id": "5915",
     "name": "Andy Isabella",
     "position": "WR",
@@ -3010,6 +3003,13 @@
     "status": "Active"
   },
   {
+    "id": "12540",
+    "name": "Chimere Dike",
+    "position": "WR",
+    "team": "TEN",
+    "status": "Active"
+  },
+  {
     "id": "12100",
     "name": "Chris Autman-Bell",
     "position": "WR",
@@ -3640,13 +3640,6 @@
     "status": "Active"
   },
   {
-    "id": "4039",
-    "name": "Cooper Kupp",
-    "position": "WR",
-    "team": "SEA",
-    "status": "Active"
-  },
-  {
     "id": "4574",
     "name": "Cooper Rush",
     "position": "QB",
@@ -4050,13 +4043,6 @@
     "name": "Dalton Schoen",
     "position": "WR",
     "team": null,
-    "status": "Active"
-  },
-  {
-    "id": "5001",
-    "name": "Dalton Schultz",
-    "position": "TE",
-    "team": "HOU",
     "status": "Active"
   },
   {
@@ -6346,6 +6332,13 @@
     "name": "Elijah McGuire",
     "position": "RB",
     "team": "KC",
+    "status": "Active"
+  },
+  {
+    "id": "7561",
+    "name": "Elijah Mitchell",
+    "position": "RB",
+    "team": null,
     "status": "Active"
   },
   {
