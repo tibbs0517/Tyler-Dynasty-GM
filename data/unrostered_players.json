@@ -1782,7 +1782,7 @@
     "name": "Brenen Thompson",
     "position": "WR",
     "team": "LAC",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "7584",
@@ -3007,7 +3007,7 @@
     "name": "Chimere Dike",
     "position": "WR",
     "team": "TEN",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "12100",
@@ -6073,7 +6073,7 @@
     "name": "Dyami Brown",
     "position": "WR",
     "team": "WAS",
-    "status": "Inactive"
+    "status": "Active"
   },
   {
     "id": "5103",

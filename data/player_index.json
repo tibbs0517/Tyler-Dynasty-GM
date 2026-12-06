@@ -8011,7 +8011,7 @@
     "name": "Brenen Thompson",
     "position": "WR",
     "team": "LAC",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "6214": {
@@ -15704,7 +15704,7 @@
     "name": "Dyami Brown",
     "position": "WR",
     "team": "WAS",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "13422": {
@@ -25735,7 +25735,7 @@
     "name": "RJ Harvey",
     "position": "RB",
     "team": "DEN",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "3747": {
@@ -29837,7 +29837,7 @@
     "name": "Chimere Dike",
     "position": "WR",
     "team": "TEN",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "2622": {
@@ -30642,7 +30642,7 @@
     "name": "Gennings Dunker",
     "position": "OT",
     "team": "PIT",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "8240": {
@@ -32434,7 +32434,7 @@
     "name": "Divine Deablo",
     "position": "LB",
     "team": "ATL",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "13497": {
@@ -33624,7 +33624,7 @@
     "name": "Fernando Carmona Jr.",
     "position": "G",
     "team": "TEN",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "11193": {
@@ -49157,7 +49157,7 @@
     "name": "Malcolm Rodriguez",
     "position": "LB",
     "team": "DET",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "7215": {
@@ -77906,7 +77906,7 @@
     "name": "Ale Kaho",
     "position": "LB",
     "team": "WAS",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "7383": {

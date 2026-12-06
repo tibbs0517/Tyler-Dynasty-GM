@@ -63,12 +63,8 @@
       "daily_waivers_last_ran": 5
     },
     "avatar": null,
-    "league_id": "1326711861197938688",
     "company_id": null,
-    "shard": 470,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
+    "league_id": "1326711861197938688",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -115,6 +111,10 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 470,
+    "sport": "nfl",
     "last_message_id": "1434852123153018880",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
@@ -124,11 +124,9 @@
     "last_message_text_map": null,
     "last_message_time": 1796457913724,
     "last_pinned_message_id": null,
-    "draft_id": "1326711861202161664",
     "last_read_id": null,
+    "draft_id": "1326711861202161664",
     "previous_league_id": "1228352285197746179",
-    "bracket_id": null,
-    "bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -153,6 +151,8 @@
       "BN",
       "BN"
     ],
+    "bracket_id": null,
+    "bracket_overrides_id": null,
     "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
@@ -1180,7 +1180,6 @@
       "reserve": [
         "10222",
         "12529",
-        "8121",
         "8142"
       ],
       "roster_id": 8,
@@ -9385,7 +9384,7 @@
       "name": "Brenen Thompson",
       "position": "WR",
       "team": "LAC",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "6214": {
@@ -17078,7 +17077,7 @@
       "name": "Dyami Brown",
       "position": "WR",
       "team": "WAS",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "13422": {
@@ -27109,7 +27108,7 @@
       "name": "RJ Harvey",
       "position": "RB",
       "team": "DEN",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "3747": {
@@ -31211,7 +31210,7 @@
       "name": "Chimere Dike",
       "position": "WR",
       "team": "TEN",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "2622": {
@@ -32016,7 +32015,7 @@
       "name": "Gennings Dunker",
       "position": "OT",
       "team": "PIT",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "8240": {
@@ -33808,7 +33807,7 @@
       "name": "Divine Deablo",
       "position": "LB",
       "team": "ATL",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "13497": {
@@ -34998,7 +34997,7 @@
       "name": "Fernando Carmona Jr.",
       "position": "G",
       "team": "TEN",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "11193": {
@@ -50531,7 +50530,7 @@
       "name": "Malcolm Rodriguez",
       "position": "LB",
       "team": "DET",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "7215": {
@@ -79280,7 +79279,7 @@
       "name": "Ale Kaho",
       "position": "LB",
       "team": "WAS",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "7383": {
@@ -88761,7 +88760,7 @@
       "name": "Brenen Thompson",
       "position": "WR",
       "team": "LAC",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "id": "7584",
@@ -89986,7 +89985,7 @@
       "name": "Chimere Dike",
       "position": "WR",
       "team": "TEN",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "id": "12100",
@@ -93052,7 +93051,7 @@
       "name": "Dyami Brown",
       "position": "WR",
       "team": "WAS",
-      "status": "Inactive"
+      "status": "Active"
     },
     {
       "id": "5103",
