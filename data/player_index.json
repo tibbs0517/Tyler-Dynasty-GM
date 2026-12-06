@@ -4769,7 +4769,7 @@
   "12844": {
     "name": "Ricky Barber",
     "position": "DT",
-    "team": "WAS",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -21821,7 +21821,7 @@
   "4771": {
     "name": "Greg Van Roten",
     "position": "OG",
-    "team": "NE",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -34631,7 +34631,7 @@
   "8654": {
     "name": "Timmy Horne",
     "position": "DT",
-    "team": "TEN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -47147,7 +47147,7 @@
   "12384": {
     "name": "Kingsley Eguakun",
     "position": "OL",
-    "team": "ARI",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -50157,7 +50157,7 @@
   "11774": {
     "name": "Trevor Keegan",
     "position": "OL",
-    "team": "TB",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -73481,7 +73481,7 @@
   "12035": {
     "name": "Jamree Kromah",
     "position": "DL",
-    "team": "CLE",
+    "team": null,
     "status": "Active",
     "active": true
   },

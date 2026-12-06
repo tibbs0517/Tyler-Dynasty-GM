@@ -69,6 +69,7 @@
     "season": "2026",
     "season_type": "regular",
     "sport": "nfl",
+    "last_message_id": "1435384026931154944",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -115,16 +116,15 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1435214636361207808",
-    "draft_id": "1326711861202161664",
-    "last_author_avatar": null,
-    "last_author_display_name": "sys",
-    "last_author_id": "166666666666666666",
-    "last_author_is_bot": true,
+    "last_author_avatar": "f9e7524eedba85dee81ab6468d7714f2",
+    "last_author_display_name": "tylerhjensen",
+    "last_author_id": "429737370590400512",
+    "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796544343608,
+    "last_message_time": 1796584729468,
     "last_pinned_message_id": null,
+    "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
     "roster_positions": [
@@ -151,9 +151,9 @@
       "BN",
       "BN"
     ],
-    "group_id": null,
     "bracket_id": null,
     "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -825,9 +825,9 @@
         "12512",
         "9488",
         "2216",
-        "11637",
+        "11834",
         "12506",
-        "12474",
+        "5850",
         "9224",
         "4892"
       ],
@@ -1155,6 +1155,7 @@
         "10222",
         "10235",
         "11624",
+        "12502",
         "12514",
         "12518",
         "12529",
@@ -1181,7 +1182,8 @@
       "reserve": [
         "10222",
         "12529",
-        "8142"
+        "8142",
+        "9480"
       ],
       "roster_id": 8,
       "settings": {
@@ -1205,7 +1207,7 @@
         "8148",
         "12514",
         "4037",
-        "0",
+        "12502",
         "8132",
         "7611",
         "5947"
@@ -1262,8 +1264,8 @@
         "9753"
       ],
       "reserve": [
-        "12489",
         "4881",
+        "5022",
         "8126",
         "9508"
       ],
@@ -1291,7 +1293,7 @@
         "8112",
         "1466",
         "8210",
-        "6801",
+        "10226",
         "11559"
       ],
       "taxi": null
@@ -1338,7 +1340,6 @@
       ],
       "reserve": [
         "11604",
-        "11618",
         "4017",
         "5859"
       ],
@@ -1365,7 +1366,7 @@
         "13279",
         "12519",
         "4993",
-        "13281",
+        "13298",
         "11635",
         "11566"
       ],
@@ -6143,7 +6144,7 @@
     "12844": {
       "name": "Ricky Barber",
       "position": "DT",
-      "team": "WAS",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -23195,7 +23196,7 @@
     "4771": {
       "name": "Greg Van Roten",
       "position": "OG",
-      "team": "NE",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -36005,7 +36006,7 @@
     "8654": {
       "name": "Timmy Horne",
       "position": "DT",
-      "team": "TEN",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -48521,7 +48522,7 @@
     "12384": {
       "name": "Kingsley Eguakun",
       "position": "OL",
-      "team": "ARI",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -51531,7 +51532,7 @@
     "11774": {
       "name": "Trevor Keegan",
       "position": "OL",
-      "team": "TB",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -74855,7 +74856,7 @@
     "12035": {
       "name": "Jamree Kromah",
       "position": "DL",
-      "team": "CLE",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -94116,13 +94117,6 @@
       "name": "Griffin Hebert",
       "position": "TE",
       "team": null,
-      "status": "Active"
-    },
-    {
-      "id": "12502",
-      "name": "Gunnar Helm",
-      "position": "TE",
-      "team": "TEN",
       "status": "Active"
     },
     {
