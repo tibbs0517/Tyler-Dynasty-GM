@@ -18157,8 +18157,8 @@
     "active": true,
     "injury_status": null,
     "bye_week": null,
-    "rostered": false,
-    "roster_id": null
+    "rostered": true,
+    "roster_id": 3
   },
   "5187": {
     "id": "5187",
@@ -134663,8 +134663,8 @@
     "active": true,
     "injury_status": null,
     "bye_week": null,
-    "rostered": true,
-    "roster_id": 6
+    "rostered": false,
+    "roster_id": null
   },
   "4006": {
     "id": "4006",
@@ -137484,8 +137484,8 @@
     "active": true,
     "injury_status": null,
     "bye_week": null,
-    "rostered": false,
-    "roster_id": null
+    "rostered": true,
+    "roster_id": 6
   },
   "12808": {
     "id": "12808",

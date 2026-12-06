@@ -4298,6 +4298,20 @@
     "gm_score": 80
   },
   {
+    "id": "11435",
+    "name": "Emanuel Wilson",
+    "position": "RB",
+    "team": "SEA",
+    "age": 27,
+    "years_exp": 3,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": true,
+    "roster_id": 6,
+    "gm_score": 80
+  },
+  {
     "id": "5228",
     "name": "J.T. Barrett",
     "position": "QB",
@@ -16016,6 +16030,20 @@
     "gm_score": 65
   },
   {
+    "id": "6130",
+    "name": "Devin Singletary",
+    "position": "RB",
+    "team": "NYG",
+    "age": 29,
+    "years_exp": 7,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": true,
+    "roster_id": 3,
+    "gm_score": 65
+  },
+  {
     "id": "12276",
     "name": "RJ Mobley",
     "position": "WR",
@@ -22159,20 +22187,6 @@
     "bye_week": null,
     "rostered": false,
     "roster_id": null,
-    "gm_score": 65
-  },
-  {
-    "id": "4035",
-    "name": "Alvin Kamara",
-    "position": "RB",
-    "team": "NO",
-    "age": 31,
-    "years_exp": 9,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": true,
-    "roster_id": 6,
     "gm_score": 65
   },
   {
@@ -28342,20 +28356,6 @@
     "team": null,
     "age": null,
     "years_exp": 0,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": false,
-    "roster_id": null,
-    "gm_score": 60
-  },
-  {
-    "id": "11435",
-    "name": "Emanuel Wilson",
-    "position": "RB",
-    "team": "SEA",
-    "age": 27,
-    "years_exp": 3,
     "active": true,
     "injury_status": null,
     "bye_week": null,
@@ -39466,20 +39466,6 @@
     "gm_score": 45
   },
   {
-    "id": "6130",
-    "name": "Devin Singletary",
-    "position": "RB",
-    "team": "NYG",
-    "age": 29,
-    "years_exp": 7,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": false,
-    "roster_id": null,
-    "gm_score": 45
-  },
-  {
     "id": "3531",
     "name": "Marshaun Coprich",
     "position": "RB",
@@ -41110,6 +41096,20 @@
     "team": "NYG",
     "age": 28,
     "years_exp": 5,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": false,
+    "roster_id": null,
+    "gm_score": 45
+  },
+  {
+    "id": "4035",
+    "name": "Alvin Kamara",
+    "position": "RB",
+    "team": "NO",
+    "age": 31,
+    "years_exp": 9,
     "active": true,
     "injury_status": null,
     "bye_week": null,

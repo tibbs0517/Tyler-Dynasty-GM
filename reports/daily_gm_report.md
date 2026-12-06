@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-12-06 02:55:58
+Generated: 2026-12-06 11:22:18
 
 ---
 
@@ -9,14 +9,14 @@ Generated: 2026-12-06 02:55:58
 League: The Fantasy Football League
 Season: 2026
 Teams: 10
-Available Players: 2801
+Available Players: 2800
 
 ---
 
 ## League Activity
 
 Trades: 0
-Waiver Claims: 6
+Waiver Claims: 9
 Free Agent Moves: 2
 
 ---
@@ -37,6 +37,9 @@ No trades.
 
 ## Top Waiver Claims
 
+- Emanuel Wilson → SammyA
+- Devin Singletary → tylerhjensen
+- Gunnar Helm → HoNeYmOOnBaBy
 - Andy Dalton → jmikolay
 - Daniel Jones → AnthonyJania
 - Cooper Kupp → SammyA
@@ -48,6 +51,7 @@ No trades.
 
 ## Recently Dropped Players
 
+- Alvin Kamara
 - Elijah Mitchell
 - Chimere Dike
 - Drew Allar
@@ -59,11 +63,12 @@ No trades.
 
 ## Most Active Managers
 
+- SammyA: 3 moves
+- tylerhjensen: 2 moves
 - AnthonyJania: 2 moves
-- SammyA: 2 moves
+- HoNeYmOOnBaBy: 1 moves
 - jmikolay: 1 moves
 - HebrewsHeroes: 1 moves
-- tylerhjensen: 1 moves
 - tylergratz: 1 moves
 
 ---

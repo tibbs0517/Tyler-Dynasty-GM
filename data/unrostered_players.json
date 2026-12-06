@@ -504,6 +504,13 @@
     "status": "Active"
   },
   {
+    "id": "4035",
+    "name": "Alvin Kamara",
+    "position": "RB",
+    "team": "NO",
+    "status": "Active"
+  },
+  {
     "id": "12928",
     "name": "Amar Johnson",
     "position": "RB",
@@ -5453,13 +5460,6 @@
     "status": "Active"
   },
   {
-    "id": "6130",
-    "name": "Devin Singletary",
-    "position": "RB",
-    "team": "NYG",
-    "status": "Active"
-  },
-  {
     "id": "2342",
     "name": "Devin Smith",
     "position": "WR",
@@ -6410,13 +6410,6 @@
     "position": "WR",
     "team": null,
     "status": "Inactive"
-  },
-  {
-    "id": "11435",
-    "name": "Emanuel Wilson",
-    "position": "RB",
-    "team": "SEA",
-    "status": "Active"
   },
   {
     "id": "11199",
