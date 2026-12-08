@@ -644,20 +644,6 @@
     "gm_score": 93
   },
   {
-    "id": "9501",
-    "name": "DeMario Douglas",
-    "position": "WR",
-    "team": "NE",
-    "age": 25,
-    "years_exp": 3,
-    "active": true,
-    "injury_status": "Questionable",
-    "bye_week": null,
-    "rostered": true,
-    "roster_id": 5,
-    "gm_score": 93
-  },
-  {
     "id": "12519",
     "name": "Luther Burden III",
     "position": "WR",
@@ -1663,6 +1649,20 @@
     "bye_week": null,
     "rostered": true,
     "roster_id": 9,
+    "gm_score": 85
+  },
+  {
+    "id": "9501",
+    "name": "DeMario Douglas",
+    "position": "WR",
+    "team": "NE",
+    "age": 26,
+    "years_exp": 3,
+    "active": true,
+    "injury_status": "Questionable",
+    "bye_week": null,
+    "rostered": true,
+    "roster_id": 5,
     "gm_score": 85
   },
   {
