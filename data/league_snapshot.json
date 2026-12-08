@@ -9,7 +9,7 @@
     },
     "settings": {
       "best_ball": 0,
-      "last_report": 12,
+      "last_report": 13,
       "waiver_budget": 100,
       "disable_adds": 0,
       "capacity_override": 0,
@@ -65,11 +65,11 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
+    "last_message_id": "1436076296525324288",
     "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
     "shard": 470,
-    "last_message_id": "1435675626676690944",
+    "season": "2026",
+    "season_type": "regular",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -116,15 +116,15 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "last_author_avatar": "5465a43bf96c8b16dc460cbf1b67e29c",
-    "last_author_display_name": "AnthonyJania",
-    "last_author_id": "353394136252092416",
-    "last_author_is_bot": false,
+    "draft_id": "1326711861202161664",
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796654252265,
+    "last_message_time": 1796749779401,
     "last_pinned_message_id": null,
-    "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
     "roster_positions": [
@@ -151,9 +151,9 @@
       "BN",
       "BN"
     ],
-    "group_id": null,
     "bracket_id": null,
     "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -1288,13 +1288,13 @@
         "7523",
         "8151",
         "9753",
-        "6786",
+        "9500",
         "6794",
         "8112",
         "1466",
         "8210",
         "10226",
-        "11559"
+        "11562"
       ],
       "taxi": null
     },

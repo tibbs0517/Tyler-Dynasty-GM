@@ -1564,7 +1564,7 @@
     "id": "3357",
     "name": "Brandon Allen",
     "position": "QB",
-    "team": null,
+    "team": "NE",
     "status": "Active"
   },
   {
@@ -2649,7 +2649,7 @@
     "id": "11582",
     "name": "Carson Steele",
     "position": "RB",
-    "team": null,
+    "team": "PHI",
     "status": "Active"
   },
   {
@@ -7423,7 +7423,7 @@
     "id": "7559",
     "name": "Ihmir Smith-Marsette",
     "position": "WR",
-    "team": null,
+    "team": "BAL",
     "status": "Active"
   },
   {
@@ -8788,8 +8788,8 @@
     "id": "13879",
     "name": "Jameson Geers",
     "position": "TE",
-    "team": null,
-    "status": "Inactive"
+    "team": "MIA",
+    "status": "Active"
   },
   {
     "id": "7555",
@@ -9152,7 +9152,7 @@
     "id": "12457",
     "name": "Jaydon Blue",
     "position": "RB",
-    "team": "PHI",
+    "team": null,
     "status": "Active"
   },
   {
@@ -9453,7 +9453,7 @@
     "id": "7599",
     "name": "Jermar Jefferson",
     "position": "RB",
-    "team": "ARI",
+    "team": null,
     "status": "Active"
   },
   {
@@ -12876,7 +12876,7 @@
     "id": "14058",
     "name": "Malick Meiga",
     "position": "WR",
-    "team": null,
+    "team": "MIA",
     "status": "Active"
   },
   {
@@ -16629,7 +16629,7 @@
     "name": "Seydou Traore",
     "position": "TE",
     "team": "MIA",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "11172",
@@ -18978,9 +18978,9 @@
   },
   {
     "id": "12826",
-    "name": "Ulysses Bentley",
+    "name": "Ulysses Bentley IV",
     "position": "RB",
-    "team": null,
+    "team": "CLE",
     "status": "Active"
   },
   {

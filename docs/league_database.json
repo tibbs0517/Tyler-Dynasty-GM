@@ -9,7 +9,7 @@
     },
     "settings": {
       "best_ball": 0,
-      "last_report": 12,
+      "last_report": 13,
       "waiver_budget": 100,
       "disable_adds": 0,
       "capacity_override": 0,
@@ -65,11 +65,11 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
+    "last_message_id": "1436076296525324288",
     "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
     "shard": 470,
-    "last_message_id": "1435675626676690944",
+    "season": "2026",
+    "season_type": "regular",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -116,15 +116,15 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "last_author_avatar": "5465a43bf96c8b16dc460cbf1b67e29c",
-    "last_author_display_name": "AnthonyJania",
-    "last_author_id": "353394136252092416",
-    "last_author_is_bot": false,
+    "draft_id": "1326711861202161664",
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796654252265,
+    "last_message_time": 1796749779401,
     "last_pinned_message_id": null,
-    "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
     "roster_positions": [
@@ -151,9 +151,9 @@
       "BN",
       "BN"
     ],
-    "group_id": null,
     "bracket_id": null,
     "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -1288,13 +1288,13 @@
         "7523",
         "8151",
         "9753",
-        "6786",
+        "9500",
         "6794",
         "8112",
         "1466",
         "8210",
         "10226",
-        "11559"
+        "11562"
       ],
       "taxi": null
     },
@@ -1783,7 +1783,7 @@
     "13132": {
       "name": "JJ Roberts",
       "position": "DB",
-      "team": "TB",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -6144,7 +6144,7 @@
     "12844": {
       "name": "Ricky Barber",
       "position": "DT",
-      "team": null,
+      "team": "WAS",
       "status": "Active",
       "active": true
     },
@@ -8958,7 +8958,7 @@
     "11007": {
       "name": "Bryce Baringer",
       "position": "P",
-      "team": "NYG",
+      "team": "LAR",
       "status": "Active",
       "active": true
     },
@@ -10989,7 +10989,7 @@
       "name": "Malik Mustapha",
       "position": "DB",
       "team": "SF",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "6146": {
@@ -18122,7 +18122,7 @@
       "name": "Bradley Pinion",
       "position": "P",
       "team": "MIA",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "12985": {
@@ -21376,7 +21376,7 @@
     "7599": {
       "name": "Jermar Jefferson",
       "position": "RB",
-      "team": "ARI",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -22035,7 +22035,7 @@
       "name": "Andrew Van Ginkel",
       "position": "LB",
       "team": "MIN",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "8613": {
@@ -23196,7 +23196,7 @@
     "4771": {
       "name": "Greg Van Roten",
       "position": "OG",
-      "team": null,
+      "team": "NE",
       "status": "Active",
       "active": true
     },
@@ -30694,7 +30694,7 @@
       "name": "Chris Johnson",
       "position": "DB",
       "team": "MIA",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "4573": {
@@ -31800,7 +31800,7 @@
       "name": "Rodney McGraw",
       "position": "DL",
       "team": "MIA",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "11148": {
@@ -35019,7 +35019,7 @@
     "13928": {
       "name": "Geno VanDeMark",
       "position": "OL",
-      "team": null,
+      "team": "NYG",
       "status": "Active",
       "active": true
     },
@@ -39513,7 +39513,7 @@
     "3357": {
       "name": "Brandon Allen",
       "position": "QB",
-      "team": null,
+      "team": "NE",
       "status": "Active",
       "active": true
     },
@@ -41214,7 +41214,7 @@
     "5894": {
       "name": "Germaine Pratt",
       "position": "LB",
-      "team": null,
+      "team": "CLE",
       "status": "Active",
       "active": true
     },
@@ -42033,7 +42033,7 @@
     "13025": {
       "name": "Easton Kilty",
       "position": "OL",
-      "team": "NO",
+      "team": "IND",
       "status": "Active",
       "active": true
     },
@@ -42117,7 +42117,7 @@
     "12457": {
       "name": "Jaydon Blue",
       "position": "RB",
-      "team": "PHI",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -45323,7 +45323,7 @@
     "12451": {
       "name": "Elliott Brown",
       "position": "LB",
-      "team": "ARI",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -45421,7 +45421,7 @@
     "8569": {
       "name": "Arron Mosby",
       "position": "LB",
-      "team": null,
+      "team": "NE",
       "status": "Active",
       "active": true
     },
@@ -45520,7 +45520,7 @@
       "name": "Seydou Traore",
       "position": "TE",
       "team": "MIA",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "3889": {
@@ -51532,7 +51532,7 @@
     "11774": {
       "name": "Trevor Keegan",
       "position": "OL",
-      "team": null,
+      "team": "TB",
       "status": "Active",
       "active": true
     },
@@ -52785,7 +52785,7 @@
     "14058": {
       "name": "Malick Meiga",
       "position": "WR",
-      "team": null,
+      "team": "MIA",
       "status": "Active",
       "active": true
     },
@@ -61997,7 +61997,7 @@
     "12607": {
       "name": "Jamon Johnson",
       "position": "LB",
-      "team": null,
+      "team": "MIA",
       "status": "Active",
       "active": true
     },
@@ -63082,7 +63082,7 @@
     "11582": {
       "name": "Carson Steele",
       "position": "RB",
-      "team": null,
+      "team": "PHI",
       "status": "Active",
       "active": true
     },
@@ -66289,7 +66289,7 @@
       "name": "David Onyemata",
       "position": "DT",
       "team": "NYJ",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "3691": {
@@ -67437,7 +67437,7 @@
       "name": "Carson Schwesinger",
       "position": "LB",
       "team": "CLE",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "4188": {
@@ -70621,7 +70621,7 @@
     "12037": {
       "name": "Reddy Steward",
       "position": "CB",
-      "team": null,
+      "team": "NYJ",
       "status": "Active",
       "active": true
     },
@@ -71531,7 +71531,7 @@
     "7559": {
       "name": "Ihmir Smith-Marsette",
       "position": "WR",
-      "team": null,
+      "team": "BAL",
       "status": "Active",
       "active": true
     },
@@ -80174,9 +80174,9 @@
       "active": true
     },
     "12826": {
-      "name": "Ulysses Bentley",
+      "name": "Ulysses Bentley IV",
       "position": "RB",
-      "team": null,
+      "team": "CLE",
       "status": "Active",
       "active": true
     },
@@ -83627,8 +83627,8 @@
     "13879": {
       "name": "Jameson Geers",
       "position": "TE",
-      "team": null,
-      "status": "Inactive",
+      "team": "MIA",
+      "status": "Active",
       "active": true
     },
     "2217": {
@@ -88544,7 +88544,7 @@
       "id": "3357",
       "name": "Brandon Allen",
       "position": "QB",
-      "team": null,
+      "team": "NE",
       "status": "Active"
     },
     {
@@ -89629,7 +89629,7 @@
       "id": "11582",
       "name": "Carson Steele",
       "position": "RB",
-      "team": null,
+      "team": "PHI",
       "status": "Active"
     },
     {
@@ -94403,7 +94403,7 @@
       "id": "7559",
       "name": "Ihmir Smith-Marsette",
       "position": "WR",
-      "team": null,
+      "team": "BAL",
       "status": "Active"
     },
     {
@@ -95768,8 +95768,8 @@
       "id": "13879",
       "name": "Jameson Geers",
       "position": "TE",
-      "team": null,
-      "status": "Inactive"
+      "team": "MIA",
+      "status": "Active"
     },
     {
       "id": "7555",
@@ -96132,7 +96132,7 @@
       "id": "12457",
       "name": "Jaydon Blue",
       "position": "RB",
-      "team": "PHI",
+      "team": null,
       "status": "Active"
     },
     {
@@ -96433,7 +96433,7 @@
       "id": "7599",
       "name": "Jermar Jefferson",
       "position": "RB",
-      "team": "ARI",
+      "team": null,
       "status": "Active"
     },
     {
@@ -99856,7 +99856,7 @@
       "id": "14058",
       "name": "Malick Meiga",
       "position": "WR",
-      "team": null,
+      "team": "MIA",
       "status": "Active"
     },
     {
@@ -103609,7 +103609,7 @@
       "name": "Seydou Traore",
       "position": "TE",
       "team": "MIA",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "id": "11172",
@@ -105958,9 +105958,9 @@
     },
     {
       "id": "12826",
-      "name": "Ulysses Bentley",
+      "name": "Ulysses Bentley IV",
       "position": "RB",
-      "team": null,
+      "team": "CLE",
       "status": "Active"
     },
     {
