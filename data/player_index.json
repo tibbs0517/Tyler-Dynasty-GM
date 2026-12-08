@@ -5883,7 +5883,7 @@
     "name": "T.J. Bass",
     "position": "OL",
     "team": "DAL",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "11436": {
@@ -8276,7 +8276,7 @@
   "11931": {
     "name": "Austin Reed",
     "position": "QB",
-    "team": null,
+    "team": "BAL",
     "status": "Active",
     "active": true
   },
@@ -28401,7 +28401,7 @@
   "6847": {
     "name": "Devin Duvernay",
     "position": "WR",
-    "team": null,
+    "team": "BAL",
     "status": "Active",
     "active": true
   },
@@ -45482,7 +45482,7 @@
     "name": "Matt Dickerson",
     "position": "DE",
     "team": "JAX",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "7747": {
@@ -45916,7 +45916,7 @@
     "name": "Malachi Lawrence",
     "position": "DL",
     "team": "DAL",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "4381": {
@@ -46888,7 +46888,7 @@
   "11018": {
     "name": "Christian Braswell",
     "position": "DB",
-    "team": "PHI",
+    "team": "NO",
     "status": "Active",
     "active": true
   },
@@ -47147,7 +47147,7 @@
   "12384": {
     "name": "Kingsley Eguakun",
     "position": "OL",
-    "team": null,
+    "team": "ARI",
     "status": "Active",
     "active": true
   },
@@ -67420,7 +67420,7 @@
     "name": "LT Overton",
     "position": "DE",
     "team": "DAL",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "8126": {
@@ -83288,7 +83288,7 @@
   "6806": {
     "name": "J.K. Dobbins",
     "position": "RB",
-    "team": null,
+    "team": "JAX",
     "status": "Active",
     "active": true
   },
@@ -83576,7 +83576,7 @@
     "name": "Ethan Evans",
     "position": "P",
     "team": "LAR",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "8840": {
@@ -84878,7 +84878,7 @@
     "name": "Josh Hayes",
     "position": "CB",
     "team": "TB",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "2438": {
