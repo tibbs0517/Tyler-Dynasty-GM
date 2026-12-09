@@ -69309,7 +69309,7 @@
   "13208": {
     "name": "Kyrese Rowan",
     "position": "WR",
-    "team": null,
+    "team": "NO",
     "status": "Active",
     "active": true
   },
@@ -76344,7 +76344,7 @@
   "13630": {
     "name": "Evan Svoboda",
     "position": "TE",
-    "team": null,
+    "team": "NO",
     "status": "Active",
     "active": true
   },
@@ -79907,7 +79907,7 @@
   "13652": {
     "name": "Jalen Hunt",
     "position": "DL",
-    "team": null,
+    "team": "NO",
     "status": "Active",
     "active": true
   },
