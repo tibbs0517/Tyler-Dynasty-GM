@@ -651,6 +651,13 @@
     "status": "Active"
   },
   {
+    "id": "829",
+    "name": "Andy Dalton",
+    "position": "QB",
+    "team": "ATL",
+    "status": "Active"
+  },
+  {
     "id": "5915",
     "name": "Andy Isabella",
     "position": "WR",
@@ -3644,6 +3651,13 @@
     "name": "Connor Wedington",
     "position": "WR",
     "team": null,
+    "status": "Active"
+  },
+  {
+    "id": "4039",
+    "name": "Cooper Kupp",
+    "position": "WR",
+    "team": "SEA",
     "status": "Active"
   },
   {
@@ -7140,6 +7154,13 @@
     "status": "Active"
   },
   {
+    "id": "12502",
+    "name": "Gunnar Helm",
+    "position": "TE",
+    "team": "TEN",
+    "status": "Active"
+  },
+  {
     "id": "13251",
     "name": "Gunnar Oakes",
     "position": "TE",
@@ -7228,13 +7249,6 @@
     "name": "Harrison Bryant",
     "position": "TE",
     "team": "IND",
-    "status": "Active"
-  },
-  {
-    "id": "13670",
-    "name": "Harrison Wallace III",
-    "position": "WR",
-    "team": "ARI",
     "status": "Active"
   },
   {
@@ -7879,6 +7893,13 @@
     "name": "Jack Doyle",
     "position": "TE",
     "team": "IND",
+    "status": "Active"
+  },
+  {
+    "id": "13282",
+    "name": "Jack Endries",
+    "position": "TE",
+    "team": "CIN",
     "status": "Active"
   },
   {
@@ -9716,13 +9737,6 @@
     "status": "Active"
   },
   {
-    "id": "4018",
-    "name": "Joe Mixon",
-    "position": "RB",
-    "team": null,
-    "status": "Active"
-  },
-  {
     "id": "6913",
     "name": "Joe Reed",
     "position": "WR",
@@ -10888,7 +10902,7 @@
     "id": "9489",
     "name": "Justin Shorter",
     "position": "WR",
-    "team": "PHI",
+    "team": null,
     "status": "Active"
   },
   {
@@ -11302,13 +11316,6 @@
     "name": "Keaton Mitchell",
     "position": "RB",
     "team": "LAC",
-    "status": "Active"
-  },
-  {
-    "id": "11648",
-    "name": "Kedon Slovis",
-    "position": "QB",
-    "team": "ARI",
     "status": "Active"
   },
   {
@@ -13562,7 +13569,7 @@
     "id": "13806",
     "name": "Matt Lauter",
     "position": "TE",
-    "team": "NO",
+    "team": null,
     "status": "Active"
   },
   {
@@ -14661,7 +14668,7 @@
     "id": "7496",
     "name": "Nick Westbrook-Ikhine",
     "position": "WR",
-    "team": "IND",
+    "team": null,
     "status": "Active"
   },
   {
@@ -18952,7 +18959,7 @@
     "id": "13034",
     "name": "Tyrone Broden",
     "position": "WR",
-    "team": null,
+    "team": "SEA",
     "status": "Active"
   },
   {

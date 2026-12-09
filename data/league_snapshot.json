@@ -56,11 +56,11 @@
       "trade_review_days": 0,
       "bench_lock": 0,
       "offseason_adds": 1,
-      "leg": 13,
+      "leg": 14,
       "daily_waivers_base": 4,
       "reserve_slots": 4,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 8
+      "daily_waivers_last_ran": 9
     },
     "avatar": null,
     "company_id": null,
@@ -115,23 +115,18 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1436076296525324288",
-    "last_author_avatar": null,
-    "last_author_display_name": "sys",
-    "last_author_id": "166666666666666666",
-    "last_author_is_bot": true,
+    "last_message_id": "1436477801141125120",
+    "last_author_avatar": "e36a6748fbd53ab64ceb5f669bc6e27c",
+    "last_author_display_name": "SammyA",
+    "last_author_id": "429817971473403904",
+    "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796749779401,
+    "last_message_time": 1796845505561,
     "last_pinned_message_id": null,
     "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -156,6 +151,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "users": [
@@ -198,7 +198,7 @@
         "transaction_waiver": "on",
         "mascot_item_type_id_leg_15": "chicago-bears",
         "mascot_message_emotion_leg_1": "idle_happy",
-        "team_name": "Sunshine\u2019s Penix",
+        "team_name": "Obliterated Penix",
         "mascot_item_type_id_leg_8": "chicago-bears",
         "avatar": "https://sleepercdn.com/uploads/b473828fdbd5d88031634fe7895cf350.jpg",
         "mascot_item_type_id_leg_16": "chicago-bears",
@@ -672,7 +672,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 5,
-        "waiver_position": 7,
+        "waiver_position": 5,
         "wins": 7
       },
       "starters": [
@@ -741,7 +741,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 55,
-        "waiver_position": 4,
+        "waiver_position": 3,
         "wins": 6
       },
       "starters": [
@@ -799,9 +799,8 @@
         "9502"
       ],
       "reserve": [
-        "12481",
-        "13276",
         "5927",
+        "8110",
         "8161"
       ],
       "roster_id": 3,
@@ -816,7 +815,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 51,
-        "waiver_position": 10,
+        "waiver_position": 7,
         "wins": 5
       },
       "starters": [
@@ -898,16 +897,16 @@
         "wins": 2
       },
       "starters": [
-        "1166",
+        "11557",
         "12507",
         "13337",
         "10229",
         "11646",
         "12501",
         "12498",
-        "13294",
-        "11783",
-        "11557"
+        "11625",
+        "11628",
+        "9229"
       ],
       "taxi": null
     },
@@ -965,7 +964,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 5,
+        "waiver_position": 4,
         "wins": 7
       },
       "starters": [
@@ -973,7 +972,7 @@
         "8138",
         "11584",
         "4983",
-        "13285",
+        "9756",
         "7525",
         "4217",
         "12533",
@@ -1009,7 +1008,6 @@
         "2133",
         "3294",
         "3321",
-        "4039",
         "4046",
         "4147",
         "421",
@@ -1026,8 +1024,8 @@
       ],
       "reserve": [
         "10232",
-        "13424",
         "2133",
+        "3321",
         "9225"
       ],
       "roster_id": 6,
@@ -1042,7 +1040,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 50,
-        "waiver_position": 9,
+        "waiver_position": 6,
         "wins": 10
       },
       "starters": [
@@ -1050,12 +1048,12 @@
         "8150",
         "9509",
         "8144",
-        "4039",
+        "5045",
         "11632",
         "8131",
         "5967",
         "12495",
-        "3294"
+        "421"
       ],
       "taxi": null
     },
@@ -1082,12 +1080,12 @@
         "12487",
         "12490",
         "12492",
-        "13282",
         "13296",
         "13301",
         "13394",
         "13413",
         "13421",
+        "4018",
         "4199",
         "5846",
         "5995",
@@ -1118,8 +1116,8 @@
         "ppts_decimal": 48,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 75,
-        "waiver_position": 6,
+        "waiver_budget_used": 87,
+        "waiver_position": 9,
         "wins": 9
       },
       "starters": [
@@ -1155,7 +1153,6 @@
         "10222",
         "10235",
         "11624",
-        "12502",
         "12514",
         "12518",
         "12529",
@@ -1164,6 +1161,7 @@
         "13269",
         "13274",
         "13320",
+        "13670",
         "1373",
         "4037",
         "4943",
@@ -1182,8 +1180,7 @@
       "reserve": [
         "10222",
         "12529",
-        "8142",
-        "9480"
+        "8142"
       ],
       "roster_id": 8,
       "settings": {
@@ -1196,8 +1193,8 @@
         "ppts_decimal": 32,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 28,
-        "waiver_position": 3,
+        "waiver_budget_used": 100,
+        "waiver_position": 8,
         "wins": 3
       },
       "starters": [
@@ -1207,7 +1204,7 @@
         "8148",
         "12514",
         "4037",
-        "12502",
+        "0",
         "8132",
         "7611",
         "5947"
@@ -1241,6 +1238,7 @@
         "11562",
         "11575",
         "11576",
+        "11648",
         "12489",
         "12493",
         "13275",
@@ -1258,14 +1256,13 @@
         "8126",
         "8151",
         "8210",
-        "829",
         "9500",
         "9508",
         "9753"
       ],
       "reserve": [
+        "11559",
         "4881",
-        "5022",
         "8126",
         "9508"
       ],
@@ -1281,7 +1278,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 92,
-        "waiver_position": 8,
+        "waiver_position": 10,
         "wins": 7
       },
       "starters": [
@@ -1292,7 +1289,7 @@
         "6794",
         "8112",
         "1466",
-        "8210",
+        "11576",
         "9753",
         "11562"
       ],
@@ -1707,7 +1704,7 @@
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
-    "display_week": 13,
+    "display_week": 14,
     "league_create_season": "2027",
     "season_has_scores": true
   }
