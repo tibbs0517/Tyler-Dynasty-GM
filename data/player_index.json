@@ -534,7 +534,7 @@
   "12887": {
     "name": "Joshua Gray",
     "position": "OL",
-    "team": "IND",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -4860,7 +4860,7 @@
   "12877": {
     "name": "Brandon Johnson",
     "position": "DB",
-    "team": "TB",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -5049,7 +5049,7 @@
   "11145": {
     "name": "Tanner Brown",
     "position": "K",
-    "team": null,
+    "team": "NO",
     "status": "Active",
     "active": true
   },
@@ -11335,7 +11335,7 @@
   "7849": {
     "name": "Charles Snowden",
     "position": "LB",
-    "team": null,
+    "team": "ATL",
     "status": "Active",
     "active": true
   },
@@ -24020,7 +24020,7 @@
     "name": "Donte Kent",
     "position": "CB",
     "team": "PIT",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "8186": {
@@ -36227,7 +36227,7 @@
   "12125": {
     "name": "Mark Perry",
     "position": "DB",
-    "team": "SEA",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -42156,7 +42156,7 @@
   "12071": {
     "name": "Gabe Hall",
     "position": "DT",
-    "team": null,
+    "team": "PHI",
     "status": "Active",
     "active": true
   },
@@ -47070,7 +47070,7 @@
   "10897": {
     "name": "Tyrique Stevenson Sr.",
     "position": "CB",
-    "team": null,
+    "team": "MIA",
     "status": "Active",
     "active": true
   },
@@ -54469,7 +54469,7 @@
   "13054": {
     "name": "Junior Tafuna",
     "position": "DT",
-    "team": null,
+    "team": "MIA",
     "status": "Active",
     "active": true
   },
@@ -65277,7 +65277,7 @@
   "10991": {
     "name": "KJ Henry",
     "position": "DE",
-    "team": null,
+    "team": "PIT",
     "status": "Active",
     "active": true
   },
@@ -71892,7 +71892,7 @@
   "4390": {
     "name": "Matt Haack",
     "position": "P",
-    "team": null,
+    "team": "SEA",
     "status": "Active",
     "active": true
   },
@@ -74300,7 +74300,7 @@
   "12269": {
     "name": "Brandon Codrington",
     "position": "DB",
-    "team": "SF",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -84877,7 +84877,7 @@
   "10999": {
     "name": "Josh Hayes",
     "position": "CB",
-    "team": null,
+    "team": "TB",
     "status": "Active",
     "active": true
   },

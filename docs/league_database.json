@@ -65,9 +65,11 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
+    "last_message_id": "1436843554486894592",
     "sport": "nfl",
     "season_type": "regular",
     "season": "2026",
+    "shard": 470,
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -114,18 +116,16 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "shard": 470,
-    "last_message_id": "1436536847214858240",
-    "last_author_avatar": "5465a43bf96c8b16dc460cbf1b67e29c",
-    "last_author_display_name": "AnthonyJania",
-    "last_author_id": "353394136252092416",
-    "last_author_is_bot": false,
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "draft_id": "1326711861202161664",
-    "last_message_time": 1796859583242,
+    "last_message_time": 1796932707953,
     "last_pinned_message_id": null,
     "last_read_id": null,
+    "draft_id": "1326711861202161664",
     "previous_league_id": "1228352285197746179",
     "bracket_id": null,
     "bracket_overrides_id": null,
@@ -682,7 +682,7 @@
         "9487",
         "11620",
         "2449",
-        "3214",
+        "11603",
         "8228",
         "8134",
         "11563"
@@ -781,7 +781,6 @@
         "12481",
         "12506",
         "12512",
-        "12773",
         "13264",
         "13276",
         "13402",
@@ -824,10 +823,10 @@
         "12512",
         "9488",
         "2216",
-        "11834",
+        "13276",
         "12506",
         "5850",
-        "9224",
+        "12474",
         "4892"
       ],
       "taxi": null
@@ -1285,11 +1284,11 @@
         "7523",
         "8151",
         "6813",
-        "9500",
+        "6801",
         "6794",
         "8112",
         "1466",
-        "11576",
+        "9500",
         "9753",
         "11562"
       ],
@@ -1906,7 +1905,7 @@
     "12887": {
       "name": "Joshua Gray",
       "position": "OL",
-      "team": "IND",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -6232,7 +6231,7 @@
     "12877": {
       "name": "Brandon Johnson",
       "position": "DB",
-      "team": "TB",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -6421,7 +6420,7 @@
     "11145": {
       "name": "Tanner Brown",
       "position": "K",
-      "team": null,
+      "team": "NO",
       "status": "Active",
       "active": true
     },
@@ -12707,7 +12706,7 @@
     "7849": {
       "name": "Charles Snowden",
       "position": "LB",
-      "team": null,
+      "team": "ATL",
       "status": "Active",
       "active": true
     },
@@ -25392,7 +25391,7 @@
       "name": "Donte Kent",
       "position": "CB",
       "team": "PIT",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "8186": {
@@ -37599,7 +37598,7 @@
     "12125": {
       "name": "Mark Perry",
       "position": "DB",
-      "team": "SEA",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -43528,7 +43527,7 @@
     "12071": {
       "name": "Gabe Hall",
       "position": "DT",
-      "team": null,
+      "team": "PHI",
       "status": "Active",
       "active": true
     },
@@ -48442,7 +48441,7 @@
     "10897": {
       "name": "Tyrique Stevenson Sr.",
       "position": "CB",
-      "team": null,
+      "team": "MIA",
       "status": "Active",
       "active": true
     },
@@ -55841,7 +55840,7 @@
     "13054": {
       "name": "Junior Tafuna",
       "position": "DT",
-      "team": null,
+      "team": "MIA",
       "status": "Active",
       "active": true
     },
@@ -66649,7 +66648,7 @@
     "10991": {
       "name": "KJ Henry",
       "position": "DE",
-      "team": null,
+      "team": "PIT",
       "status": "Active",
       "active": true
     },
@@ -73264,7 +73263,7 @@
     "4390": {
       "name": "Matt Haack",
       "position": "P",
-      "team": null,
+      "team": "SEA",
       "status": "Active",
       "active": true
     },
@@ -75672,7 +75671,7 @@
     "12269": {
       "name": "Brandon Codrington",
       "position": "DB",
-      "team": "SF",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -86249,7 +86248,7 @@
     "10999": {
       "name": "Josh Hayes",
       "position": "CB",
-      "team": null,
+      "team": "TB",
       "status": "Active",
       "active": true
     },
@@ -90887,6 +90886,13 @@
       "name": "DJ Turner",
       "position": "WR",
       "team": null,
+      "status": "Active"
+    },
+    {
+      "id": "12773",
+      "name": "DJ Uiagalelei",
+      "position": "QB",
+      "team": "LAC",
       "status": "Active"
     },
     {
