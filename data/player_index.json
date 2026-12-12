@@ -4832,7 +4832,7 @@
   "11345": {
     "name": "Chris Smith",
     "position": "DL",
-    "team": "MIA",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -24320,7 +24320,7 @@
   "5938": {
     "name": "Lil'Jordan Humphrey",
     "position": "WR",
-    "team": "DEN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -27099,7 +27099,7 @@
   "8285": {
     "name": "Josh Ross",
     "position": "LB",
-    "team": "SEA",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -60028,7 +60028,7 @@
     "name": "Josh Blackwell",
     "position": "CB",
     "team": "CHI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "5505": {
@@ -67356,7 +67356,7 @@
   "11160": {
     "name": "Nick Whiteside",
     "position": "CB",
-    "team": null,
+    "team": "DET",
     "status": "Active",
     "active": true
   },

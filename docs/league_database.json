@@ -60,16 +60,15 @@
       "daily_waivers_base": 4,
       "reserve_slots": 4,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 10
+      "daily_waivers_last_ran": 11
     },
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
-    "last_message_id": "1436843554486894592",
-    "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
     "shard": 470,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -116,6 +115,8 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
+    "last_message_id": "1436843554486894592",
+    "draft_id": "1326711861202161664",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -125,7 +126,6 @@
     "last_message_time": 1796932707953,
     "last_pinned_message_id": null,
     "last_read_id": null,
-    "draft_id": "1326711861202161664",
     "previous_league_id": "1228352285197746179",
     "bracket_id": null,
     "bracket_overrides_id": null,
@@ -1179,6 +1179,7 @@
       "reserve": [
         "10222",
         "12529",
+        "5892",
         "8142"
       ],
       "roster_id": 8,
@@ -1198,13 +1199,13 @@
       },
       "starters": [
         "4943",
-        "7588",
-        "5892",
+        "0",
+        "0",
         "8148",
         "12514",
         "4037",
+        "12518",
         "0",
-        "8132",
         "7611",
         "5947"
       ],
@@ -6203,7 +6204,7 @@
     "11345": {
       "name": "Chris Smith",
       "position": "DL",
-      "team": "MIA",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -25691,7 +25692,7 @@
     "5938": {
       "name": "Lil'Jordan Humphrey",
       "position": "WR",
-      "team": "DEN",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -28470,7 +28471,7 @@
     "8285": {
       "name": "Josh Ross",
       "position": "LB",
-      "team": "SEA",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -61399,7 +61400,7 @@
       "name": "Josh Blackwell",
       "position": "CB",
       "team": "CHI",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "5505": {
@@ -68727,7 +68728,7 @@
     "11160": {
       "name": "Nick Whiteside",
       "position": "CB",
-      "team": null,
+      "team": "DET",
       "status": "Active",
       "active": true
     },
@@ -99558,7 +99559,7 @@
       "id": "5938",
       "name": "Lil'Jordan Humphrey",
       "position": "WR",
-      "team": "DEN",
+      "team": null,
       "status": "Active"
     },
     {
