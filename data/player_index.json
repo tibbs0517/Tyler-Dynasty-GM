@@ -4832,7 +4832,7 @@
   "11345": {
     "name": "Chris Smith",
     "position": "DL",
-    "team": null,
+    "team": "TEN",
     "status": "Active",
     "active": true
   },
@@ -35626,7 +35626,7 @@
     "name": "CJ Donaldson",
     "position": "RB",
     "team": "NO",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "3810": {

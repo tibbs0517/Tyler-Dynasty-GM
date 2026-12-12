@@ -60,15 +60,11 @@
       "daily_waivers_base": 4,
       "reserve_slots": 4,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 11
+      "daily_waivers_last_ran": 12
     },
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
-    "shard": 470,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -115,8 +111,11 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 470,
+    "sport": "nfl",
     "last_message_id": "1436843554486894592",
-    "draft_id": "1326711861202161664",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -125,6 +124,7 @@
     "last_message_text_map": null,
     "last_message_time": 1796932707953,
     "last_pinned_message_id": null,
+    "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
     "bracket_id": null,
@@ -682,7 +682,7 @@
         "9487",
         "11620",
         "2449",
-        "11603",
+        "5001",
         "8228",
         "8134",
         "11563"
@@ -974,7 +974,7 @@
         "9756",
         "7525",
         "4217",
-        "12533",
+        "12469",
         "10859",
         "12524"
       ],
@@ -1051,7 +1051,7 @@
         "11632",
         "8131",
         "5967",
-        "12495",
+        "4147",
         "421"
       ],
       "taxi": null
@@ -6204,7 +6204,7 @@
     "11345": {
       "name": "Chris Smith",
       "position": "DL",
-      "team": null,
+      "team": "TEN",
       "status": "Active",
       "active": true
     },
@@ -36998,7 +36998,7 @@
       "name": "CJ Donaldson",
       "position": "RB",
       "team": "NO",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "3810": {
@@ -89277,7 +89277,7 @@
       "name": "CJ Donaldson",
       "position": "RB",
       "team": "NO",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "id": "7549",
