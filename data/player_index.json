@@ -12665,7 +12665,7 @@
   "11035": {
     "name": "Jordon Riley",
     "position": "DL",
-    "team": "GB",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -22409,7 +22409,7 @@
   "13603": {
     "name": "Gregory Desrosiers Jr.",
     "position": "RB",
-    "team": "NYG",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -23739,7 +23739,7 @@
   "6802": {
     "name": "A.J. Epenesa",
     "position": "DE",
-    "team": "PHI",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -56051,7 +56051,7 @@
   "7878": {
     "name": "Milo Eifler",
     "position": "LB",
-    "team": "SF",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -60790,7 +60790,7 @@
   "12860": {
     "name": "Theo Wease Jr.",
     "position": "WR",
-    "team": "LAC",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -71584,7 +71584,7 @@
   "6947": {
     "name": "K'Von Wallace",
     "position": "DB",
-    "team": "BAL",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -71892,7 +71892,7 @@
   "4390": {
     "name": "Matt Haack",
     "position": "P",
-    "team": "SEA",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -73840,7 +73840,7 @@
     "position": "QB",
     "team": "BAL",
     "status": "Active",
-    "active": true
+    "active": false
   },
   "2027": {
     "name": "Denico Autry",

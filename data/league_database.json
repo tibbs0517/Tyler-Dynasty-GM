@@ -60,15 +60,14 @@
       "daily_waivers_base": 4,
       "reserve_slots": 4,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 12
+      "daily_waivers_last_ran": 13
     },
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
-    "shard": 470,
-    "season": "2026",
-    "season_type": "regular",
     "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -115,18 +114,24 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1437714081065766912",
+    "shard": 470,
+    "last_message_id": "1437751221745119232",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797140257663,
+    "draft_id": "1326711861202161664",
+    "last_message_time": 1797149112691,
     "last_pinned_message_id": null,
     "last_read_id": null,
-    "draft_id": "1326711861202161664",
     "previous_league_id": "1228352285197746179",
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -151,11 +156,6 @@
       "BN",
       "BN"
     ],
-    "group_id": null,
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "users": [
@@ -635,10 +635,10 @@
         "11563",
         "11603",
         "11620",
+        "12520",
         "12634",
         "13311",
         "13317",
-        "13322",
         "13330",
         "2449",
         "3214",
@@ -647,6 +647,7 @@
         "5001",
         "7021",
         "7594",
+        "7600",
         "8134",
         "8136",
         "8137",
@@ -673,7 +674,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 5,
-        "waiver_position": 5,
+        "waiver_position": 10,
         "wins": 7
       },
       "starters": [
@@ -685,7 +686,7 @@
         "2449",
         "5001",
         "8228",
-        "13317",
+        "12520",
         "11563"
       ],
       "taxi": null
@@ -726,9 +727,9 @@
         "9997"
       ],
       "reserve": [
+        "13286",
         "13417",
-        "6904",
-        "8205"
+        "6904"
       ],
       "roster_id": 2,
       "settings": {
@@ -754,7 +755,7 @@
         "13346",
         "8130",
         "7543",
-        "13286",
+        "9754",
         "12522"
       ],
       "taxi": null
@@ -815,13 +816,13 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 51,
-        "waiver_position": 7,
+        "waiver_position": 5,
         "wins": 5
       },
       "starters": [
         "4984",
         "11586",
-        "12512",
+        "12481",
         "9488",
         "2216",
         "13276",
@@ -1000,6 +1001,7 @@
         "11435",
         "11565",
         "11577",
+        "11579",
         "11632",
         "12495",
         "13414",
@@ -1023,9 +1025,9 @@
       ],
       "reserve": [
         "10232",
+        "13424",
         "2133",
-        "3321",
-        "9225"
+        "3321"
       ],
       "roster_id": 6,
       "settings": {
@@ -1038,8 +1040,8 @@
         "ppts_decimal": 68,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 50,
-        "waiver_position": 6,
+        "waiver_budget_used": 51,
+        "waiver_position": 9,
         "wins": 10
       },
       "starters": [
@@ -1100,9 +1102,9 @@
       ],
       "reserve": [
         "11564",
-        "11655",
         "12487",
-        "13301"
+        "13301",
+        "9221"
       ],
       "roster_id": 7,
       "settings": {
@@ -1116,19 +1118,19 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 87,
-        "waiver_position": 9,
+        "waiver_position": 7,
         "wins": 9
       },
       "starters": [
         "6770",
-        "9221",
+        "8155",
         "4199",
         "7547",
         "7564",
-        "13394",
-        "9484",
-        "5846",
+        "12492",
         "10236",
+        "11729",
+        "12490",
         "8183"
       ],
       "taxi": null
@@ -1194,7 +1196,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
-        "waiver_position": 8,
+        "waiver_position": 6,
         "wins": 3
       },
       "starters": [
@@ -1205,9 +1207,9 @@
         "12514",
         "4037",
         "12518",
-        "12718",
+        "5947",
         "7611",
-        "5947"
+        "13269"
       ],
       "taxi": null
     },
@@ -1278,7 +1280,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 92,
-        "waiver_position": 10,
+        "waiver_position": 8,
         "wins": 7
       },
       "starters": [
@@ -1336,7 +1338,6 @@
         "9758"
       ],
       "reserve": [
-        "11604",
         "4017",
         "5859"
       ],
@@ -1358,11 +1359,11 @@
       "starters": [
         "9758",
         "13345",
-        "6790",
+        "12534",
         "7569",
         "13279",
         "12519",
-        "4993",
+        "11604",
         "12527",
         "8146",
         "11566"
@@ -14037,7 +14038,7 @@
     "11035": {
       "name": "Jordon Riley",
       "position": "DL",
-      "team": "GB",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -23781,7 +23782,7 @@
     "13603": {
       "name": "Gregory Desrosiers Jr.",
       "position": "RB",
-      "team": "NYG",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -25111,7 +25112,7 @@
     "6802": {
       "name": "A.J. Epenesa",
       "position": "DE",
-      "team": "PHI",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -57423,7 +57424,7 @@
     "7878": {
       "name": "Milo Eifler",
       "position": "LB",
-      "team": "SF",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -62162,7 +62163,7 @@
     "12860": {
       "name": "Theo Wease Jr.",
       "position": "WR",
-      "team": "LAC",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -72956,7 +72957,7 @@
     "6947": {
       "name": "K'Von Wallace",
       "position": "DB",
-      "team": "BAL",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -73264,7 +73265,7 @@
     "4390": {
       "name": "Matt Haack",
       "position": "P",
-      "team": "SEA",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -75212,7 +75213,7 @@
       "position": "QB",
       "team": "BAL",
       "status": "Active",
-      "active": true
+      "active": false
     },
     "2027": {
       "name": "Denico Autry",
@@ -87040,13 +87041,6 @@
       "status": "Inactive"
     },
     {
-      "id": "4683",
-      "name": "Aaron Bailey",
-      "position": "QB",
-      "team": "BAL",
-      "status": "Active"
-    },
-    {
       "id": "11548",
       "name": "Aaron Dykes",
       "position": "RB",
@@ -87947,13 +87941,6 @@
       "name": "Auden Tate",
       "position": "WR",
       "team": null,
-      "status": "Active"
-    },
-    {
-      "id": "11579",
-      "name": "Audric Estime",
-      "position": "RB",
-      "team": "NO",
       "status": "Active"
     },
     {
@@ -94134,7 +94121,7 @@
       "id": "13603",
       "name": "Gregory Desrosiers Jr.",
       "position": "RB",
-      "team": "NYG",
+      "team": null,
       "status": "Active"
     },
     {
@@ -101964,13 +101951,6 @@
       "status": "Active"
     },
     {
-      "id": "7600",
-      "name": "Pat Freiermuth",
-      "position": "TE",
-      "team": "PIT",
-      "status": "Active"
-    },
-    {
       "id": "7425",
       "name": "Patrick Carr",
       "position": "RB",
@@ -103378,6 +103358,13 @@
       "status": "Active"
     },
     {
+      "id": "13322",
+      "name": "Sam Roush",
+      "position": "TE",
+      "team": "CHI",
+      "status": "Active"
+    },
+    {
       "id": "11957",
       "name": "Sam Schnee",
       "position": "WR",
@@ -104725,7 +104712,7 @@
       "id": "12860",
       "name": "Theo Wease Jr.",
       "position": "WR",
-      "team": "LAC",
+      "team": null,
       "status": "Active"
     },
     {
@@ -106308,13 +106295,6 @@
       "name": "Xavier Loyd",
       "position": "WR",
       "team": null,
-      "status": "Active"
-    },
-    {
-      "id": "12520",
-      "name": "Xavier Restrepo",
-      "position": "WR",
-      "team": "TEN",
       "status": "Active"
     },
     {

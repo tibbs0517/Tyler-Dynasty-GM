@@ -63,13 +63,6 @@
     "status": "Inactive"
   },
   {
-    "id": "4683",
-    "name": "Aaron Bailey",
-    "position": "QB",
-    "team": "BAL",
-    "status": "Active"
-  },
-  {
     "id": "11548",
     "name": "Aaron Dykes",
     "position": "RB",
@@ -970,13 +963,6 @@
     "name": "Auden Tate",
     "position": "WR",
     "team": null,
-    "status": "Active"
-  },
-  {
-    "id": "11579",
-    "name": "Audric Estime",
-    "position": "RB",
-    "team": "NO",
     "status": "Active"
   },
   {
@@ -7157,7 +7143,7 @@
     "id": "13603",
     "name": "Gregory Desrosiers Jr.",
     "position": "RB",
-    "team": "NYG",
+    "team": null,
     "status": "Active"
   },
   {
@@ -14987,13 +14973,6 @@
     "status": "Active"
   },
   {
-    "id": "7600",
-    "name": "Pat Freiermuth",
-    "position": "TE",
-    "team": "PIT",
-    "status": "Active"
-  },
-  {
     "id": "7425",
     "name": "Patrick Carr",
     "position": "RB",
@@ -16401,6 +16380,13 @@
     "status": "Active"
   },
   {
+    "id": "13322",
+    "name": "Sam Roush",
+    "position": "TE",
+    "team": "CHI",
+    "status": "Active"
+  },
+  {
     "id": "11957",
     "name": "Sam Schnee",
     "position": "WR",
@@ -17748,7 +17734,7 @@
     "id": "12860",
     "name": "Theo Wease Jr.",
     "position": "WR",
-    "team": "LAC",
+    "team": null,
     "status": "Active"
   },
   {
@@ -19331,13 +19317,6 @@
     "name": "Xavier Loyd",
     "position": "WR",
     "team": null,
-    "status": "Active"
-  },
-  {
-    "id": "12520",
-    "name": "Xavier Restrepo",
-    "position": "WR",
-    "team": "TEN",
     "status": "Active"
   },
   {
