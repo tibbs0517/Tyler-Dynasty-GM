@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-12-12 15:17:58
+Generated: 2026-12-13 06:12:28
 
 ---
 
@@ -9,7 +9,7 @@ Generated: 2026-12-12 15:17:58
 League: The Fantasy Football League
 Season: 2026
 Teams: 10
-Available Players: 2801
+Available Players: 2802
 
 ---
 
@@ -17,7 +17,7 @@ Available Players: 2801
 
 Trades: 0
 Waiver Claims: 0
-Free Agent Moves: 2
+Free Agent Moves: 3
 
 ---
 
@@ -42,6 +42,7 @@ No trades.
 
 ## Recently Dropped Players
 
+- Elic Ayomanor
 - DJ Uiagalelei
 - Cooper Kupp
 
@@ -49,6 +50,7 @@ No trades.
 
 ## Most Active Managers
 
+- theFalIeniD: 1 moves
 - tylerhjensen: 1 moves
 - SammyA: 1 moves
 

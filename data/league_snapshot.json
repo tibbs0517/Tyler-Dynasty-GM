@@ -65,6 +65,10 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
+    "shard": 470,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -111,27 +115,18 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 470,
-    "sport": "nfl",
-    "last_message_id": "1436843554486894592",
+    "last_message_id": "1437714081065766912",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796932707953,
+    "last_message_time": 1797140257663,
     "last_pinned_message_id": null,
-    "draft_id": "1326711861202161664",
     "last_read_id": null,
+    "draft_id": "1326711861202161664",
     "previous_league_id": "1228352285197746179",
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -156,6 +151,11 @@
       "BN",
       "BN"
     ],
+    "group_id": null,
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "users": [
@@ -658,7 +658,8 @@
       ],
       "reserve": [
         "8154",
-        "9226"
+        "9226",
+        "9487"
       ],
       "roster_id": 1,
       "settings": {
@@ -679,12 +680,12 @@
         "11560",
         "4034",
         "7594",
-        "9487",
+        "8134",
         "11620",
         "2449",
         "5001",
         "8228",
-        "8134",
+        "13317",
         "11563"
       ],
       "taxi": null
@@ -859,7 +860,6 @@
         "11783",
         "12484",
         "12498",
-        "12499",
         "12501",
         "12507",
         "12517",
@@ -1200,12 +1200,12 @@
       "starters": [
         "4943",
         "0",
-        "0",
+        "6806",
         "8148",
         "12514",
         "4037",
         "12518",
-        "0",
+        "12718",
         "7611",
         "5947"
       ],

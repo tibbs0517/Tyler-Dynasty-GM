@@ -65,6 +65,10 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
+    "shard": 470,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -111,27 +115,18 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 470,
-    "sport": "nfl",
-    "last_message_id": "1436843554486894592",
+    "last_message_id": "1437714081065766912",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796932707953,
+    "last_message_time": 1797140257663,
     "last_pinned_message_id": null,
-    "draft_id": "1326711861202161664",
     "last_read_id": null,
+    "draft_id": "1326711861202161664",
     "previous_league_id": "1228352285197746179",
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -156,6 +151,11 @@
       "BN",
       "BN"
     ],
+    "group_id": null,
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "users": [
@@ -658,7 +658,8 @@
       ],
       "reserve": [
         "8154",
-        "9226"
+        "9226",
+        "9487"
       ],
       "roster_id": 1,
       "settings": {
@@ -679,12 +680,12 @@
         "11560",
         "4034",
         "7594",
-        "9487",
+        "8134",
         "11620",
         "2449",
         "5001",
         "8228",
-        "8134",
+        "13317",
         "11563"
       ],
       "taxi": null
@@ -859,7 +860,6 @@
         "11783",
         "12484",
         "12498",
-        "12499",
         "12501",
         "12507",
         "12517",
@@ -1200,12 +1200,12 @@
       "starters": [
         "4943",
         "0",
-        "0",
+        "6806",
         "8148",
         "12514",
         "4037",
         "12518",
-        "0",
+        "12718",
         "7611",
         "5947"
       ],
@@ -10013,7 +10013,7 @@
       "name": "Eyioma Uwazurike",
       "position": "DL",
       "team": "DEN",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "6750": {
@@ -13121,7 +13121,7 @@
       "name": "Penei Sewell",
       "position": "T",
       "team": "DET",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "7822": {
@@ -15234,7 +15234,7 @@
     "13058": {
       "name": "Cam Horsley",
       "position": "DT",
-      "team": "TEN",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -15263,7 +15263,7 @@
       "name": "Isiah Pacheco",
       "position": "RB",
       "team": "DET",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "2713": {
@@ -17909,7 +17909,7 @@
       "name": "Samson Ebukam",
       "position": "DE",
       "team": "ATL",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "8921": {
@@ -20149,7 +20149,7 @@
       "name": "Jonathan Ford",
       "position": "DL",
       "team": "GB",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "7285": {
@@ -23838,7 +23838,7 @@
       "name": "Luke McCaffrey",
       "position": "WR",
       "team": "WAS",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "11457": {
@@ -25692,7 +25692,7 @@
     "5938": {
       "name": "Lil'Jordan Humphrey",
       "position": "WR",
-      "team": null,
+      "team": "DEN",
       "status": "Active",
       "active": true
     },
@@ -39329,7 +39329,7 @@
       "name": "Tyrone Tracy Jr.",
       "position": "RB",
       "team": "NYG",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "5345": {
@@ -54099,7 +54099,7 @@
       "name": "Jacob Monk",
       "position": "OL",
       "team": "GB",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "946": {
@@ -60490,7 +60490,7 @@
       "name": "Tank Bigsby",
       "position": "RB",
       "team": "PHI",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "10935": {
@@ -75672,7 +75672,7 @@
     "12269": {
       "name": "Brandon Codrington",
       "position": "DB",
-      "team": null,
+      "team": "SF",
       "status": "Active",
       "active": true
     },
@@ -83792,7 +83792,7 @@
     "12103": {
       "name": "Jordan Miller",
       "position": "DT",
-      "team": "DEN",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -84612,7 +84612,7 @@
       "name": "Joe Bachie",
       "position": "LB",
       "team": "DET",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "8166": {
@@ -85059,7 +85059,7 @@
     "10988": {
       "name": "Cameron Mitchell",
       "position": "DB",
-      "team": "IND",
+      "team": null,
       "status": "Inactive",
       "active": true
     },
@@ -93277,6 +93277,13 @@
       "status": "Inactive"
     },
     {
+      "id": "12499",
+      "name": "Elic Ayomanor",
+      "position": "WR",
+      "team": "TEN",
+      "status": "Active"
+    },
+    {
       "id": "12521",
       "name": "Elijah Arroyo",
       "position": "TE",
@@ -99559,7 +99566,7 @@
       "id": "5938",
       "name": "Lil'Jordan Humphrey",
       "position": "WR",
-      "team": null,
+      "team": "DEN",
       "status": "Active"
     },
     {
@@ -99735,7 +99742,7 @@
       "name": "Luke McCaffrey",
       "position": "WR",
       "team": "WAS",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "id": "9481",

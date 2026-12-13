@@ -8641,7 +8641,7 @@
     "name": "Eyioma Uwazurike",
     "position": "DL",
     "team": "DEN",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "6750": {
@@ -11749,7 +11749,7 @@
     "name": "Penei Sewell",
     "position": "T",
     "team": "DET",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "7822": {
@@ -13862,7 +13862,7 @@
   "13058": {
     "name": "Cam Horsley",
     "position": "DT",
-    "team": "TEN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -13891,7 +13891,7 @@
     "name": "Isiah Pacheco",
     "position": "RB",
     "team": "DET",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "2713": {
@@ -16537,7 +16537,7 @@
     "name": "Samson Ebukam",
     "position": "DE",
     "team": "ATL",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "8921": {
@@ -18777,7 +18777,7 @@
     "name": "Jonathan Ford",
     "position": "DL",
     "team": "GB",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "7285": {
@@ -22466,7 +22466,7 @@
     "name": "Luke McCaffrey",
     "position": "WR",
     "team": "WAS",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "11457": {
@@ -24320,7 +24320,7 @@
   "5938": {
     "name": "Lil'Jordan Humphrey",
     "position": "WR",
-    "team": null,
+    "team": "DEN",
     "status": "Active",
     "active": true
   },
@@ -37957,7 +37957,7 @@
     "name": "Tyrone Tracy Jr.",
     "position": "RB",
     "team": "NYG",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "5345": {
@@ -52727,7 +52727,7 @@
     "name": "Jacob Monk",
     "position": "OL",
     "team": "GB",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "946": {
@@ -59118,7 +59118,7 @@
     "name": "Tank Bigsby",
     "position": "RB",
     "team": "PHI",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "10935": {
@@ -74300,7 +74300,7 @@
   "12269": {
     "name": "Brandon Codrington",
     "position": "DB",
-    "team": null,
+    "team": "SF",
     "status": "Active",
     "active": true
   },
@@ -82420,7 +82420,7 @@
   "12103": {
     "name": "Jordan Miller",
     "position": "DT",
-    "team": "DEN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -83240,7 +83240,7 @@
     "name": "Joe Bachie",
     "position": "LB",
     "team": "DET",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "8166": {
@@ -83687,7 +83687,7 @@
   "10988": {
     "name": "Cameron Mitchell",
     "position": "DB",
-    "team": "IND",
+    "team": null,
     "status": "Inactive",
     "active": true
   },

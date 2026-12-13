@@ -6300,6 +6300,13 @@
     "status": "Inactive"
   },
   {
+    "id": "12499",
+    "name": "Elic Ayomanor",
+    "position": "WR",
+    "team": "TEN",
+    "status": "Active"
+  },
+  {
     "id": "12521",
     "name": "Elijah Arroyo",
     "position": "TE",
@@ -12582,7 +12589,7 @@
     "id": "5938",
     "name": "Lil'Jordan Humphrey",
     "position": "WR",
-    "team": null,
+    "team": "DEN",
     "status": "Active"
   },
   {
@@ -12758,7 +12765,7 @@
     "name": "Luke McCaffrey",
     "position": "WR",
     "team": "WAS",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "9481",
