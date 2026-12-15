@@ -7143,7 +7143,7 @@
     "id": "13603",
     "name": "Gregory Desrosiers Jr.",
     "position": "RB",
-    "team": null,
+    "team": "LAC",
     "status": "Active"
   },
   {
@@ -14973,6 +14973,13 @@
     "status": "Active"
   },
   {
+    "id": "7600",
+    "name": "Pat Freiermuth",
+    "position": "TE",
+    "team": "PIT",
+    "status": "Active"
+  },
+  {
     "id": "7425",
     "name": "Patrick Carr",
     "position": "RB",
@@ -15795,7 +15802,7 @@
     "id": "12851",
     "name": "Rivaldo Fairweather",
     "position": "TE",
-    "team": null,
+    "team": "CHI",
     "status": "Active"
   },
   {

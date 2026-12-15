@@ -660,7 +660,7 @@
   "12739": {
     "name": "Tommy Akingbesote",
     "position": "DT",
-    "team": null,
+    "team": "NE",
     "status": "Active",
     "active": true
   },
@@ -22409,7 +22409,7 @@
   "13603": {
     "name": "Gregory Desrosiers Jr.",
     "position": "RB",
-    "team": null,
+    "team": "LAC",
     "status": "Active",
     "active": true
   },
@@ -41828,7 +41828,7 @@
     "name": "Denzel Perryman",
     "position": "LB",
     "team": "LAC",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "13651": {
@@ -67987,7 +67987,7 @@
     "name": "Chukwuebuka Godrick",
     "position": "OL",
     "team": "MIA",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "5286": {
@@ -77142,7 +77142,7 @@
   "12851": {
     "name": "Rivaldo Fairweather",
     "position": "TE",
-    "team": null,
+    "team": "CHI",
     "status": "Active",
     "active": true
   },

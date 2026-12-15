@@ -1255,7 +1255,7 @@
     "age": 22,
     "years_exp": 0,
     "active": true,
-    "injury_status": null,
+    "injury_status": "Out",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -6494,7 +6494,7 @@
     "age": 23,
     "years_exp": 0,
     "active": true,
-    "injury_status": null,
+    "injury_status": "Out",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -6841,7 +6841,7 @@
     "id": "13603",
     "name": "Gregory Desrosiers Jr.",
     "position": "RB",
-    "team": null,
+    "team": "LAC",
     "age": 25,
     "years_exp": 0,
     "active": true,
@@ -11304,7 +11304,7 @@
     "age": 28,
     "years_exp": 7,
     "active": true,
-    "injury_status": null,
+    "injury_status": "Out",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -13995,7 +13995,7 @@
     "age": 30,
     "years_exp": 9,
     "active": true,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -18200,6 +18200,19 @@
     "roster_id": null
   },
   {
+    "id": "7600",
+    "name": "Pat Freiermuth",
+    "position": "TE",
+    "team": "PIT",
+    "age": 28,
+    "years_exp": 5,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": false,
+    "roster_id": null
+  },
+  {
     "id": "13913",
     "name": "Patrick Gurd",
     "position": "TE",
@@ -18450,7 +18463,7 @@
     "id": "12851",
     "name": "Rivaldo Fairweather",
     "position": "TE",
-    "team": null,
+    "team": "CHI",
     "age": 24,
     "years_exp": 1,
     "active": true,
@@ -18922,7 +18935,7 @@
     "age": 30,
     "years_exp": 7,
     "active": true,
-    "injury_status": "Doubtful",
+    "injury_status": "Out",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -21782,7 +21795,7 @@
     "age": 23,
     "years_exp": 0,
     "active": true,
-    "injury_status": null,
+    "injury_status": "Out",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -29296,7 +29309,7 @@
     "age": 24,
     "years_exp": 0,
     "active": true,
-    "injury_status": null,
+    "injury_status": "Out",
     "bye_week": null,
     "rostered": false,
     "roster_id": null

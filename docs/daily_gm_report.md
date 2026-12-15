@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-12-14 10:24:49
+Generated: 2026-12-15 08:12:56
 
 ---
 
@@ -9,7 +9,7 @@ Generated: 2026-12-14 10:24:49
 League: The Fantasy Football League
 Season: 2026
 Teams: 10
-Available Players: 2799
+Available Players: 2800
 
 ---
 
@@ -17,7 +17,7 @@ Available Players: 2799
 
 Trades: 0
 Waiver Claims: 3
-Free Agent Moves: 3
+Free Agent Moves: 4
 
 ---
 
@@ -45,6 +45,7 @@ No trades.
 
 ## Recently Dropped Players
 
+- Pat Freiermuth
 - Elic Ayomanor
 - Sam Roush
 - DJ Uiagalelei
@@ -54,8 +55,8 @@ No trades.
 
 ## Most Active Managers
 
+- AnthonyJania: 3 moves
 - SammyA: 2 moves
-- AnthonyJania: 2 moves
 - theFalIeniD: 1 moves
 - tylerhjensen: 1 moves
 

@@ -27,7 +27,7 @@
       "playoff_type": 1,
       "taxi_slots": 0,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 13,
+      "last_scored_leg": 14,
       "daily_waivers_days": 5461,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -60,11 +60,15 @@
       "daily_waivers_base": 4,
       "reserve_slots": 4,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 14
+      "daily_waivers_last_ran": 15
     },
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
+    "shard": 470,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -111,20 +115,16 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 470,
-    "sport": "nfl",
-    "last_message_id": "1437751221745119232",
-    "draft_id": "1326711861202161664",
+    "last_message_id": "1438422418656870400",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797149112691,
+    "last_message_time": 1797309138506,
     "last_pinned_message_id": null,
+    "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
     "roster_positions": [
@@ -151,9 +151,9 @@
       "BN",
       "BN"
     ],
+    "group_id": null,
     "bracket_id": null,
     "bracket_overrides_id": null,
-    "group_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -625,8 +625,8 @@
       "keepers": null,
       "league_id": "1326711861197938688",
       "metadata": {
-        "record": "LLWLWWWLLWWLW",
-        "streak": "1W"
+        "record": "LLWLWWWLLWWLWL",
+        "streak": "1L"
       },
       "owner_id": "353394136252092416",
       "player_map": null,
@@ -647,7 +647,6 @@
         "5001",
         "7021",
         "7594",
-        "7600",
         "8134",
         "8136",
         "8137",
@@ -659,18 +658,17 @@
       ],
       "reserve": [
         "8154",
-        "9226",
-        "9487"
+        "9226"
       ],
       "roster_id": 1,
       "settings": {
-        "fpts": 1695,
-        "fpts_against": 1634,
-        "fpts_against_decimal": 60,
-        "fpts_decimal": 6,
-        "losses": 6,
-        "ppts": 1985,
-        "ppts_decimal": 4,
+        "fpts": 1830,
+        "fpts_against": 1784,
+        "fpts_against_decimal": 78,
+        "fpts_decimal": 0,
+        "losses": 7,
+        "ppts": 2149,
+        "ppts_decimal": 52,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 5,
@@ -697,8 +695,8 @@
       "league_id": "1326711861197938688",
       "metadata": {
         "allow_pn_scoring": "on",
-        "record": "LLLWLWWWWLLLW",
-        "streak": "1W"
+        "record": "LLLWLWWWWLLLWW",
+        "streak": "2W"
       },
       "owner_id": "334388238179381248",
       "player_map": null,
@@ -733,18 +731,18 @@
       ],
       "roster_id": 2,
       "settings": {
-        "fpts": 1605,
-        "fpts_against": 1641,
-        "fpts_against_decimal": 0,
-        "fpts_decimal": 94,
+        "fpts": 1730,
+        "fpts_against": 1760,
+        "fpts_against_decimal": 6,
+        "fpts_decimal": 56,
         "losses": 7,
-        "ppts": 1849,
-        "ppts_decimal": 68,
+        "ppts": 1996,
+        "ppts_decimal": 80,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 55,
         "waiver_position": 3,
-        "wins": 6
+        "wins": 7
       },
       "starters": [
         "6804",
@@ -767,8 +765,8 @@
       "metadata": {
         "allow_pn_news": "on",
         "allow_pn_scoring": "on",
-        "record": "LWLWLLWLLWLLW",
-        "streak": "1W"
+        "record": "LWLWLLWLLWLLWW",
+        "streak": "2W"
       },
       "owner_id": "429737370590400512",
       "player_map": null,
@@ -806,18 +804,18 @@
       ],
       "roster_id": 3,
       "settings": {
-        "fpts": 1567,
-        "fpts_against": 1637,
+        "fpts": 1730,
+        "fpts_against": 1752,
         "fpts_against_decimal": 56,
-        "fpts_decimal": 30,
+        "fpts_decimal": 38,
         "losses": 8,
-        "ppts": 1851,
-        "ppts_decimal": 84,
+        "ppts": 2053,
+        "ppts_decimal": 42,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 51,
         "waiver_position": 5,
-        "wins": 5
+        "wins": 6
       },
       "starters": [
         "4984",
@@ -843,9 +841,9 @@
         "allow_pn_inactive_starters": "off",
         "allow_pn_player_injury_status": "off",
         "allow_pn_scoring": "off",
-        "record": "WLLLLWLLLLLLL",
+        "record": "WLLLLWLLLLLLLL",
         "restrict_pn_scoring_starters_only": "off",
-        "streak": "7L"
+        "streak": "8L"
       },
       "owner_id": "798719789433487360",
       "player_map": null,
@@ -883,13 +881,13 @@
       ],
       "roster_id": 4,
       "settings": {
-        "fpts": 1337,
-        "fpts_against": 1728,
-        "fpts_against_decimal": 98,
-        "fpts_decimal": 88,
-        "losses": 11,
-        "ppts": 1623,
-        "ppts_decimal": 48,
+        "fpts": 1440,
+        "fpts_against": 1851,
+        "fpts_against_decimal": 14,
+        "fpts_decimal": 84,
+        "losses": 12,
+        "ppts": 1757,
+        "ppts_decimal": 56,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
@@ -915,8 +913,8 @@
       "keepers": null,
       "league_id": "1326711861197938688",
       "metadata": {
-        "record": "WWLLLWLWWLWWL",
-        "streak": "1L"
+        "record": "WWLLLWLWWLWWLW",
+        "streak": "1W"
       },
       "owner_id": "472427763857354752",
       "player_map": null,
@@ -954,18 +952,18 @@
       ],
       "roster_id": 5,
       "settings": {
-        "fpts": 1551,
-        "fpts_against": 1608,
-        "fpts_against_decimal": 2,
-        "fpts_decimal": 12,
+        "fpts": 1677,
+        "fpts_against": 1732,
+        "fpts_against_decimal": 74,
+        "fpts_decimal": 6,
         "losses": 6,
-        "ppts": 1812,
-        "ppts_decimal": 96,
+        "ppts": 1955,
+        "ppts_decimal": 10,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
         "waiver_position": 4,
-        "wins": 7
+        "wins": 8
       },
       "starters": [
         "3163",
@@ -990,8 +988,8 @@
         "p_nick_2306": "\ud83e\udd80\ud83e\uddb5\ud83c\udfff\u2019s",
         "p_nick_2749": "Raheem MustStart ",
         "p_nick_536": "Dude where\u2019s my ring? ",
-        "record": "LWWWWLWWWWWWL",
-        "streak": "1L"
+        "record": "LWWWWLWWWWWWLL",
+        "streak": "2L"
       },
       "owner_id": "429817971473403904",
       "player_map": null,
@@ -1031,13 +1029,13 @@
       ],
       "roster_id": 6,
       "settings": {
-        "fpts": 1755,
-        "fpts_against": 1553,
-        "fpts_against_decimal": 16,
-        "fpts_decimal": 96,
-        "losses": 3,
-        "ppts": 2036,
-        "ppts_decimal": 68,
+        "fpts": 1875,
+        "fpts_against": 1677,
+        "fpts_against_decimal": 78,
+        "fpts_decimal": 2,
+        "losses": 4,
+        "ppts": 2175,
+        "ppts_decimal": 44,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 51,
@@ -1066,9 +1064,9 @@
         "allow_pn_inactive_starters": "on",
         "allow_pn_player_injury_status": "on",
         "allow_pn_scoring": "on",
-        "record": "WWLWWLLWWWWWL",
+        "record": "WWLWWLLWWWWWLW",
         "restrict_pn_scoring_starters_only": "on",
-        "streak": "1L"
+        "streak": "1W"
       },
       "owner_id": "434689597088198656",
       "player_map": null,
@@ -1104,22 +1102,22 @@
         "11564",
         "12487",
         "13301",
-        "9221"
+        "9484"
       ],
       "roster_id": 7,
       "settings": {
-        "fpts": 1791,
-        "fpts_against": 1432,
-        "fpts_against_decimal": 30,
-        "fpts_decimal": 72,
+        "fpts": 1913,
+        "fpts_against": 1535,
+        "fpts_against_decimal": 26,
+        "fpts_decimal": 88,
         "losses": 4,
-        "ppts": 2147,
-        "ppts_decimal": 48,
+        "ppts": 2286,
+        "ppts_decimal": 4,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 87,
         "waiver_position": 7,
-        "wins": 9
+        "wins": 10
       },
       "starters": [
         "6770",
@@ -1129,7 +1127,7 @@
         "7564",
         "12492",
         "10236",
-        "11729",
+        "0",
         "12490",
         "8183"
       ],
@@ -1144,9 +1142,9 @@
         "allow_pn_news": "on",
         "allow_pn_player_injury_status": "on",
         "allow_pn_scoring": "on",
-        "record": "LLWLWLLLLLLWL",
+        "record": "LLWLWLLLLLLWLL",
         "restrict_pn_scoring_starters_only": "on",
-        "streak": "1L"
+        "streak": "2L"
       },
       "owner_id": "430171068452319232",
       "player_map": null,
@@ -1186,13 +1184,13 @@
       ],
       "roster_id": 8,
       "settings": {
-        "fpts": 1321,
-        "fpts_against": 1631,
-        "fpts_against_decimal": 99,
+        "fpts": 1436,
+        "fpts_against": 1795,
+        "fpts_against_decimal": 8,
         "fpts_decimal": 46,
-        "losses": 10,
-        "ppts": 1617,
-        "ppts_decimal": 32,
+        "losses": 11,
+        "ppts": 1754,
+        "ppts_decimal": 82,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
@@ -1228,9 +1226,9 @@
         "p_nick_4217": "On the block",
         "p_nick_5849": "Dead to me",
         "p_nick_745": "Keeper",
-        "record": "WLWWLWWLLLLWW",
+        "record": "WLWWLWWLLLLWWW",
         "restrict_pn_scoring_starters_only": "on",
-        "streak": "2W"
+        "streak": "3W"
       },
       "owner_id": "326192785587699712",
       "player_map": null,
@@ -1270,18 +1268,18 @@
       ],
       "roster_id": 9,
       "settings": {
-        "fpts": 1791,
-        "fpts_against": 1664,
-        "fpts_against_decimal": 88,
-        "fpts_decimal": 88,
+        "fpts": 1942,
+        "fpts_against": 1799,
+        "fpts_against_decimal": 82,
+        "fpts_decimal": 6,
         "losses": 6,
-        "ppts": 2022,
-        "ppts_decimal": 62,
+        "ppts": 2182,
+        "ppts_decimal": 80,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 92,
         "waiver_position": 8,
-        "wins": 7
+        "wins": 8
       },
       "starters": [
         "7523",
@@ -1306,8 +1304,8 @@
         "p_nick_7538": "Dawg",
         "p_nick_7794": "Capitan America",
         "p_nick_9225": "Tricycle Smallsby",
-        "record": "WWWLWLLWWWWLW",
-        "streak": "1W"
+        "record": "WWWLWLLWWWWLWL",
+        "streak": "1L"
       },
       "owner_id": "472188020636774400",
       "player_map": null,
@@ -1343,13 +1341,13 @@
       ],
       "roster_id": 10,
       "settings": {
-        "fpts": 1714,
-        "fpts_against": 1599,
-        "fpts_against_decimal": 96,
-        "fpts_decimal": 14,
-        "losses": 4,
-        "ppts": 2037,
-        "ppts_decimal": 58,
+        "fpts": 1838,
+        "fpts_against": 1725,
+        "fpts_against_decimal": 90,
+        "fpts_decimal": 86,
+        "losses": 5,
+        "ppts": 2191,
+        "ppts_decimal": 52,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 4,
@@ -2033,7 +2031,7 @@
     "12739": {
       "name": "Tommy Akingbesote",
       "position": "DT",
-      "team": null,
+      "team": "NE",
       "status": "Active",
       "active": true
     },
@@ -23782,7 +23780,7 @@
     "13603": {
       "name": "Gregory Desrosiers Jr.",
       "position": "RB",
-      "team": null,
+      "team": "LAC",
       "status": "Active",
       "active": true
     },
@@ -43201,7 +43199,7 @@
       "name": "Denzel Perryman",
       "position": "LB",
       "team": "LAC",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "13651": {
@@ -69360,7 +69358,7 @@
       "name": "Chukwuebuka Godrick",
       "position": "OL",
       "team": "MIA",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "5286": {
@@ -78515,7 +78513,7 @@
     "12851": {
       "name": "Rivaldo Fairweather",
       "position": "TE",
-      "team": null,
+      "team": "CHI",
       "status": "Active",
       "active": true
     },
@@ -94121,7 +94119,7 @@
       "id": "13603",
       "name": "Gregory Desrosiers Jr.",
       "position": "RB",
-      "team": null,
+      "team": "LAC",
       "status": "Active"
     },
     {
@@ -101951,6 +101949,13 @@
       "status": "Active"
     },
     {
+      "id": "7600",
+      "name": "Pat Freiermuth",
+      "position": "TE",
+      "team": "PIT",
+      "status": "Active"
+    },
+    {
       "id": "7425",
       "name": "Patrick Carr",
       "position": "RB",
@@ -102773,7 +102778,7 @@
       "id": "12851",
       "name": "Rivaldo Fairweather",
       "position": "TE",
-      "team": null,
+      "team": "CHI",
       "status": "Active"
     },
     {
