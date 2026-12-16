@@ -40742,7 +40742,7 @@
   "12457": {
     "name": "Jaydon Blue",
     "position": "RB",
-    "team": null,
+    "team": "NO",
     "status": "Active",
     "active": true
   },
@@ -57500,7 +57500,7 @@
   "13357": {
     "name": "Lance Mason",
     "position": "TE",
-    "team": null,
+    "team": "NE",
     "status": "Active",
     "active": true
   },
@@ -78163,7 +78163,7 @@
   },
   "12267": {
     "name": "Qadir Ismail",
-    "position": "WR",
+    "position": "TE",
     "team": "CHI",
     "status": "Active",
     "active": true

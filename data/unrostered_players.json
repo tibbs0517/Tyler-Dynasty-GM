@@ -2338,13 +2338,6 @@
     "status": "Active"
   },
   {
-    "id": "8111",
-    "name": "Cade Otton",
-    "position": "TE",
-    "team": "TB",
-    "status": "Active"
-  },
-  {
     "id": "12285",
     "name": "Cade Peterson",
     "position": "QB",
@@ -3168,6 +3161,13 @@
     "name": "Chris Pierce",
     "position": "TE",
     "team": null,
+    "status": "Active"
+  },
+  {
+    "id": "10219",
+    "name": "Chris Rodriguez Jr.",
+    "position": "RB",
+    "team": "JAX",
     "status": "Active"
   },
   {
@@ -5464,6 +5464,13 @@
     "name": "Devin Ross",
     "position": "WR",
     "team": null,
+    "status": "Active"
+  },
+  {
+    "id": "6130",
+    "name": "Devin Singletary",
+    "position": "RB",
+    "team": "NYG",
     "status": "Active"
   },
   {
@@ -9079,6 +9086,13 @@
     "status": "Injured Reserve"
   },
   {
+    "id": "7049",
+    "name": "Jauan Jennings",
+    "position": "WR",
+    "team": null,
+    "status": "Active"
+  },
+  {
     "id": "2939",
     "name": "Javess Blue",
     "position": "WR",
@@ -9128,13 +9142,6 @@
     "status": "Active"
   },
   {
-    "id": "11588",
-    "name": "Jawhar Jordan",
-    "position": "RB",
-    "team": "HOU",
-    "status": "Active"
-  },
-  {
     "id": "2767",
     "name": "Jawon Chisholm",
     "position": "RB",
@@ -9173,7 +9180,7 @@
     "id": "12457",
     "name": "Jaydon Blue",
     "position": "RB",
-    "team": null,
+    "team": "NO",
     "status": "Active"
   },
   {
@@ -12302,7 +12309,7 @@
     "id": "13357",
     "name": "Lance Mason",
     "position": "TE",
-    "team": null,
+    "team": "NE",
     "status": "Active"
   },
   {
@@ -15255,7 +15262,7 @@
   {
     "id": "12267",
     "name": "Qadir Ismail",
-    "position": "WR",
+    "position": "TE",
     "team": "CHI",
     "status": "Active"
   },
@@ -15411,13 +15418,6 @@
     "name": "Raheem Mostert",
     "position": "RB",
     "team": null,
-    "status": "Active"
-  },
-  {
-    "id": "12472",
-    "name": "Raheim Sanders",
-    "position": "RB",
-    "team": "CLE",
     "status": "Active"
   },
   {
@@ -16874,6 +16874,13 @@
     "name": "Sione Houma",
     "position": "RB",
     "team": null,
+    "status": "Active"
+  },
+  {
+    "id": "11729",
+    "name": "Sione Vaki",
+    "position": "RB",
+    "team": "DET",
     "status": "Active"
   },
   {

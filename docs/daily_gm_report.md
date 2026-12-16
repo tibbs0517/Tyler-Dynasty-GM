@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-12-16 04:03:03
+Generated: 2026-12-16 15:45:38
 
 ---
 
@@ -9,15 +9,15 @@ Generated: 2026-12-16 04:03:03
 League: The Fantasy Football League
 Season: 2026
 Teams: 10
-Available Players: 2800
+Available Players: 2801
 
 ---
 
 ## League Activity
 
 Trades: 0
-Waiver Claims: 3
-Free Agent Moves: 4
+Waiver Claims: 0
+Free Agent Moves: 1
 
 ---
 
@@ -37,28 +37,18 @@ No trades.
 
 ## Top Waiver Claims
 
-- Audric Estime → SammyA
-- Xavier Restrepo → AnthonyJania
-- Pat Freiermuth → AnthonyJania
 
 ---
 
 ## Recently Dropped Players
 
-- Pat Freiermuth
-- Elic Ayomanor
-- Sam Roush
-- DJ Uiagalelei
-- Cooper Kupp
+- Chris Rodriguez Jr.
 
 ---
 
 ## Most Active Managers
 
-- AnthonyJania: 3 moves
-- SammyA: 2 moves
-- theFalIeniD: 1 moves
-- tylerhjensen: 1 moves
+- SammyA: 1 moves
 
 ---
 
