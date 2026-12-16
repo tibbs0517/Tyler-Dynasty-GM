@@ -2871,7 +2871,7 @@
   },
   "1370": {
     "name": "William Campbell",
-    "position": "G",
+    "position": "RB",
     "team": null,
     "status": "Inactive",
     "active": false
@@ -3362,7 +3362,7 @@
   "11855": {
     "name": "Amari Gainer",
     "position": "LB",
-    "team": "MIA",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -6113,7 +6113,7 @@
   "11311": {
     "name": "Jason Brownlee",
     "position": "WR",
-    "team": null,
+    "team": "LV",
     "status": "Active",
     "active": true
   },
@@ -12665,7 +12665,7 @@
   "11035": {
     "name": "Jordon Riley",
     "position": "DL",
-    "team": null,
+    "team": "GB",
     "status": "Active",
     "active": true
   },
@@ -17076,7 +17076,7 @@
     "name": "Jalyx Hunt",
     "position": "DL",
     "team": "PHI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "12720": {
@@ -17860,7 +17860,7 @@
     "name": "Blake Freeland",
     "position": "OL",
     "team": "NYJ",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "7304": {
@@ -21115,7 +21115,7 @@
     "name": "Gavin Bartholomew",
     "position": "TE",
     "team": "MIN",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "8068": {
@@ -23739,7 +23739,7 @@
   "6802": {
     "name": "A.J. Epenesa",
     "position": "DE",
-    "team": null,
+    "team": "PHI",
     "status": "Active",
     "active": true
   },
@@ -23943,7 +23943,7 @@
     "name": "Blake Fisher",
     "position": "OL",
     "team": "HOU",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "13299": {
@@ -27099,7 +27099,7 @@
   "8285": {
     "name": "Josh Ross",
     "position": "LB",
-    "team": null,
+    "team": "MIN",
     "status": "Active",
     "active": true
   },
@@ -30775,7 +30775,7 @@
     "name": "Dee Alford",
     "position": "DB",
     "team": "BUF",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "6128": {
@@ -31404,7 +31404,7 @@
   "13110": {
     "name": "Zach Horton",
     "position": "TE",
-    "team": null,
+    "team": "LAR",
     "status": "Active",
     "active": true
   },
@@ -36227,7 +36227,7 @@
   "12125": {
     "name": "Mark Perry",
     "position": "DB",
-    "team": null,
+    "team": "SEA",
     "status": "Active",
     "active": true
   },
@@ -37662,7 +37662,7 @@
   "11325": {
     "name": "Reese Taylor",
     "position": "CB",
-    "team": null,
+    "team": "BUF",
     "status": "Active",
     "active": true
   },
@@ -43725,7 +43725,7 @@
     "name": "Jonathan Greenard",
     "position": "DE",
     "team": "PHI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "2356": {
@@ -50829,7 +50829,7 @@
   "13519": {
     "name": "DeMonte Capehart",
     "position": "DT",
-    "team": "TB",
+    "team": "TEN",
     "status": "Active",
     "active": true
   },
@@ -52026,7 +52026,7 @@
   "8857": {
     "name": "Kader Kohou",
     "position": "CB",
-    "team": "BUF",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -54504,7 +54504,7 @@
   "12154": {
     "name": "Messiah Swinson",
     "position": "TE",
-    "team": null,
+    "team": "CAR",
     "status": "Active",
     "active": true
   },
@@ -57570,7 +57570,7 @@
   "12790": {
     "name": "John Bullock",
     "position": "LB",
-    "team": null,
+    "team": "HOU",
     "status": "Active",
     "active": true
   },
@@ -59544,8 +59544,8 @@
   "14078": {
     "name": "Xavier Williams",
     "position": "DB",
-    "team": null,
-    "status": "Inactive",
+    "team": "GB",
+    "status": "Active",
     "active": true
   },
   "3548": {
@@ -60790,7 +60790,7 @@
   "12860": {
     "name": "Theo Wease Jr.",
     "position": "WR",
-    "team": null,
+    "team": "LAC",
     "status": "Active",
     "active": true
   },
@@ -61980,7 +61980,7 @@
   "13066": {
     "name": "Ben Sauls",
     "position": "K",
-    "team": null,
+    "team": "NYG",
     "status": "Active",
     "active": true
   },
@@ -62540,7 +62540,7 @@
   "2327": {
     "name": "Bud Dupree",
     "position": "LB",
-    "team": "LAC",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -70156,7 +70156,7 @@
   "7559": {
     "name": "Ihmir Smith-Marsette",
     "position": "WR",
-    "team": "BAL",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -71584,7 +71584,7 @@
   "6947": {
     "name": "K'Von Wallace",
     "position": "DB",
-    "team": null,
+    "team": "BAL",
     "status": "Active",
     "active": true
   },
@@ -73276,10 +73276,10 @@
     "active": false
   },
   "5113": {
-    "name": "Cedrick Wilson",
+    "name": "Cedrick Wilson Jr.",
     "position": "WR",
-    "team": null,
-    "status": "Inactive",
+    "team": "DET",
+    "status": "Active",
     "active": true
   },
   "11783": {
@@ -74958,7 +74958,7 @@
   "7664": {
     "name": "Christian Barmore",
     "position": "DT",
-    "team": "NE",
+    "team": "HOU",
     "status": "Active",
     "active": true
   },
@@ -75588,7 +75588,7 @@
   "11481": {
     "name": "Natrone Brooks",
     "position": "CB",
-    "team": null,
+    "team": "ARI",
     "status": "Active",
     "active": true
   },
@@ -76744,7 +76744,7 @@
     "name": "Stephen Carlson",
     "position": "TE",
     "team": "CHI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "7207": {
@@ -77541,7 +77541,7 @@
   "12069": {
     "name": "Gottlieb Ayedze",
     "position": "T",
-    "team": null,
+    "team": "MIA",
     "status": "Active",
     "active": true
   },
@@ -85522,7 +85522,7 @@
     "name": "Devin Bush",
     "position": "LB",
     "team": "CHI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "12557": {

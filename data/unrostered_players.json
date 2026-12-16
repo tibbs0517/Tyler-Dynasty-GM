@@ -2759,10 +2759,10 @@
   },
   {
     "id": "5113",
-    "name": "Cedrick Wilson",
+    "name": "Cedrick Wilson Jr.",
     "position": "WR",
-    "team": null,
-    "status": "Inactive"
+    "team": "DET",
+    "status": "Active"
   },
   {
     "id": "11081",
@@ -6920,7 +6920,7 @@
     "name": "Gavin Bartholomew",
     "position": "TE",
     "team": "MIN",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "12149",
@@ -7437,7 +7437,7 @@
     "id": "7559",
     "name": "Ihmir Smith-Marsette",
     "position": "WR",
-    "team": "BAL",
+    "team": null,
     "status": "Active"
   },
   {
@@ -9033,7 +9033,7 @@
     "id": "11311",
     "name": "Jason Brownlee",
     "position": "WR",
-    "team": null,
+    "team": "LV",
     "status": "Active"
   },
   {
@@ -13779,7 +13779,7 @@
     "id": "12154",
     "name": "Messiah Swinson",
     "position": "TE",
-    "team": null,
+    "team": "CAR",
     "status": "Active"
   },
   {
@@ -17014,7 +17014,7 @@
     "name": "Stephen Carlson",
     "position": "TE",
     "team": "CHI",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "12756",
@@ -17741,7 +17741,7 @@
     "id": "12860",
     "name": "Theo Wease Jr.",
     "position": "WR",
-    "team": null,
+    "team": "LAC",
     "status": "Active"
   },
   {
@@ -19449,7 +19449,7 @@
     "id": "13110",
     "name": "Zach Horton",
     "position": "TE",
-    "team": null,
+    "team": "LAR",
     "status": "Active"
   },
   {
