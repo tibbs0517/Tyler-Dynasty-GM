@@ -2956,7 +2956,7 @@
   "8116": {
     "name": "Pierre Strong Jr.",
     "position": "RB",
-    "team": null,
+    "team": "PIT",
     "status": "Active",
     "active": true
   },
@@ -5049,7 +5049,7 @@
   "11145": {
     "name": "Tanner Brown",
     "position": "K",
-    "team": "NO",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -35156,7 +35156,7 @@
   "13829": {
     "name": "David Blay Jr.",
     "position": "DT",
-    "team": null,
+    "team": "TB",
     "status": "Active",
     "active": true
   },
@@ -35716,7 +35716,7 @@
   "12054": {
     "name": "Jimmy Ciarlo",
     "position": "LB",
-    "team": "TEN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -45334,8 +45334,8 @@
   "12115": {
     "name": "Dell Pettus",
     "position": "DB",
-    "team": null,
-    "status": "Inactive",
+    "team": "BUF",
+    "status": "Active",
     "active": true
   },
   "2558": {
@@ -53700,7 +53700,7 @@
     "name": "Bryan Hudson",
     "position": "OL",
     "team": "NYG",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "4591": {
@@ -63422,7 +63422,7 @@
   "11052": {
     "name": "Jaylon Jones",
     "position": "DB",
-    "team": null,
+    "team": "TEN",
     "status": "Active",
     "active": true
   },
