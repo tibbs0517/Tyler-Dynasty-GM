@@ -55402,8 +55402,8 @@
     "active": true,
     "injury_status": null,
     "bye_week": null,
-    "rostered": true,
-    "roster_id": 6
+    "rostered": false,
+    "roster_id": null
   },
   "12540": {
     "id": "12540",
@@ -63436,8 +63436,8 @@
     "active": true,
     "injury_status": null,
     "bye_week": null,
-    "rostered": false,
-    "roster_id": null
+    "rostered": true,
+    "roster_id": 6
   },
   "6932": {
     "id": "6932",

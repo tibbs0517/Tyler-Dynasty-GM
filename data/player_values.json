@@ -3066,20 +3066,6 @@
     "gm_score": 80
   },
   {
-    "id": "11577",
-    "name": "Will Shipley",
-    "position": "RB",
-    "team": "PHI",
-    "age": 24,
-    "years_exp": 2,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": true,
-    "roster_id": 6,
-    "gm_score": 80
-  },
-  {
     "id": "11163",
     "name": "Tim DeMorat",
     "position": "QB",
@@ -3161,6 +3147,20 @@
     "bye_week": null,
     "rostered": false,
     "roster_id": null,
+    "gm_score": 80
+  },
+  {
+    "id": "12787",
+    "name": "Josh Williams",
+    "position": "RB",
+    "team": "TB",
+    "age": 25,
+    "years_exp": 1,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": true,
+    "roster_id": 6,
     "gm_score": 80
   },
   {
@@ -25550,6 +25550,20 @@
     "gm_score": 60
   },
   {
+    "id": "11577",
+    "name": "Will Shipley",
+    "position": "RB",
+    "team": "PHI",
+    "age": 24,
+    "years_exp": 2,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": false,
+    "roster_id": null,
+    "gm_score": 60
+  },
+  {
     "id": "11102",
     "name": "Charles McClelland",
     "position": "RB",
@@ -25808,20 +25822,6 @@
     "team": null,
     "age": null,
     "years_exp": 0,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": false,
-    "roster_id": null,
-    "gm_score": 60
-  },
-  {
-    "id": "12787",
-    "name": "Josh Williams",
-    "position": "RB",
-    "team": "TB",
-    "age": 25,
-    "years_exp": 1,
     "active": true,
     "injury_status": null,
     "bye_week": null,

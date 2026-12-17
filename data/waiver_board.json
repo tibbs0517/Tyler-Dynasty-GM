@@ -8099,19 +8099,6 @@
     "roster_id": null
   },
   {
-    "id": "12787",
-    "name": "Josh Williams",
-    "position": "RB",
-    "team": "TB",
-    "age": 25,
-    "years_exp": 1,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": false,
-    "roster_id": null
-  },
-  {
     "id": "7045",
     "name": "Joshua Kelley",
     "position": "RB",
@@ -11771,6 +11758,19 @@
     "team": null,
     "age": 26,
     "years_exp": 3,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": false,
+    "roster_id": null
+  },
+  {
+    "id": "11577",
+    "name": "Will Shipley",
+    "position": "RB",
+    "team": "PHI",
+    "age": 24,
+    "years_exp": 2,
     "active": true,
     "injury_status": null,
     "bye_week": null,

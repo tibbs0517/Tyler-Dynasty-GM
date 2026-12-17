@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-12-17 02:58:09
+Generated: 2026-12-17 09:24:05
 
 ---
 
@@ -16,7 +16,7 @@ Available Players: 2801
 ## League Activity
 
 Trades: 0
-Waiver Claims: 0
+Waiver Claims: 2
 Free Agent Moves: 1
 
 ---
@@ -37,18 +37,22 @@ No trades.
 
 ## Top Waiver Claims
 
+- Josh Williams → SammyA
+- Josh Williams → tylergratz
 
 ---
 
 ## Recently Dropped Players
 
+- Will Shipley
 - Chris Rodriguez Jr.
 
 ---
 
 ## Most Active Managers
 
-- SammyA: 1 moves
+- SammyA: 2 moves
+- tylergratz: 1 moves
 
 ---
 
