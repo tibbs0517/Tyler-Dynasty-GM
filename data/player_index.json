@@ -18392,7 +18392,7 @@
     "name": "Trey Hendrickson",
     "position": "DE",
     "team": "BAL",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "12867": {
@@ -74167,7 +74167,7 @@
   "5230": {
     "name": "Michael Badgley",
     "position": "K",
-    "team": null,
+    "team": "PIT",
     "status": "Active",
     "active": true
   },
