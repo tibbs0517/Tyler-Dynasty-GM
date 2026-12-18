@@ -113,8 +113,8 @@
     },
     "season": "2026",
     "season_type": "regular",
-    "sport": "nfl",
     "shard": 470,
+    "sport": "nfl",
     "last_message_id": "1439347429580234752",
     "draft_id": "1326711861202161664",
     "last_author_avatar": "e3ce63b9b89745fd3909185246f956a2",
@@ -127,11 +127,7 @@
     "last_pinned_message_id": null,
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
-    "bracket_id": 1438818285658308608,
-    "bracket_overrides_id": null,
     "group_id": null,
-    "loser_bracket_id": 1438818285662502912,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -156,6 +152,10 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438818285658308608,
+    "bracket_overrides_id": null,
+    "loser_bracket_id": 1438818285662502912,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "users": [
@@ -1357,10 +1357,10 @@
         "6790",
         "7569",
         "13279",
-        "8146",
+        "11635",
         "11604",
         "12527",
-        "13298",
+        "3198",
         "11566"
       ],
       "taxi": null
@@ -78231,7 +78231,7 @@
       "name": "Derwin James Jr.",
       "position": "DB",
       "team": "LAC",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "4403": {
