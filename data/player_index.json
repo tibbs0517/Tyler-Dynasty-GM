@@ -13702,7 +13702,7 @@
     "name": "Will Mallory",
     "position": "TE",
     "team": "IND",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "12153": {
@@ -26434,7 +26434,7 @@
   "13680": {
     "name": "Bishop Fitzgerald",
     "position": "DB",
-    "team": "PIT",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -29073,7 +29073,7 @@
   "4148": {
     "name": "Carl Lawson",
     "position": "DE",
-    "team": "IND",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -70493,7 +70493,7 @@
     "name": "Tyler Loop",
     "position": "K",
     "team": "BAL",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "5898": {
@@ -75715,7 +75715,7 @@
     "name": "Micheal Clemons",
     "position": "DL",
     "team": "IND",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "2123": {
@@ -79907,7 +79907,7 @@
   "13652": {
     "name": "Jalen Hunt",
     "position": "DL",
-    "team": "NO",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -81139,7 +81139,7 @@
   "12889": {
     "name": "Beaux Collins",
     "position": "WR",
-    "team": "ATL",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -85010,7 +85010,7 @@
   "7922": {
     "name": "Riley Patterson",
     "position": "K",
-    "team": "BAL",
+    "team": null,
     "status": "Active",
     "active": true
   },

@@ -1221,7 +1221,7 @@
     "id": "12889",
     "name": "Beaux Collins",
     "position": "WR",
-    "team": "ATL",
+    "team": null,
     "status": "Active"
   },
   {
@@ -19205,7 +19205,7 @@
     "name": "Will Mallory",
     "position": "TE",
     "team": "IND",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "13662",

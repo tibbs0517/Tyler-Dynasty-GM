@@ -124,12 +124,14 @@
     "last_message_text_map": null,
     "last_message_time": 1797625406566,
     "last_pinned_message_id": null,
-    "draft_id": "1326711861202161664",
     "last_read_id": null,
+    "draft_id": "1326711861202161664",
     "previous_league_id": "1228352285197746179",
     "bracket_id": 1438818285658308608,
     "bracket_overrides_id": null,
     "group_id": null,
+    "loser_bracket_id": 1438818285662502912,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -154,8 +156,6 @@
       "BN",
       "BN"
     ],
-    "loser_bracket_id": 1438818285662502912,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "users": [
@@ -15070,7 +15070,7 @@
       "name": "Will Mallory",
       "position": "TE",
       "team": "IND",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "12153": {
@@ -27802,7 +27802,7 @@
     "13680": {
       "name": "Bishop Fitzgerald",
       "position": "DB",
-      "team": "PIT",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -30441,7 +30441,7 @@
     "4148": {
       "name": "Carl Lawson",
       "position": "DE",
-      "team": "IND",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -71861,7 +71861,7 @@
       "name": "Tyler Loop",
       "position": "K",
       "team": "BAL",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "5898": {
@@ -77083,7 +77083,7 @@
       "name": "Micheal Clemons",
       "position": "DL",
       "team": "IND",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "2123": {
@@ -81275,7 +81275,7 @@
     "13652": {
       "name": "Jalen Hunt",
       "position": "DL",
-      "team": "NO",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -82507,7 +82507,7 @@
     "12889": {
       "name": "Beaux Collins",
       "position": "WR",
-      "team": "ATL",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -86378,7 +86378,7 @@
     "7922": {
       "name": "Riley Patterson",
       "position": "K",
-      "team": "BAL",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -88194,7 +88194,7 @@
       "id": "12889",
       "name": "Beaux Collins",
       "position": "WR",
-      "team": "ATL",
+      "team": null,
       "status": "Active"
     },
     {
@@ -106178,7 +106178,7 @@
       "name": "Will Mallory",
       "position": "TE",
       "team": "IND",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "id": "13662",
