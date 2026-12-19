@@ -10566,7 +10566,7 @@
     "name": "Brian Robinson Jr.",
     "position": "RB",
     "team": "ATL",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "4502": {
@@ -15704,7 +15704,7 @@
     "name": "Dyami Brown",
     "position": "WR",
     "team": "WAS",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "13422": {
@@ -44481,7 +44481,7 @@
     "name": "Feleipe Franks",
     "position": "TE",
     "team": "CAR",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "11204": {
@@ -61127,7 +61127,7 @@
     "name": "Malik Willis",
     "position": "QB",
     "team": "MIA",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "4976": {
@@ -67490,7 +67490,7 @@
     "name": "Hayden Large",
     "position": "TE",
     "team": "CHI",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "12672": {
@@ -73481,7 +73481,7 @@
   "12035": {
     "name": "Jamree Kromah",
     "position": "DL",
-    "team": null,
+    "team": "CHI",
     "status": "Active",
     "active": true
   },
@@ -75064,7 +75064,7 @@
     "name": "Karl Brooks",
     "position": "DT",
     "team": "GB",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "5897": {
@@ -84038,7 +84038,7 @@
     "name": "Ozzy Trapilo",
     "position": "OL",
     "team": "CHI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "13719": {

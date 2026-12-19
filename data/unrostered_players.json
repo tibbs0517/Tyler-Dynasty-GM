@@ -6087,7 +6087,7 @@
     "name": "Dyami Brown",
     "position": "WR",
     "team": "WAS",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "5103",
@@ -6689,7 +6689,7 @@
     "name": "Feleipe Franks",
     "position": "TE",
     "team": "CAR",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "8798",
@@ -7298,7 +7298,7 @@
     "name": "Hayden Large",
     "position": "TE",
     "team": "CHI",
-    "status": "Inactive"
+    "status": "Active"
   },
   {
     "id": "12389",
