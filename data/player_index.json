@@ -5301,7 +5301,7 @@
   "5893": {
     "name": "C.J. Gardner-Johnson",
     "position": "DB",
-    "team": null,
+    "team": "CHI",
     "status": "Active",
     "active": true
   },
@@ -19154,7 +19154,7 @@
   "11898": {
     "name": "Matthew Hayball",
     "position": "P",
-    "team": "ATL",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -27617,7 +27617,7 @@
   "12741": {
     "name": "Garrett Dellinger",
     "position": "OG",
-    "team": "TEN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -28828,7 +28828,7 @@
   "12575": {
     "name": "Seth McLaughlin",
     "position": "OL",
-    "team": "DET",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -30438,7 +30438,7 @@
   "6177": {
     "name": "Khalen Saunders",
     "position": "DT",
-    "team": "DEN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -55141,7 +55141,7 @@
   "13101": {
     "name": "Gage Larvadain",
     "position": "WR",
-    "team": "BAL",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -74783,7 +74783,7 @@
   "11019": {
     "name": "Erick Hallett II",
     "position": "DB",
-    "team": "TEN",
+    "team": null,
     "status": "Active",
     "active": true
   },
