@@ -849,7 +849,7 @@
   "11439": {
     "name": "Jaleel McLaughlin",
     "position": "RB",
-    "team": null,
+    "team": "LAC",
     "status": "Active",
     "active": true
   },
@@ -1060,7 +1060,7 @@
     "name": "Devontez Walker",
     "position": "WR",
     "team": "BAL",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "6623": {
@@ -4252,7 +4252,7 @@
     "name": "Peter Skoronski",
     "position": "OL",
     "team": "TEN",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "2926": {
@@ -6681,7 +6681,7 @@
     "name": "Max Mitchell",
     "position": "T",
     "team": "NYJ",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "4970": {
@@ -21423,7 +21423,7 @@
     "name": "Marcelino McCrary-Ball",
     "position": "LB",
     "team": "NYJ",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "10896": {

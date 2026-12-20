@@ -5576,7 +5576,7 @@
     "name": "Devontez Walker",
     "position": "WR",
     "team": "BAL",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "8019",
@@ -8396,7 +8396,7 @@
     "id": "11439",
     "name": "Jaleel McLaughlin",
     "position": "RB",
-    "team": null,
+    "team": "LAC",
     "status": "Active"
   },
   {
