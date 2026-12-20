@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-12-20 00:23:59
+Generated: 2026-12-20 05:51:16
 
 ---
 
@@ -9,7 +9,7 @@ Generated: 2026-12-20 00:23:59
 League: The Fantasy Football League
 Season: 2026
 Teams: 10
-Available Players: 2801
+Available Players: 2802
 
 ---
 
@@ -17,7 +17,7 @@ Available Players: 2801
 
 Trades: 0
 Waiver Claims: 2
-Free Agent Moves: 1
+Free Agent Moves: 2
 
 ---
 
@@ -44,6 +44,7 @@ No trades.
 
 ## Recently Dropped Players
 
+- Dalton Schultz
 - Will Shipley
 - Chris Rodriguez Jr.
 
@@ -52,6 +53,7 @@ No trades.
 ## Most Active Managers
 
 - SammyA: 2 moves
+- AnthonyJania: 1 moves
 - tylergratz: 1 moves
 
 ---
