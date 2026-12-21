@@ -5487,7 +5487,7 @@
   },
   "8116": {
     "id": "8116",
-    "name": "Pierre Strong Jr.",
+    "name": "Pierre Strong",
     "position": "RB",
     "team": "PIT",
     "age": 28,
@@ -100237,7 +100237,7 @@
     "age": 29,
     "years_exp": 6,
     "active": true,
-    "injury_status": null,
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
