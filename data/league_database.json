@@ -115,18 +115,23 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1440498494006624256",
-    "last_author_avatar": "644359a5592533b5a1571ff2beb6e938",
-    "last_author_display_name": "HebrewsHeroes",
-    "last_author_id": "434689597088198656",
+    "last_message_id": "1440881813915459584",
+    "last_author_avatar": "e3ce63b9b89745fd3909185246f956a2",
+    "last_author_display_name": "tylergratz",
+    "last_author_id": "472427763857354752",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797804113445,
+    "last_message_time": 1797895504035,
     "last_pinned_message_id": null,
     "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
+    "bracket_id": 1438818285658308608,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438818285662502912,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -151,11 +156,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1438818285658308608,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438818285662502912,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "users": [
@@ -29957,7 +29957,7 @@
       "name": "Drew Stevens",
       "position": "K",
       "team": "WAS",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "10226": {
@@ -33253,7 +33253,7 @@
     "10966": {
       "name": "Robert Beal Jr.",
       "position": "LB",
-      "team": null,
+      "team": "IND",
       "status": "Active",
       "active": true
     },
@@ -35480,7 +35480,7 @@
       "name": "L'Jarius Sneed",
       "position": "CB",
       "team": "KC",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "14080": {
@@ -52650,7 +52650,7 @@
     "13962": {
       "name": "Cameron Dorner",
       "position": "WR",
-      "team": null,
+      "team": "TEN",
       "status": "Active",
       "active": true
     },
@@ -64754,7 +64754,7 @@
       "name": "Caleb Lomu",
       "position": "OT",
       "team": "NE",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "5604": {
@@ -86376,7 +86376,7 @@
     "7922": {
       "name": "Riley Patterson",
       "position": "K",
-      "team": null,
+      "team": "WAS",
       "status": "Active",
       "active": true
     },
@@ -89508,7 +89508,7 @@
       "id": "13962",
       "name": "Cameron Dorner",
       "position": "WR",
-      "team": null,
+      "team": "TEN",
       "status": "Active"
     },
     {

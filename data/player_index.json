@@ -28591,7 +28591,7 @@
     "name": "Drew Stevens",
     "position": "K",
     "team": "WAS",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "10226": {
@@ -31887,7 +31887,7 @@
   "10966": {
     "name": "Robert Beal Jr.",
     "position": "LB",
-    "team": null,
+    "team": "IND",
     "status": "Active",
     "active": true
   },
@@ -34114,7 +34114,7 @@
     "name": "L'Jarius Sneed",
     "position": "CB",
     "team": "KC",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "14080": {
@@ -51284,7 +51284,7 @@
   "13962": {
     "name": "Cameron Dorner",
     "position": "WR",
-    "team": null,
+    "team": "TEN",
     "status": "Active",
     "active": true
   },
@@ -63388,7 +63388,7 @@
     "name": "Caleb Lomu",
     "position": "OT",
     "team": "NE",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "5604": {
@@ -85010,7 +85010,7 @@
   "7922": {
     "name": "Riley Patterson",
     "position": "K",
-    "team": null,
+    "team": "WAS",
     "status": "Active",
     "active": true
   },
