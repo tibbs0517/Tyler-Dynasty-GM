@@ -68,6 +68,7 @@
     "sport": "nfl",
     "season_type": "regular",
     "season": "2026",
+    "shard": 470,
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -114,9 +115,7 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "shard": 470,
     "last_message_id": "1440498494006624256",
-    "draft_id": "1326711861202161664",
     "last_author_avatar": "644359a5592533b5a1571ff2beb6e938",
     "last_author_display_name": "HebrewsHeroes",
     "last_author_id": "434689597088198656",
@@ -126,6 +125,7 @@
     "last_message_time": 1797804113445,
     "last_pinned_message_id": null,
     "last_read_id": null,
+    "draft_id": "1326711861202161664",
     "previous_league_id": "1228352285197746179",
     "roster_positions": [
       "QB",
