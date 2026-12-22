@@ -112,9 +112,10 @@
   },
   "season": "2026",
   "season_type": "regular",
-  "shard": 470,
   "sport": "nfl",
   "last_message_id": "1440961505808912384",
+  "shard": 470,
+  "draft_id": "1326711861202161664",
   "last_author_avatar": "e36a6748fbd53ab64ceb5f669bc6e27c",
   "last_author_display_name": "SammyA",
   "last_author_id": "429817971473403904",
@@ -123,10 +124,13 @@
   "last_message_text_map": null,
   "last_message_time": 1797914504059,
   "last_pinned_message_id": null,
-  "draft_id": "1326711861202161664",
   "last_read_id": null,
   "previous_league_id": "1228352285197746179",
   "group_id": null,
+  "bracket_id": 1438818285658308608,
+  "bracket_overrides_id": null,
+  "loser_bracket_id": 1438818285662502912,
+  "loser_bracket_overrides_id": null,
   "roster_positions": [
     "QB",
     "RB",
@@ -151,9 +155,5 @@
     "BN",
     "BN"
   ],
-  "bracket_id": 1438818285658308608,
-  "bracket_overrides_id": null,
-  "loser_bracket_id": 1438818285662502912,
-  "loser_bracket_overrides_id": null,
   "total_rosters": 10
 }

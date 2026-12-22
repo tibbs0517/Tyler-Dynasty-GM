@@ -113,9 +113,10 @@
     },
     "season": "2026",
     "season_type": "regular",
-    "shard": 470,
     "sport": "nfl",
     "last_message_id": "1440961505808912384",
+    "shard": 470,
+    "draft_id": "1326711861202161664",
     "last_author_avatar": "e36a6748fbd53ab64ceb5f669bc6e27c",
     "last_author_display_name": "SammyA",
     "last_author_id": "429817971473403904",
@@ -124,10 +125,13 @@
     "last_message_text_map": null,
     "last_message_time": 1797914504059,
     "last_pinned_message_id": null,
-    "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
     "group_id": null,
+    "bracket_id": 1438818285658308608,
+    "bracket_overrides_id": null,
+    "loser_bracket_id": 1438818285662502912,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -152,10 +156,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1438818285658308608,
-    "bracket_overrides_id": null,
-    "loser_bracket_id": 1438818285662502912,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "users": [
@@ -1039,15 +1039,15 @@
       },
       "starters": [
         "4046",
-        "8150",
+        "5967",
         "9509",
         "8144",
         "5045",
         "11632",
         "8131",
-        "5967",
-        "4147",
-        "421"
+        "12495",
+        "9506",
+        "3294"
       ],
       "taxi": null
     },
@@ -4736,7 +4736,7 @@
       "name": "Dominique Robinson",
       "position": "DL",
       "team": "HOU",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "7614": {
@@ -7676,7 +7676,7 @@
       "name": "CJ Allen",
       "position": "LB",
       "team": "IND",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "6196": {
@@ -9698,7 +9698,7 @@
     "7731": {
       "name": "Jay Tufele",
       "position": "DT",
-      "team": null,
+      "team": "IND",
       "status": "Active",
       "active": true
     },
@@ -13905,7 +13905,7 @@
     "8500": {
       "name": "John FitzPatrick",
       "position": "TE",
-      "team": "KC",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -18014,7 +18014,7 @@
     "12282": {
       "name": "C.J. Ravenell",
       "position": "DL",
-      "team": "CAR",
+      "team": "IND",
       "status": "Active",
       "active": true
     },
@@ -24244,7 +24244,7 @@
     "11798": {
       "name": "Zion Logue",
       "position": "DL",
-      "team": "CLE",
+      "team": "IND",
       "status": "Active",
       "active": true
     },
@@ -26771,7 +26771,7 @@
     "13640": {
       "name": "Alan Herron",
       "position": "OT",
-      "team": "NO",
+      "team": "MIA",
       "status": "Active",
       "active": true
     },
@@ -28983,7 +28983,7 @@
     "12741": {
       "name": "Garrett Dellinger",
       "position": "OG",
-      "team": null,
+      "team": "TEN",
       "status": "Active",
       "active": true
     },
@@ -31175,7 +31175,7 @@
       "name": "Grover Stewart",
       "position": "DT",
       "team": "IND",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "4244": {
@@ -45699,8 +45699,8 @@
     "13854": {
       "name": "Malik Spencer",
       "position": "DB",
-      "team": null,
-      "status": "Inactive",
+      "team": "WAS",
+      "status": "Active",
       "active": true
     },
     "3702": {
@@ -53399,7 +53399,7 @@
     "10223": {
       "name": "Eric Gray",
       "position": "RB",
-      "team": "IND",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -67252,7 +67252,7 @@
     "12922": {
       "name": "Ja'Markis Weston",
       "position": "DE",
-      "team": "CAR",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -76149,7 +76149,7 @@
     "11019": {
       "name": "Erick Hallett II",
       "position": "DB",
-      "team": null,
+      "team": "TEN",
       "status": "Active",
       "active": true
     },
@@ -77199,7 +77199,7 @@
     "6149": {
       "name": "Darius Slayton",
       "position": "WR",
-      "team": null,
+      "team": "MIN",
       "status": "Active",
       "active": true
     },
@@ -80097,7 +80097,7 @@
     "13966": {
       "name": "Jacob Rizy",
       "position": "OL",
-      "team": null,
+      "team": "CHI",
       "status": "Active",
       "active": true
     },
@@ -91454,7 +91454,7 @@
       "id": "6149",
       "name": "Darius Slayton",
       "position": "WR",
-      "team": null,
+      "team": "MIN",
       "status": "Active"
     },
     {
@@ -93498,7 +93498,7 @@
       "id": "10223",
       "name": "Eric Gray",
       "position": "RB",
-      "team": "IND",
+      "team": null,
       "status": "Active"
     },
     {
@@ -96830,7 +96830,7 @@
       "id": "8500",
       "name": "John FitzPatrick",
       "position": "TE",
-      "team": "KC",
+      "team": null,
       "status": "Active"
     },
     {

@@ -4483,7 +4483,7 @@
     "id": "6149",
     "name": "Darius Slayton",
     "position": "WR",
-    "team": null,
+    "team": "MIN",
     "status": "Active"
   },
   {
@@ -6527,7 +6527,7 @@
     "id": "10223",
     "name": "Eric Gray",
     "position": "RB",
-    "team": "IND",
+    "team": null,
     "status": "Active"
   },
   {
@@ -9859,7 +9859,7 @@
     "id": "8500",
     "name": "John FitzPatrick",
     "position": "TE",
-    "team": "KC",
+    "team": null,
     "status": "Active"
   },
   {
