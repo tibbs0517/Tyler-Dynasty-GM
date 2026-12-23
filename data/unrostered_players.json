@@ -6814,7 +6814,7 @@
     "id": "13101",
     "name": "Gage Larvadain",
     "position": "WR",
-    "team": null,
+    "team": "BAL",
     "status": "Active"
   },
   {
@@ -17574,7 +17574,7 @@
     "name": "Teagan Quitoriano",
     "position": "TE",
     "team": "ARI",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "695",

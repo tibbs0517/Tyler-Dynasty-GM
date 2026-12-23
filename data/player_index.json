@@ -9711,7 +9711,7 @@
   "8297": {
     "name": "Jeremiah Moon",
     "position": "LB",
-    "team": null,
+    "team": "BAL",
     "status": "Active",
     "active": true
   },
@@ -10152,7 +10152,7 @@
   "7451": {
     "name": "Cam Gill",
     "position": "LB",
-    "team": null,
+    "team": "BAL",
     "status": "Active",
     "active": true
   },
@@ -13400,7 +13400,7 @@
   "10924": {
     "name": "Zacch Pickens",
     "position": "DL",
-    "team": "ATL",
+    "team": "DAL",
     "status": "Active",
     "active": true
   },
@@ -13862,7 +13862,7 @@
   "13058": {
     "name": "Cam Horsley",
     "position": "DT",
-    "team": null,
+    "team": "ARI",
     "status": "Active",
     "active": true
   },
@@ -18279,7 +18279,7 @@
   "12124": {
     "name": "Isaiah Johnson",
     "position": "DB",
-    "team": null,
+    "team": "CLE",
     "status": "Active",
     "active": true
   },
@@ -22346,7 +22346,7 @@
   "6158": {
     "name": "Oli Udoh",
     "position": "G",
-    "team": null,
+    "team": "JAX",
     "status": "Active",
     "active": true
   },
@@ -23662,7 +23662,7 @@
   "13678": {
     "name": "Jack Pyburn",
     "position": "DE",
-    "team": "KC",
+    "team": "TB",
     "status": "Active",
     "active": true
   },
@@ -28828,7 +28828,7 @@
   "12575": {
     "name": "Seth McLaughlin",
     "position": "OL",
-    "team": null,
+    "team": "DET",
     "status": "Active",
     "active": true
   },
@@ -34240,7 +34240,7 @@
     "name": "Teagan Quitoriano",
     "position": "TE",
     "team": "ARI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "5509": {
@@ -45684,7 +45684,7 @@
   "13721": {
     "name": "Jack Dingle",
     "position": "LB",
-    "team": null,
+    "team": "DEN",
     "status": "Active",
     "active": true
   },
@@ -53594,7 +53594,7 @@
   "13638": {
     "name": "Jay'Viar Suggs",
     "position": "DT",
-    "team": null,
+    "team": "CLE",
     "status": "Active",
     "active": true
   },
@@ -55141,7 +55141,7 @@
   "13101": {
     "name": "Gage Larvadain",
     "position": "WR",
-    "team": null,
+    "team": "BAL",
     "status": "Active",
     "active": true
   },
@@ -58291,7 +58291,7 @@
   "13980": {
     "name": "Parker Petersen",
     "position": "DT",
-    "team": null,
+    "team": "CAR",
     "status": "Active",
     "active": true
   },
@@ -69715,7 +69715,7 @@
   "11440": {
     "name": "Art Green",
     "position": "CB",
-    "team": "NYG",
+    "team": "SF",
     "status": "Active",
     "active": true
   },
@@ -74567,7 +74567,7 @@
     "name": "Cole Van Lanen",
     "position": "OL",
     "team": "JAX",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "8023": {

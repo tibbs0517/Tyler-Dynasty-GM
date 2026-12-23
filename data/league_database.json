@@ -113,10 +113,9 @@
     },
     "season": "2026",
     "season_type": "regular",
+    "shard": 470,
     "sport": "nfl",
     "last_message_id": "1440961505808912384",
-    "shard": 470,
-    "draft_id": "1326711861202161664",
     "last_author_avatar": "e36a6748fbd53ab64ceb5f669bc6e27c",
     "last_author_display_name": "SammyA",
     "last_author_id": "429817971473403904",
@@ -125,13 +124,10 @@
     "last_message_text_map": null,
     "last_message_time": 1797914504059,
     "last_pinned_message_id": null,
+    "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
     "group_id": null,
-    "bracket_id": 1438818285658308608,
-    "bracket_overrides_id": null,
-    "loser_bracket_id": 1438818285662502912,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -156,6 +152,10 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438818285658308608,
+    "bracket_overrides_id": null,
+    "loser_bracket_id": 1438818285662502912,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "users": [
@@ -11077,7 +11077,7 @@
     "8297": {
       "name": "Jeremiah Moon",
       "position": "LB",
-      "team": null,
+      "team": "BAL",
       "status": "Active",
       "active": true
     },
@@ -11518,7 +11518,7 @@
     "7451": {
       "name": "Cam Gill",
       "position": "LB",
-      "team": null,
+      "team": "BAL",
       "status": "Active",
       "active": true
     },
@@ -14766,7 +14766,7 @@
     "10924": {
       "name": "Zacch Pickens",
       "position": "DL",
-      "team": "ATL",
+      "team": "DAL",
       "status": "Active",
       "active": true
     },
@@ -15228,7 +15228,7 @@
     "13058": {
       "name": "Cam Horsley",
       "position": "DT",
-      "team": null,
+      "team": "ARI",
       "status": "Active",
       "active": true
     },
@@ -19645,7 +19645,7 @@
     "12124": {
       "name": "Isaiah Johnson",
       "position": "DB",
-      "team": null,
+      "team": "CLE",
       "status": "Active",
       "active": true
     },
@@ -23712,7 +23712,7 @@
     "6158": {
       "name": "Oli Udoh",
       "position": "G",
-      "team": null,
+      "team": "JAX",
       "status": "Active",
       "active": true
     },
@@ -25028,7 +25028,7 @@
     "13678": {
       "name": "Jack Pyburn",
       "position": "DE",
-      "team": "KC",
+      "team": "TB",
       "status": "Active",
       "active": true
     },
@@ -30194,7 +30194,7 @@
     "12575": {
       "name": "Seth McLaughlin",
       "position": "OL",
-      "team": null,
+      "team": "DET",
       "status": "Active",
       "active": true
     },
@@ -35606,7 +35606,7 @@
       "name": "Teagan Quitoriano",
       "position": "TE",
       "team": "ARI",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "5509": {
@@ -47050,7 +47050,7 @@
     "13721": {
       "name": "Jack Dingle",
       "position": "LB",
-      "team": null,
+      "team": "DEN",
       "status": "Active",
       "active": true
     },
@@ -54960,7 +54960,7 @@
     "13638": {
       "name": "Jay'Viar Suggs",
       "position": "DT",
-      "team": null,
+      "team": "CLE",
       "status": "Active",
       "active": true
     },
@@ -56507,7 +56507,7 @@
     "13101": {
       "name": "Gage Larvadain",
       "position": "WR",
-      "team": null,
+      "team": "BAL",
       "status": "Active",
       "active": true
     },
@@ -59657,7 +59657,7 @@
     "13980": {
       "name": "Parker Petersen",
       "position": "DT",
-      "team": null,
+      "team": "CAR",
       "status": "Active",
       "active": true
     },
@@ -71081,7 +71081,7 @@
     "11440": {
       "name": "Art Green",
       "position": "CB",
-      "team": "NYG",
+      "team": "SF",
       "status": "Active",
       "active": true
     },
@@ -75933,7 +75933,7 @@
       "name": "Cole Van Lanen",
       "position": "OL",
       "team": "JAX",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "8023": {
@@ -93785,7 +93785,7 @@
       "id": "13101",
       "name": "Gage Larvadain",
       "position": "WR",
-      "team": null,
+      "team": "BAL",
       "status": "Active"
     },
     {
@@ -104545,7 +104545,7 @@
       "name": "Teagan Quitoriano",
       "position": "TE",
       "team": "ARI",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "id": "695",
