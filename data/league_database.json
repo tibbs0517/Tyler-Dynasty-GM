@@ -56,11 +56,11 @@
       "trade_review_days": 0,
       "bench_lock": 0,
       "offseason_adds": 1,
-      "leg": 15,
+      "leg": 16,
       "daily_waivers_base": 4,
       "reserve_slots": 4,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 22
+      "daily_waivers_last_ran": 23
     },
     "avatar": null,
     "company_id": null,
@@ -115,23 +115,19 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1441313188204273664",
+    "last_message_id": "1441455398895783936",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797998351674,
+    "last_message_time": 1798032257344,
     "last_pinned_message_id": null,
-    "last_read_id": null,
     "draft_id": "1326711861202161664",
+    "last_read_id": null,
     "previous_league_id": "1228352285197746179",
     "bracket_id": 1438818285658308608,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438818285662502912,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -156,6 +152,10 @@
       "BN",
       "BN"
     ],
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438818285662502912,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "users": [
@@ -633,8 +633,8 @@
       "players": [
         "11560",
         "11563",
-        "11603",
         "11620",
+        "12499",
         "12520",
         "12634",
         "13311",
@@ -646,8 +646,8 @@
         "4034",
         "7021",
         "7594",
+        "7694",
         "8134",
-        "8136",
         "8137",
         "8154",
         "8228",
@@ -669,8 +669,8 @@
         "ppts_decimal": 52,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 5,
-        "waiver_position": 6,
+        "waiver_budget_used": 75,
+        "waiver_position": 9,
         "wins": 7
       },
       "starters": [
@@ -680,9 +680,9 @@
         "8137",
         "11620",
         "9487",
-        "11603",
+        "7694",
         "8228",
-        "8134",
+        "12499",
         "11563"
       ],
       "taxi": null
@@ -811,7 +811,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
-        "waiver_position": 8,
+        "waiver_position": 7,
         "wins": 6
       },
       "starters": [
@@ -959,7 +959,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
-        "waiver_position": 7,
+        "waiver_position": 6,
         "wins": 8
       },
       "starters": [
@@ -997,7 +997,6 @@
         "11579",
         "11632",
         "12495",
-        "12787",
         "13414",
         "13424",
         "2133",
@@ -1019,7 +1018,6 @@
       ],
       "reserve": [
         "10232",
-        "12495",
         "2133",
         "3321"
       ],
@@ -1034,7 +1032,7 @@
         "ppts_decimal": 44,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 53,
+        "waiver_budget_used": 55,
         "waiver_position": 10,
         "wins": 10
       },
@@ -1111,7 +1109,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 99,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 10
       },
       "starters": [
@@ -87013,6 +87011,13 @@
       "status": "Active"
     },
     {
+      "id": "11603",
+      "name": "AJ Barner",
+      "position": "TE",
+      "team": "SEA",
+      "status": "Active"
+    },
+    {
       "id": "12865",
       "name": "AJ Henning",
       "position": "WR",
@@ -93278,13 +93283,6 @@
       "status": "Inactive"
     },
     {
-      "id": "12499",
-      "name": "Elic Ayomanor",
-      "position": "WR",
-      "team": "TEN",
-      "status": "Active"
-    },
-    {
       "id": "12521",
       "name": "Elijah Arroyo",
       "position": "TE",
@@ -97644,6 +97642,13 @@
       "position": "TE",
       "team": "GB",
       "status": "Inactive"
+    },
+    {
+      "id": "12787",
+      "name": "Josh Williams",
+      "position": "RB",
+      "team": "TB",
+      "status": "Active"
     },
     {
       "id": "3440",
@@ -102385,6 +102390,13 @@
       "status": "Active"
     },
     {
+      "id": "8136",
+      "name": "Rachaad White",
+      "position": "RB",
+      "team": "WAS",
+      "status": "Active"
+    },
+    {
       "id": "8255",
       "name": "Raheem Blackshear",
       "position": "RB",
@@ -104951,13 +104963,6 @@
       "name": "Tommy Thomas",
       "position": "WR",
       "team": null,
-      "status": "Active"
-    },
-    {
-      "id": "7694",
-      "name": "Tommy Tremble",
-      "position": "TE",
-      "team": "CAR",
       "status": "Active"
     },
     {

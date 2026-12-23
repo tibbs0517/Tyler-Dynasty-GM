@@ -176,7 +176,7 @@
     "age": 23,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -371,7 +371,7 @@
     "age": 25,
     "years_exp": 1,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -618,7 +618,7 @@
     "age": 33,
     "years_exp": 10,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -657,7 +657,7 @@
     "age": 38,
     "years_exp": 14,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -891,7 +891,7 @@
     "age": 24,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -1255,7 +1255,7 @@
     "age": 22,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -1372,7 +1372,7 @@
     "age": 31,
     "years_exp": 7,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -1489,7 +1489,7 @@
     "age": 24,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -1554,7 +1554,7 @@
     "age": 25,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -1684,7 +1684,7 @@
     "age": 22,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -1762,7 +1762,7 @@
     "age": 30,
     "years_exp": 7,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -2165,7 +2165,7 @@
     "age": 25,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -2269,7 +2269,7 @@
     "age": 40,
     "years_exp": 18,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -2477,7 +2477,7 @@
     "age": 26,
     "years_exp": 1,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -2802,7 +2802,7 @@
     "age": 25,
     "years_exp": 1,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -3049,7 +3049,7 @@
     "age": 31,
     "years_exp": 9,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -3374,7 +3374,7 @@
     "age": 28,
     "years_exp": 5,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -3478,7 +3478,7 @@
     "age": 28,
     "years_exp": 5,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -3660,7 +3660,7 @@
     "age": 24,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -4154,7 +4154,7 @@
     "age": 22,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -6520,7 +6520,7 @@
     "age": 23,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -7339,7 +7339,7 @@
     "age": 22,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -8092,6 +8092,19 @@
     "team": null,
     "age": 28,
     "years_exp": 5,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": false,
+    "roster_id": null
+  },
+  {
+    "id": "12787",
+    "name": "Josh Williams",
+    "position": "RB",
+    "team": "TB",
+    "age": 25,
+    "years_exp": 1,
     "active": true,
     "injury_status": null,
     "bye_week": null,
@@ -9068,7 +9081,7 @@
     "age": 25,
     "years_exp": 2,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -10023,6 +10036,19 @@
     "roster_id": null
   },
   {
+    "id": "8136",
+    "name": "Rachaad White",
+    "position": "RB",
+    "team": "WAS",
+    "age": 27,
+    "years_exp": 4,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": false,
+    "roster_id": null
+  },
+  {
     "id": "8255",
     "name": "Raheem Blackshear",
     "position": "RB",
@@ -10277,7 +10303,7 @@
     "age": 24,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -10563,7 +10589,7 @@
     "age": 27,
     "years_exp": 6,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -10745,7 +10771,7 @@
     "age": 25,
     "years_exp": 2,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -11966,6 +11992,19 @@
     "team": "ARI",
     "age": 25,
     "years_exp": 4,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": false,
+    "roster_id": null
+  },
+  {
+    "id": "11603",
+    "name": "AJ Barner",
+    "position": "TE",
+    "team": "SEA",
+    "age": 24,
+    "years_exp": 2,
     "active": true,
     "injury_status": null,
     "bye_week": null,
@@ -13202,7 +13241,7 @@
     "age": 25,
     "years_exp": 1,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -13774,7 +13813,7 @@
     "age": 25,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -13995,7 +14034,7 @@
     "age": 34,
     "years_exp": 11,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -14372,7 +14411,7 @@
     "age": 28,
     "years_exp": 4,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -15880,7 +15919,7 @@
     "age": 28,
     "years_exp": 4,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -16413,7 +16452,7 @@
     "age": 23,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Questionable",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -16738,7 +16777,7 @@
     "age": 24,
     "years_exp": 1,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -17362,7 +17401,7 @@
     "age": 24,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -19091,7 +19130,7 @@
     "age": 23,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -19389,19 +19428,6 @@
     "team": null,
     "age": 29,
     "years_exp": 6,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": false,
-    "roster_id": null
-  },
-  {
-    "id": "7694",
-    "name": "Tommy Tremble",
-    "position": "TE",
-    "team": "CAR",
-    "age": 26,
-    "years_exp": 5,
     "active": true,
     "injury_status": null,
     "bye_week": null,
@@ -20664,7 +20690,7 @@
     "age": 24,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -21210,7 +21236,7 @@
     "age": 33,
     "years_exp": 12,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -21444,7 +21470,7 @@
     "age": 24,
     "years_exp": 1,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -21639,7 +21665,7 @@
     "age": 24,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -21834,7 +21860,7 @@
     "age": 23,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -21990,7 +22016,7 @@
     "age": 22,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -23615,7 +23641,7 @@
     "age": 29,
     "years_exp": 6,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -23927,7 +23953,7 @@
     "age": 33,
     "years_exp": 11,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -24837,7 +24863,7 @@
     "age": 24,
     "years_exp": 1,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -25264,19 +25290,6 @@
     "position": "WR",
     "team": null,
     "age": null,
-    "years_exp": 1,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": false,
-    "roster_id": null
-  },
-  {
-    "id": "12499",
-    "name": "Elic Ayomanor",
-    "position": "WR",
-    "team": "TEN",
-    "age": 23,
     "years_exp": 1,
     "active": true,
     "injury_status": null,
@@ -26111,7 +26124,7 @@
     "age": 22,
     "years_exp": 1,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -26553,7 +26566,7 @@
     "age": 25,
     "years_exp": 2,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -27944,7 +27957,7 @@
     "age": 27,
     "years_exp": 2,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -29361,7 +29374,7 @@
     "age": 24,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -29543,7 +29556,7 @@
     "age": 24,
     "years_exp": 3,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -30726,7 +30739,7 @@
     "age": 28,
     "years_exp": 7,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -32078,7 +32091,7 @@
     "age": 27,
     "years_exp": 3,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -32533,7 +32546,7 @@
     "age": 29,
     "years_exp": 7,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -34951,7 +34964,7 @@
     "age": 33,
     "years_exp": 9,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": null,
     "bye_week": null,
     "rostered": false,
     "roster_id": null
@@ -35250,7 +35263,7 @@
     "age": 24,
     "years_exp": 1,
     "active": true,
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "bye_week": null,
     "rostered": false,
     "roster_id": null

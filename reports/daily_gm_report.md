@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-12-23 06:57:41
+Generated: 2026-12-23 14:40:41
 
 ---
 
@@ -9,15 +9,15 @@ Generated: 2026-12-23 06:57:41
 League: The Fantasy Football League
 Season: 2026
 Teams: 10
-Available Players: 2803
+Available Players: 2804
 
 ---
 
 ## League Activity
 
 Trades: 0
-Waiver Claims: 2
-Free Agent Moves: 3
+Waiver Claims: 0
+Free Agent Moves: 2
 
 ---
 
@@ -37,26 +37,19 @@ No trades.
 
 ## Top Waiver Claims
 
-- Josh Williams → SammyA
-- Josh Williams → tylergratz
 
 ---
 
 ## Recently Dropped Players
 
-- Cade Otton
-- Dalton Schultz
-- Will Shipley
-- Chris Rodriguez Jr.
+- Josh Williams
+- Isaac TeSlaa
 
 ---
 
 ## Most Active Managers
 
 - SammyA: 2 moves
-- HebrewsHeroes: 1 moves
-- AnthonyJania: 1 moves
-- tylergratz: 1 moves
 
 ---
 

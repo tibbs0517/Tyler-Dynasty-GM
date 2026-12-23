@@ -42,6 +42,13 @@
     "status": "Active"
   },
   {
+    "id": "11603",
+    "name": "AJ Barner",
+    "position": "TE",
+    "team": "SEA",
+    "status": "Active"
+  },
+  {
     "id": "12865",
     "name": "AJ Henning",
     "position": "WR",
@@ -6307,13 +6314,6 @@
     "status": "Inactive"
   },
   {
-    "id": "12499",
-    "name": "Elic Ayomanor",
-    "position": "WR",
-    "team": "TEN",
-    "status": "Active"
-  },
-  {
     "id": "12521",
     "name": "Elijah Arroyo",
     "position": "TE",
@@ -10673,6 +10673,13 @@
     "position": "TE",
     "team": "GB",
     "status": "Inactive"
+  },
+  {
+    "id": "12787",
+    "name": "Josh Williams",
+    "position": "RB",
+    "team": "TB",
+    "status": "Active"
   },
   {
     "id": "3440",
@@ -15414,6 +15421,13 @@
     "status": "Active"
   },
   {
+    "id": "8136",
+    "name": "Rachaad White",
+    "position": "RB",
+    "team": "WAS",
+    "status": "Active"
+  },
+  {
     "id": "8255",
     "name": "Raheem Blackshear",
     "position": "RB",
@@ -17980,13 +17994,6 @@
     "name": "Tommy Thomas",
     "position": "WR",
     "team": null,
-    "status": "Active"
-  },
-  {
-    "id": "7694",
-    "name": "Tommy Tremble",
-    "position": "TE",
-    "team": "CAR",
     "status": "Active"
   },
   {
