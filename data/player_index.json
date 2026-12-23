@@ -744,7 +744,7 @@
   "10926": {
     "name": "Marte Mapu",
     "position": "DB",
-    "team": "PIT",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -2103,7 +2103,7 @@
     "name": "Vita Vea",
     "position": "DT",
     "team": "TB",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "13108": {
@@ -3761,7 +3761,7 @@
   "8473": {
     "name": "Eric Johnson",
     "position": "DT",
-    "team": null,
+    "team": "ATL",
     "status": "Active",
     "active": true
   },
@@ -4650,7 +4650,7 @@
   "11281": {
     "name": "Liam Anderson",
     "position": "LB",
-    "team": "MIA",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -4832,7 +4832,7 @@
   "11345": {
     "name": "Chris Smith",
     "position": "DL",
-    "team": "TEN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -14003,7 +14003,7 @@
     "name": "Jake Ferguson",
     "position": "TE",
     "team": "DAL",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "5834": {
@@ -14940,7 +14940,7 @@
   "5519": {
     "name": "Tavierre Thomas",
     "position": "DB",
-    "team": "NYG",
+    "team": null,
     "status": "Inactive",
     "active": true
   },
@@ -18328,8 +18328,8 @@
   "13430": {
     "name": "RJ Maryland",
     "position": "TE",
-    "team": null,
-    "status": "Inactive",
+    "team": "PIT",
+    "status": "Active",
     "active": true
   },
   "30": {
@@ -26595,7 +26595,7 @@
   "13019": {
     "name": "Greedy Vance",
     "position": "CB",
-    "team": null,
+    "team": "BAL",
     "status": "Active",
     "active": true
   },
@@ -27190,7 +27190,7 @@
   "11964": {
     "name": "Dayton Wade",
     "position": "WR",
-    "team": "MIN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -28457,7 +28457,7 @@
   "2750": {
     "name": "DeAndre Carter",
     "position": "WR",
-    "team": "DET",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -34694,7 +34694,7 @@
   "8220": {
     "name": "Sincere McCormick",
     "position": "RB",
-    "team": "SF",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -41491,7 +41491,7 @@
   "13961": {
     "name": "Henry Lutovsky",
     "position": "OG",
-    "team": null,
+    "team": "TB",
     "status": "Active",
     "active": true
   },
@@ -41989,7 +41989,7 @@
     "name": "Kameron Johnson",
     "position": "WR",
     "team": "TB",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "6335": {
@@ -43843,7 +43843,7 @@
   "14041": {
     "name": "Anderson Castle",
     "position": "RB",
-    "team": null,
+    "team": "TB",
     "status": "Active",
     "active": true
   },
@@ -49660,7 +49660,7 @@
   "13216": {
     "name": "Derrick Canteen",
     "position": "CB",
-    "team": "TEN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -56051,7 +56051,7 @@
   "7878": {
     "name": "Milo Eifler",
     "position": "LB",
-    "team": null,
+    "team": "SF",
     "status": "Active",
     "active": true
   },
@@ -56262,7 +56262,7 @@
     "name": "Tristan Wirfs",
     "position": "T",
     "team": "TB",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "1603": {
@@ -60622,7 +60622,7 @@
   "12607": {
     "name": "Jamon Johnson",
     "position": "LB",
-    "team": "MIA",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -65886,7 +65886,7 @@
   "12922": {
     "name": "Ja'Markis Weston",
     "position": "DE",
-    "team": null,
+    "team": "CAR",
     "status": "Active",
     "active": true
   },
@@ -76694,7 +76694,7 @@
   "12045": {
     "name": "Jack Westover",
     "position": "TE",
-    "team": "WAS",
+    "team": "NE",
     "status": "Active",
     "active": true
   },
@@ -77079,7 +77079,7 @@
   "5086": {
     "name": "Marquez Valdes-Scantling",
     "position": "WR",
-    "team": "DAL",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -78801,7 +78801,7 @@
   "12826": {
     "name": "Ulysses Bentley IV",
     "position": "RB",
-    "team": "CLE",
+    "team": null,
     "status": "Active",
     "active": true
   },

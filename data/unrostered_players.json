@@ -563,7 +563,7 @@
     "id": "14041",
     "name": "Anderson Castle",
     "position": "RB",
-    "team": null,
+    "team": "TB",
     "status": "Active"
   },
   {
@@ -4854,7 +4854,7 @@
     "id": "11964",
     "name": "Dayton Wade",
     "position": "WR",
-    "team": "MIN",
+    "team": null,
     "status": "Active"
   },
   {
@@ -4917,7 +4917,7 @@
     "id": "2750",
     "name": "DeAndre Carter",
     "position": "WR",
-    "team": "DET",
+    "team": null,
     "status": "Active"
   },
   {
@@ -7969,7 +7969,7 @@
     "id": "12045",
     "name": "Jack Westover",
     "position": "TE",
-    "team": "WAS",
+    "team": "NE",
     "status": "Active"
   },
   {
@@ -11197,7 +11197,7 @@
     "name": "Kameron Johnson",
     "position": "WR",
     "team": "TB",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "5273",
@@ -13345,7 +13345,7 @@
     "id": "5086",
     "name": "Marquez Valdes-Scantling",
     "position": "WR",
-    "team": "DAL",
+    "team": null,
     "status": "Active"
   },
   {
@@ -15396,8 +15396,8 @@
     "id": "13430",
     "name": "RJ Maryland",
     "position": "TE",
-    "team": null,
-    "status": "Inactive"
+    "team": "PIT",
+    "status": "Active"
   },
   {
     "id": "12276",
@@ -16887,7 +16887,7 @@
     "id": "8220",
     "name": "Sincere McCormick",
     "position": "RB",
-    "team": "SF",
+    "team": null,
     "status": "Active"
   },
   {
@@ -19015,7 +19015,7 @@
     "id": "12826",
     "name": "Ulysses Bentley IV",
     "position": "RB",
-    "team": "CLE",
+    "team": null,
     "status": "Active"
   },
   {
