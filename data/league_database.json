@@ -113,9 +113,9 @@
     },
     "season": "2026",
     "season_type": "regular",
-    "shard": 470,
     "sport": "nfl",
     "last_message_id": "1441737552196300800",
+    "shard": 470,
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -124,8 +124,8 @@
     "last_message_text_map": null,
     "last_message_time": 1798099527933,
     "last_pinned_message_id": null,
-    "last_read_id": null,
     "draft_id": "1326711861202161664",
+    "last_read_id": null,
     "previous_league_id": "1228352285197746179",
     "bracket_id": 1438818285658308608,
     "bracket_overrides_id": null,
@@ -1115,13 +1115,13 @@
       "starters": [
         "6770",
         "8155",
-        "12490",
+        "4199",
         "5846",
         "7564",
         "12492",
         "10236",
         "9221",
-        "4199",
+        "12490",
         "8183"
       ],
       "taxi": null
@@ -13624,7 +13624,7 @@
       "name": "Greg Gaines",
       "position": "DT",
       "team": "BUF",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "7126": {
@@ -14366,7 +14366,7 @@
       "name": "Elijah Hicks",
       "position": "DB",
       "team": "CHI",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "5906": {
@@ -16304,8 +16304,8 @@
     "5519": {
       "name": "Tavierre Thomas",
       "position": "DB",
-      "team": null,
-      "status": "Inactive",
+      "team": "NYG",
+      "status": "Active",
       "active": true
     },
     "11280": {
@@ -41064,7 +41064,7 @@
       "name": "Jeremiyah Love",
       "position": "RB",
       "team": "ARI",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "10990": {
@@ -71549,7 +71549,7 @@
       "name": "Warren Brinson",
       "position": "DL",
       "team": "GB",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "994": {

@@ -12260,7 +12260,7 @@
     "name": "Greg Gaines",
     "position": "DT",
     "team": "BUF",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "7126": {
@@ -13002,7 +13002,7 @@
     "name": "Elijah Hicks",
     "position": "DB",
     "team": "CHI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "5906": {
@@ -14940,8 +14940,8 @@
   "5519": {
     "name": "Tavierre Thomas",
     "position": "DB",
-    "team": null,
-    "status": "Inactive",
+    "team": "NYG",
+    "status": "Active",
     "active": true
   },
   "11280": {
@@ -39700,7 +39700,7 @@
     "name": "Jeremiyah Love",
     "position": "RB",
     "team": "ARI",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "10990": {
@@ -70185,7 +70185,7 @@
     "name": "Warren Brinson",
     "position": "DL",
     "team": "GB",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "994": {
