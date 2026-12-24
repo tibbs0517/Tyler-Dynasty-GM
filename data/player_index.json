@@ -4063,7 +4063,7 @@
     "name": "Joe Milton",
     "position": "QB",
     "team": "PHI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "5052": {
@@ -4650,7 +4650,7 @@
   "11281": {
     "name": "Liam Anderson",
     "position": "LB",
-    "team": null,
+    "team": "MIA",
     "status": "Active",
     "active": true
   },
@@ -12469,7 +12469,7 @@
   "4574": {
     "name": "Cooper Rush",
     "position": "QB",
-    "team": null,
+    "team": "PIT",
     "status": "Active",
     "active": true
   },
@@ -12539,7 +12539,7 @@
   "8500": {
     "name": "John FitzPatrick",
     "position": "TE",
-    "team": null,
+    "team": "KC",
     "status": "Active",
     "active": true
   },
@@ -20653,7 +20653,7 @@
     "name": "Isaac Guerendo",
     "position": "RB",
     "team": "SF",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "6183": {
@@ -21562,7 +21562,7 @@
   "13292": {
     "name": "Lake McRee",
     "position": "TE",
-    "team": "PIT",
+    "team": "ARI",
     "status": "Active",
     "active": true
   },
@@ -22228,7 +22228,7 @@
     "name": "Josh Oliver",
     "position": "TE",
     "team": "MIN",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "12053": {
@@ -30978,7 +30978,7 @@
     "name": "Saquon Barkley",
     "position": "RB",
     "team": "PHI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "4945": {
@@ -35892,7 +35892,7 @@
     "name": "Keeanu Benton",
     "position": "NT",
     "team": "PIT",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "CAR": {
@@ -55618,7 +55618,7 @@
     "name": "Hjalte Froholdt",
     "position": "G",
     "team": "ARI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "13374": {
@@ -58320,7 +58320,7 @@
     "name": "Jayden Williams",
     "position": "OL",
     "team": "ARI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "1440": {
@@ -60119,7 +60119,7 @@
     "name": "Byron Young",
     "position": "DL",
     "team": "PHI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "7473": {
@@ -60924,7 +60924,7 @@
     "name": "Korie Black",
     "position": "CB",
     "team": "NYG",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "1314": {
@@ -77500,7 +77500,7 @@
     "name": "L.J. Collier",
     "position": "DE",
     "team": "ARI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "1117": {
@@ -78850,7 +78850,7 @@
   "3295": {
     "name": "Dean Lowry",
     "position": "DE",
-    "team": "NYG",
+    "team": "PIT",
     "status": "Active",
     "active": true
   },
@@ -79970,7 +79970,7 @@
   "8926": {
     "name": "Xavier Newman-Johnson",
     "position": "OL",
-    "team": null,
+    "team": "ARI",
     "status": "Active",
     "active": true
   },

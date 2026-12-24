@@ -3664,7 +3664,7 @@
     "id": "4574",
     "name": "Cooper Rush",
     "position": "QB",
-    "team": null,
+    "team": "PIT",
     "status": "Active"
   },
   {
@@ -7480,7 +7480,7 @@
     "name": "Isaac Guerendo",
     "position": "RB",
     "team": "SF",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "5957",
@@ -9866,7 +9866,7 @@
     "id": "8500",
     "name": "John FitzPatrick",
     "position": "TE",
-    "team": null,
+    "team": "KC",
     "status": "Active"
   },
   {
@@ -10602,7 +10602,7 @@
     "name": "Josh Oliver",
     "position": "TE",
     "team": "MIN",
-    "status": "Inactive"
+    "status": "Active"
   },
   {
     "id": "7452",
@@ -12274,7 +12274,7 @@
     "id": "13292",
     "name": "Lake McRee",
     "position": "TE",
-    "team": "PIT",
+    "team": "ARI",
     "status": "Active"
   },
   {
