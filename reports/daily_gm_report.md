@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-12-24 01:06:04
+Generated: 2026-12-24 08:13:09
 
 ---
 
@@ -9,14 +9,14 @@ Generated: 2026-12-24 01:06:04
 League: The Fantasy Football League
 Season: 2026
 Teams: 10
-Available Players: 2804
+Available Players: 2803
 
 ---
 
 ## League Activity
 
 Trades: 0
-Waiver Claims: 0
+Waiver Claims: 1
 Free Agent Moves: 2
 
 ---
@@ -37,6 +37,7 @@ No trades.
 
 ## Top Waiver Claims
 
+- Reggie Virgil → SammyA
 
 ---
 
@@ -49,7 +50,7 @@ No trades.
 
 ## Most Active Managers
 
-- SammyA: 2 moves
+- SammyA: 3 moves
 
 ---
 
