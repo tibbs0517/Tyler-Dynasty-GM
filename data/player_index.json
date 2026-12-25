@@ -1074,7 +1074,7 @@
     "name": "Oren Burks",
     "position": "LB",
     "team": "CIN",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "13295": {
@@ -18776,7 +18776,7 @@
   "8344": {
     "name": "Jonathan Ford",
     "position": "DL",
-    "team": "GB",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -53076,7 +53076,7 @@
   "6129": {
     "name": "Jerry Tillery",
     "position": "DT",
-    "team": "IND",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -58284,7 +58284,7 @@
   "12936": {
     "name": "Mason Miller",
     "position": "OL",
-    "team": "DET",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -61834,7 +61834,7 @@
     "name": "Akeem Davis-Gaither",
     "position": "LB",
     "team": "IND",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "1320": {
@@ -82400,7 +82400,7 @@
     "name": "Kyle Dugger",
     "position": "DB",
     "team": "CIN",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "1626": {
