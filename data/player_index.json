@@ -22207,7 +22207,7 @@
     "name": "Trey Moore",
     "position": "LB",
     "team": "MIA",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "577": {
@@ -26750,7 +26750,7 @@
     "name": "Sean Murphy-Bunting",
     "position": "CB",
     "team": "PIT",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "4835": {
@@ -46042,7 +46042,7 @@
     "name": "Reggie Gilliam",
     "position": "RB",
     "team": "NE",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "115": {

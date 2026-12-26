@@ -64,12 +64,11 @@
     },
     "avatar": null,
     "company_id": null,
-    "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
-    "shard": 470,
     "league_id": "1326711861197938688",
-    "last_message_id": "1442360475684728832",
+    "shard": 470,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -116,6 +115,7 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
+    "last_message_id": "1442360475684728832",
     "last_author_avatar": "08b3e806fb4faceb3cedc0acb752e9cf",
     "last_author_display_name": "HoNeYmOOnBaBy",
     "last_author_id": "430171068452319232",
@@ -1097,6 +1097,7 @@
       "reserve": [
         "11564",
         "12487",
+        "6803",
         "9484"
       ],
       "roster_id": 7,
@@ -23573,7 +23574,7 @@
       "name": "Trey Moore",
       "position": "LB",
       "team": "MIA",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "577": {
@@ -28116,7 +28117,7 @@
       "name": "Sean Murphy-Bunting",
       "position": "CB",
       "team": "PIT",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "4835": {
@@ -47408,7 +47409,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "115": {
@@ -102627,7 +102628,7 @@
       "name": "Reggie Gilliam",
       "position": "RB",
       "team": "NE",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "id": "8175",
