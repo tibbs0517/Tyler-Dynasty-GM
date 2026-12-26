@@ -36227,7 +36227,7 @@
   "12125": {
     "name": "Mark Perry",
     "position": "DB",
-    "team": "SEA",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -38019,7 +38019,7 @@
   "5222": {
     "name": "Jalen Davis",
     "position": "CB",
-    "team": "CIN",
+    "team": null,
     "status": "Active",
     "active": true
   },
