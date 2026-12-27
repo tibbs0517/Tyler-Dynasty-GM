@@ -2524,7 +2524,7 @@
     "name": "Camden Brown",
     "position": "WR",
     "team": "DAL",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "5289",
@@ -7494,13 +7494,6 @@
     "name": "Isaac Rex",
     "position": "TE",
     "team": null,
-    "status": "Active"
-  },
-  {
-    "id": "12535",
-    "name": "Isaac TeSlaa",
-    "position": "WR",
-    "team": "DET",
     "status": "Active"
   },
   {
@@ -18750,7 +18743,7 @@
     "name": "Tyler Goodson",
     "position": "RB",
     "team": "DAL",
-    "status": "Inactive"
+    "status": "Active"
   },
   {
     "id": "12029",

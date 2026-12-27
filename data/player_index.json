@@ -2887,7 +2887,7 @@
     "name": "Mike Green",
     "position": "DL",
     "team": "BAL",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "4569": {
@@ -27933,7 +27933,7 @@
     "name": "Martin Emerson Jr.",
     "position": "DB",
     "team": "NO",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "2495": {
@@ -40505,7 +40505,7 @@
     "name": "Tyler Goodson",
     "position": "RB",
     "team": "DAL",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "247": {
@@ -51726,7 +51726,7 @@
     "name": "Camden Brown",
     "position": "WR",
     "team": "DAL",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "5566": {

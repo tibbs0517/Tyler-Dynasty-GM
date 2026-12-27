@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-12-27 04:00:25
+Generated: 2026-12-27 11:33:36
 
 ---
 
@@ -9,14 +9,14 @@ Generated: 2026-12-27 04:00:25
 League: The Fantasy Football League
 Season: 2026
 Teams: 10
-Available Players: 2803
+Available Players: 2802
 
 ---
 
 ## League Activity
 
 Trades: 0
-Waiver Claims: 1
+Waiver Claims: 4
 Free Agent Moves: 2
 
 ---
@@ -37,6 +37,9 @@ No trades.
 
 ## Top Waiver Claims
 
+- Jahan Dotson → HebrewsHeroes
+- Will Howard → HebrewsHeroes
+- Isaac TeSlaa → HebrewsHeroes
 - Reggie Virgil → SammyA
 
 ---
@@ -50,6 +53,7 @@ No trades.
 
 ## Most Active Managers
 
+- HebrewsHeroes: 3 moves
 - SammyA: 3 moves
 
 ---
