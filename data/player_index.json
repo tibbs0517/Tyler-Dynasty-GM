@@ -5336,7 +5336,7 @@
   "7049": {
     "name": "Jauan Jennings",
     "position": "WR",
-    "team": null,
+    "team": "WAS",
     "status": "Active",
     "active": true
   },
@@ -11678,7 +11678,7 @@
   "6946": {
     "name": "Myles Bryant",
     "position": "DB",
-    "team": null,
+    "team": "SEA",
     "status": "Active",
     "active": true
   },
@@ -62540,7 +62540,7 @@
   "2327": {
     "name": "Bud Dupree",
     "position": "LB",
-    "team": null,
+    "team": "CIN",
     "status": "Active",
     "active": true
   },
