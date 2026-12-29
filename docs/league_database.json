@@ -65,11 +65,11 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
-    "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
-    "shard": 470,
     "last_message_id": "1443229085810593792",
+    "shard": 470,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -5081,7 +5081,7 @@
       "name": "Jordan Meredith",
       "position": "OL",
       "team": "NYJ",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "3768": {
@@ -20144,7 +20144,7 @@
     "8344": {
       "name": "Jonathan Ford",
       "position": "DL",
-      "team": null,
+      "team": "ATL",
       "status": "Active",
       "active": true
     },
@@ -26802,7 +26802,7 @@
       "name": "Jon Gaines II",
       "position": "OL",
       "team": "ARI",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "12708": {
@@ -33081,7 +33081,7 @@
       "name": "Bilhal Kone",
       "position": "CB",
       "team": "BAL",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "1254": {
@@ -36049,7 +36049,7 @@
       "name": "Anez Cooper",
       "position": "G",
       "team": "NYJ",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "12960": {
@@ -42794,9 +42794,9 @@
       "active": true
     },
     "13850": {
-      "name": "Octavian Smith",
+      "name": "Octavian Smith Jr.",
       "position": "WR",
-      "team": null,
+      "team": "BAL",
       "status": "Active",
       "active": true
     },
@@ -54018,7 +54018,7 @@
       "name": "John Jenkins",
       "position": "DT",
       "team": "BAL",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "12795": {
@@ -62495,7 +62495,7 @@
       "name": "Malik Willis",
       "position": "QB",
       "team": "MIA",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "4976": {
@@ -70873,7 +70873,7 @@
     "5036": {
       "name": "Justin Reid",
       "position": "DB",
-      "team": null,
+      "team": "KC",
       "status": "Active",
       "active": true
     },
@@ -75228,7 +75228,7 @@
       "name": "Luke Schoonmaker",
       "position": "TE",
       "team": "DAL",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "7344": {
@@ -78244,7 +78244,7 @@
     "7943": {
       "name": "Zach Davidson",
       "position": "TE",
-      "team": null,
+      "team": "BUF",
       "status": "Active",
       "active": true
     },
@@ -99752,7 +99752,7 @@
       "name": "Luke Schoonmaker",
       "position": "TE",
       "team": "DAL",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "id": "963",
@@ -101828,9 +101828,9 @@
     },
     {
       "id": "13850",
-      "name": "Octavian Smith",
+      "name": "Octavian Smith Jr.",
       "position": "WR",
-      "team": null,
+      "team": "BAL",
       "status": "Active"
     },
     {
@@ -106401,7 +106401,7 @@
       "id": "7943",
       "name": "Zach Davidson",
       "position": "TE",
-      "team": null,
+      "team": "BUF",
       "status": "Active"
     },
     {

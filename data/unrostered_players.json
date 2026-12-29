@@ -12779,7 +12779,7 @@
     "name": "Luke Schoonmaker",
     "position": "TE",
     "team": "DAL",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "963",
@@ -14855,9 +14855,9 @@
   },
   {
     "id": "13850",
-    "name": "Octavian Smith",
+    "name": "Octavian Smith Jr.",
     "position": "WR",
-    "team": null,
+    "team": "BAL",
     "status": "Active"
   },
   {
@@ -19428,7 +19428,7 @@
     "id": "7943",
     "name": "Zach Davidson",
     "position": "TE",
-    "team": null,
+    "team": "BUF",
     "status": "Active"
   },
   {
