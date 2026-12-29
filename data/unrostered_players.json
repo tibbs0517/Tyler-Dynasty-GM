@@ -2628,7 +2628,7 @@
     "id": "11186",
     "name": "Carlos Washington Jr.",
     "position": "RB",
-    "team": "MIA",
+    "team": null,
     "status": "Active"
   },
   {
@@ -8018,7 +8018,7 @@
     "id": "13904",
     "name": "Jacob De Jesus",
     "position": "WR",
-    "team": "SEA",
+    "team": null,
     "status": "Active"
   },
   {
@@ -10881,7 +10881,7 @@
     "id": "13400",
     "name": "Justin Joly",
     "position": "TE",
-    "team": "MIA",
+    "team": null,
     "status": "Active"
   },
   {

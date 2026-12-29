@@ -115,23 +115,18 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1443545214705729536",
-    "last_author_avatar": "e3ce63b9b89745fd3909185246f956a2",
-    "last_author_display_name": "tylergratz",
-    "draft_id": "1326711861202161664",
-    "last_author_id": "472427763857354752",
+    "last_message_id": "1443647060283764736",
+    "last_author_avatar": "644359a5592533b5a1571ff2beb6e938",
+    "last_author_display_name": "HebrewsHeroes",
+    "last_author_id": "434689597088198656",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798530508261,
+    "last_message_time": 1798554790141,
     "last_pinned_message_id": null,
+    "draft_id": "1326711861202161664",
     "last_read_id": null,
     "previous_league_id": "1228352285197746179",
-    "bracket_id": 1438818285658308608,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438818285662502912,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -156,6 +151,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438818285658308608,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438818285662502912,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "users": [
@@ -6200,7 +6200,7 @@
     "11345": {
       "name": "Chris Smith",
       "position": "DL",
-      "team": null,
+      "team": "CLE",
       "status": "Active",
       "active": true
     },
@@ -9602,7 +9602,7 @@
     "13400": {
       "name": "Justin Joly",
       "position": "TE",
-      "team": "MIA",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -11240,7 +11240,7 @@
     "12955": {
       "name": "Sebastian Castro",
       "position": "DB",
-      "team": "PIT",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -34753,7 +34753,7 @@
     "7629": {
       "name": "Payton Turner",
       "position": "DE",
-      "team": "DET",
+      "team": null,
       "status": "Inactive",
       "active": true
     },
@@ -37084,7 +37084,7 @@
     "12054": {
       "name": "Jimmy Ciarlo",
       "position": "LB",
-      "team": null,
+      "team": "IND",
       "status": "Active",
       "active": true
     },
@@ -38863,7 +38863,7 @@
       "name": "Deatrich Wise Jr.",
       "position": "DE",
       "team": "WAS",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "11733": {
@@ -39387,7 +39387,7 @@
     "5222": {
       "name": "Jalen Davis",
       "position": "CB",
-      "team": null,
+      "team": "CIN",
       "status": "Active",
       "active": true
     },
@@ -45575,7 +45575,7 @@
     "13904": {
       "name": "Jacob De Jesus",
       "position": "WR",
-      "team": "SEA",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -54444,7 +54444,7 @@
     "6129": {
       "name": "Jerry Tillery",
       "position": "DT",
-      "team": null,
+      "team": "WAS",
       "status": "Active",
       "active": true
     },
@@ -57447,7 +57447,7 @@
     "11186": {
       "name": "Carlos Washington Jr.",
       "position": "RB",
-      "team": "MIA",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -75017,7 +75017,7 @@
     "13790": {
       "name": "Zelmar Vedder",
       "position": "DB",
-      "team": null,
+      "team": "GB",
       "status": "Active",
       "active": true
     },
@@ -77943,7 +77943,7 @@
     "11831": {
       "name": "Daijahn Anthony",
       "position": "DB",
-      "team": null,
+      "team": "WAS",
       "status": "Active",
       "active": true
     },
@@ -83648,7 +83648,7 @@
     "12227": {
       "name": "Elias Neal",
       "position": "LB",
-      "team": null,
+      "team": "NE",
       "status": "Active",
       "active": true
     },
@@ -83999,7 +83999,7 @@
       "name": "Maliek Collins",
       "position": "DT",
       "team": "CLE",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "12972": {
@@ -89601,7 +89601,7 @@
       "id": "11186",
       "name": "Carlos Washington Jr.",
       "position": "RB",
-      "team": "MIA",
+      "team": null,
       "status": "Active"
     },
     {
@@ -94991,7 +94991,7 @@
       "id": "13904",
       "name": "Jacob De Jesus",
       "position": "WR",
-      "team": "SEA",
+      "team": null,
       "status": "Active"
     },
     {
@@ -97854,7 +97854,7 @@
       "id": "13400",
       "name": "Justin Joly",
       "position": "TE",
-      "team": "MIA",
+      "team": null,
       "status": "Active"
     },
     {

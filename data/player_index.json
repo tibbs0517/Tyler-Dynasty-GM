@@ -4832,7 +4832,7 @@
   "11345": {
     "name": "Chris Smith",
     "position": "DL",
-    "team": null,
+    "team": "CLE",
     "status": "Active",
     "active": true
   },
@@ -8234,7 +8234,7 @@
   "13400": {
     "name": "Justin Joly",
     "position": "TE",
-    "team": "MIA",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -9872,7 +9872,7 @@
   "12955": {
     "name": "Sebastian Castro",
     "position": "DB",
-    "team": "PIT",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -33385,7 +33385,7 @@
   "7629": {
     "name": "Payton Turner",
     "position": "DE",
-    "team": "DET",
+    "team": null,
     "status": "Inactive",
     "active": true
   },
@@ -35716,7 +35716,7 @@
   "12054": {
     "name": "Jimmy Ciarlo",
     "position": "LB",
-    "team": null,
+    "team": "IND",
     "status": "Active",
     "active": true
   },
@@ -37495,7 +37495,7 @@
     "name": "Deatrich Wise Jr.",
     "position": "DE",
     "team": "WAS",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "11733": {
@@ -38019,7 +38019,7 @@
   "5222": {
     "name": "Jalen Davis",
     "position": "CB",
-    "team": null,
+    "team": "CIN",
     "status": "Active",
     "active": true
   },
@@ -44207,7 +44207,7 @@
   "13904": {
     "name": "Jacob De Jesus",
     "position": "WR",
-    "team": "SEA",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -53076,7 +53076,7 @@
   "6129": {
     "name": "Jerry Tillery",
     "position": "DT",
-    "team": null,
+    "team": "WAS",
     "status": "Active",
     "active": true
   },
@@ -56079,7 +56079,7 @@
   "11186": {
     "name": "Carlos Washington Jr.",
     "position": "RB",
-    "team": "MIA",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -73649,7 +73649,7 @@
   "13790": {
     "name": "Zelmar Vedder",
     "position": "DB",
-    "team": null,
+    "team": "GB",
     "status": "Active",
     "active": true
   },
@@ -76575,7 +76575,7 @@
   "11831": {
     "name": "Daijahn Anthony",
     "position": "DB",
-    "team": null,
+    "team": "WAS",
     "status": "Active",
     "active": true
   },
@@ -82280,7 +82280,7 @@
   "12227": {
     "name": "Elias Neal",
     "position": "LB",
-    "team": null,
+    "team": "NE",
     "status": "Active",
     "active": true
   },
@@ -82631,7 +82631,7 @@
     "name": "Maliek Collins",
     "position": "DT",
     "team": "CLE",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "12972": {
