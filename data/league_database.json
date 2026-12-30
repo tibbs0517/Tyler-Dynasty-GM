@@ -115,21 +115,18 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1443914470635094016",
-    "last_author_avatar": null,
-    "last_author_display_name": "sys",
-    "last_author_id": "166666666666666666",
-    "last_author_is_bot": true,
+    "last_message_id": "1444006026851422208",
+    "last_author_avatar": "e36a6748fbd53ab64ceb5f669bc6e27c",
+    "last_author_display_name": "SammyA",
+    "last_author_id": "429817971473403904",
+    "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798618545734,
+    "last_message_time": 1798640374438,
     "last_pinned_message_id": null,
-    "draft_id": "1326711861202161664",
     "last_read_id": null,
+    "draft_id": "1326711861202161664",
     "previous_league_id": "1228352285197746179",
-    "bracket_id": 1438818285658308608,
-    "bracket_overrides_id": null,
-    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -154,6 +151,9 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438818285658308608,
+    "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": 1438818285662502912,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -680,8 +680,8 @@
         "8137",
         "11620",
         "9487",
-        "7694",
-        "8154",
+        "3214",
+        "8228",
         "8134",
         "11563"
       ],
@@ -57448,7 +57448,7 @@
     "11186": {
       "name": "Carlos Washington Jr.",
       "position": "RB",
-      "team": null,
+      "team": "MIA",
       "status": "Active",
       "active": true
     },
@@ -58407,7 +58407,7 @@
     "6928": {
       "name": "Kindle Vildor",
       "position": "DB",
-      "team": "NE",
+      "team": "JAX",
       "status": "Active",
       "active": true
     },
@@ -89595,7 +89595,7 @@
       "id": "11186",
       "name": "Carlos Washington Jr.",
       "position": "RB",
-      "team": null,
+      "team": "MIA",
       "status": "Active"
     },
     {
