@@ -8234,7 +8234,7 @@
   "13400": {
     "name": "Justin Joly",
     "position": "TE",
-    "team": null,
+    "team": "TEN",
     "status": "Active",
     "active": true
   },
@@ -13379,7 +13379,7 @@
   "11173": {
     "name": "D'Shawn Jamison",
     "position": "CB",
-    "team": null,
+    "team": "PIT",
     "status": "Active",
     "active": true
   },
@@ -21807,7 +21807,7 @@
   "13679": {
     "name": "Jalen McMurray",
     "position": "CB",
-    "team": null,
+    "team": "TEN",
     "status": "Active",
     "active": true
   },
@@ -23404,7 +23404,7 @@
     "name": "Billy Bowman Jr.",
     "position": "DB",
     "team": "ATL",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "1602": {
@@ -24628,7 +24628,7 @@
   "5869": {
     "name": "Michael Jordan",
     "position": "G",
-    "team": "BAL",
+    "team": "JAX",
     "status": "Active",
     "active": true
   },
@@ -35227,7 +35227,7 @@
     "name": "Teair Tart",
     "position": "DT",
     "team": "LAC",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "3180": {
@@ -36227,7 +36227,7 @@
   "12125": {
     "name": "Mark Perry",
     "position": "DB",
-    "team": null,
+    "team": "MIA",
     "status": "Active",
     "active": true
   },
@@ -42927,7 +42927,7 @@
     "name": "Chris Hubbard",
     "position": "T",
     "team": "DET",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "8288": {
@@ -43948,7 +43948,7 @@
   "12451": {
     "name": "Elliott Brown",
     "position": "LB",
-    "team": null,
+    "team": "ARI",
     "status": "Active",
     "active": true
   },
@@ -48484,7 +48484,7 @@
   "13809": {
     "name": "Nikhai Hill-Green",
     "position": "LB",
-    "team": null,
+    "team": "LAR",
     "status": "Active",
     "active": true
   },
@@ -52335,7 +52335,7 @@
     "name": "Jaylin Simpson",
     "position": "DB",
     "team": "MIA",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "1401": {
@@ -56695,7 +56695,7 @@
   "12737": {
     "name": "Jay Toia",
     "position": "DT",
-    "team": null,
+    "team": "ARI",
     "status": "Active",
     "active": true
   },
@@ -63920,7 +63920,7 @@
     "name": "Alontae Taylor",
     "position": "DB",
     "team": "TEN",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "4772": {
@@ -64529,7 +64529,7 @@
     "name": "Dennis Gardeck",
     "position": "LB",
     "team": "JAX",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "11144": {
@@ -64774,7 +64774,7 @@
     "name": "Jeremiah Trotter Jr.",
     "position": "LB",
     "team": "PHI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "6815": {
@@ -64927,7 +64927,7 @@
   "11701": {
     "name": "Junior Colson",
     "position": "LB",
-    "team": "LAC",
+    "team": "PHI",
     "status": "Active",
     "active": true
   },
@@ -66363,7 +66363,7 @@
     "name": "David Martin-Robinson",
     "position": "TE",
     "team": "TEN",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "11020": {
@@ -69470,7 +69470,7 @@
   "12196": {
     "name": "Jayden Price",
     "position": "CB",
-    "team": "NO",
+    "team": "MIA",
     "status": "Active",
     "active": true
   },
@@ -70640,7 +70640,7 @@
     "name": "Michael Mayer",
     "position": "TE",
     "team": "LV",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "264": {
@@ -73832,7 +73832,7 @@
     "name": "Jared Harrison-Hunte",
     "position": "DT",
     "team": "ARI",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "4683": {
@@ -75091,7 +75091,7 @@
   "4191": {
     "name": "Matt Milano",
     "position": "LB",
-    "team": null,
+    "team": "CHI",
     "status": "Active",
     "active": true
   },
@@ -75770,7 +75770,7 @@
   "12975": {
     "name": "JJ Galbreath",
     "position": "TE",
-    "team": null,
+    "team": "PIT",
     "status": "Active",
     "active": true
   },
@@ -78220,7 +78220,7 @@
   "11065": {
     "name": "Adrian Martinez",
     "position": "QB",
-    "team": null,
+    "team": "PHI",
     "status": "Active",
     "active": true
   },
@@ -81139,7 +81139,7 @@
   "12889": {
     "name": "Beaux Collins",
     "position": "WR",
-    "team": null,
+    "team": "PHI",
     "status": "Active",
     "active": true
   },
@@ -81742,7 +81742,7 @@
     "name": "Jaylinn Hawkins",
     "position": "SS",
     "team": "BAL",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "11680": {

@@ -213,7 +213,7 @@
     "id": "11065",
     "name": "Adrian Martinez",
     "position": "QB",
-    "team": null,
+    "team": "PHI",
     "status": "Active"
   },
   {
@@ -1228,7 +1228,7 @@
     "id": "12889",
     "name": "Beaux Collins",
     "position": "WR",
-    "team": null,
+    "team": "PHI",
     "status": "Active"
   },
   {
@@ -4694,7 +4694,7 @@
     "name": "David Martin-Robinson",
     "position": "TE",
     "team": "TEN",
-    "status": "Active"
+    "status": "Inactive"
   },
   {
     "id": "4274",
@@ -7759,7 +7759,7 @@
     "id": "12975",
     "name": "JJ Galbreath",
     "position": "TE",
-    "team": null,
+    "team": "PIT",
     "status": "Active"
   },
   {
@@ -10881,7 +10881,7 @@
     "id": "13400",
     "name": "Justin Joly",
     "position": "TE",
-    "team": null,
+    "team": "TEN",
     "status": "Active"
   },
   {
