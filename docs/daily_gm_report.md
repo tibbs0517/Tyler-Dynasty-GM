@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2026-12-30 01:08:56
+Generated: 2026-12-30 08:56:32
 
 ---
 
@@ -9,14 +9,14 @@ Generated: 2026-12-30 01:08:56
 League: The Fantasy Football League
 Season: 2026
 Teams: 10
-Available Players: 2802
+Available Players: 2801
 
 ---
 
 ## League Activity
 
 Trades: 0
-Waiver Claims: 4
+Waiver Claims: 10
 Free Agent Moves: 2
 
 ---
@@ -37,6 +37,12 @@ No trades.
 
 ## Top Waiver Claims
 
+- Jameis Winston → SammyA
+- Tre' Harris → HebrewsHeroes
+- Brevyn Spann-Ford → HebrewsHeroes
+- Cade Klubnik → HebrewsHeroes
+- Drew Allar → HebrewsHeroes
+- Elijah Sarratt → tylerhjensen
 - Jahan Dotson → HebrewsHeroes
 - Will Howard → HebrewsHeroes
 - Isaac TeSlaa → HebrewsHeroes
@@ -46,6 +52,9 @@ No trades.
 
 ## Recently Dropped Players
 
+- Isaac TeSlaa
+- Joe Mixon
+- Roman Wilson
 - Josh Williams
 - Isaac TeSlaa
 
@@ -53,8 +62,9 @@ No trades.
 
 ## Most Active Managers
 
-- HebrewsHeroes: 3 moves
-- SammyA: 3 moves
+- HebrewsHeroes: 7 moves
+- SammyA: 4 moves
+- tylerhjensen: 1 moves
 
 ---
 

@@ -1855,13 +1855,6 @@
     "status": "Active"
   },
   {
-    "id": "11593",
-    "name": "Brevyn Spann-Ford",
-    "position": "TE",
-    "team": "DAL",
-    "status": "Active"
-  },
-  {
     "id": "4569",
     "name": "Brian Brown",
     "position": "WR",
@@ -3160,7 +3153,7 @@
     "id": "6529",
     "name": "Chris Myarick",
     "position": "TE",
-    "team": null,
+    "team": "LV",
     "status": "Active"
   },
   {
@@ -5964,13 +5957,6 @@
     "status": "Active"
   },
   {
-    "id": "13289",
-    "name": "Drew Allar",
-    "position": "QB",
-    "team": "PIT",
-    "status": "Active"
-  },
-  {
     "id": "6371",
     "name": "Drew Anderson",
     "position": "QB",
@@ -6381,13 +6367,6 @@
     "name": "Elijah Moore",
     "position": "WR",
     "team": "PHI",
-    "status": "Active"
-  },
-  {
-    "id": "13268",
-    "name": "Elijah Sarratt",
-    "position": "WR",
-    "team": "BAL",
     "status": "Active"
   },
   {
@@ -7494,6 +7473,13 @@
     "name": "Isaac Rex",
     "position": "TE",
     "team": null,
+    "status": "Active"
+  },
+  {
+    "id": "12535",
+    "name": "Isaac TeSlaa",
+    "position": "WR",
+    "team": "DET",
     "status": "Active"
   },
   {
@@ -8701,13 +8687,6 @@
     "status": "Active"
   },
   {
-    "id": "2306",
-    "name": "Jameis Winston",
-    "position": "QB",
-    "team": "NYG",
-    "status": "Active"
-  },
-  {
     "id": "3078",
     "name": "Jamel Johnson",
     "position": "WR",
@@ -9748,6 +9727,13 @@
     "name": "Joe Horn",
     "position": "WR",
     "team": null,
+    "status": "Active"
+  },
+  {
+    "id": "4018",
+    "name": "Joe Mixon",
+    "position": "RB",
+    "team": "SEA",
     "status": "Active"
   },
   {
@@ -16006,6 +15992,13 @@
     "name": "Roman Hemby",
     "position": "RB",
     "team": "LV",
+    "status": "Active"
+  },
+  {
+    "id": "11630",
+    "name": "Roman Wilson",
+    "position": "WR",
+    "team": "PIT",
     "status": "Active"
   },
   {

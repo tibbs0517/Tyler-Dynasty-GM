@@ -40624,7 +40624,7 @@
     "name": "Tyler Linderbaum",
     "position": "OL",
     "team": "LV",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "12827": {
@@ -42170,7 +42170,7 @@
   "12962": {
     "name": "Trevian Thomas",
     "position": "DB",
-    "team": null,
+    "team": "NO",
     "status": "Active",
     "active": true
   },
@@ -65781,7 +65781,7 @@
   "6529": {
     "name": "Chris Myarick",
     "position": "TE",
-    "team": null,
+    "team": "LV",
     "status": "Active",
     "active": true
   },
@@ -77016,7 +77016,7 @@
   "12182": {
     "name": "Miles Battle",
     "position": "CB",
-    "team": null,
+    "team": "NO",
     "status": "Active",
     "active": true
   },
@@ -80957,7 +80957,7 @@
   "7803": {
     "name": "Trey Hill",
     "position": "C",
-    "team": null,
+    "team": "LV",
     "status": "Active",
     "active": true
   },
