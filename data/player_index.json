@@ -6877,7 +6877,7 @@
     "name": "Collin Oliver",
     "position": "DE",
     "team": "GB",
-    "status": "Inactive",
+    "status": "Active",
     "active": true
   },
   "13805": {
@@ -7107,7 +7107,7 @@
   "7817": {
     "name": "Earnest Brown IV",
     "position": "DE",
-    "team": "CHI",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -9872,7 +9872,7 @@
   "12955": {
     "name": "Sebastian Castro",
     "position": "DB",
-    "team": null,
+    "team": "PIT",
     "status": "Active",
     "active": true
   },
@@ -18854,7 +18854,7 @@
     "name": "Tyler Shough",
     "position": "QB",
     "team": "NO",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "2006": {
@@ -28114,7 +28114,7 @@
   "8143": {
     "name": "Jerome Ford",
     "position": "RB",
-    "team": "ARI",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -28780,7 +28780,7 @@
     "name": "Aaron Banks",
     "position": "OL",
     "team": "GB",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "5991": {
@@ -31460,7 +31460,7 @@
   "12036": {
     "name": "Ian Wheeler",
     "position": "RB",
-    "team": "LAC",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -32427,7 +32427,7 @@
     "name": "Romello Height",
     "position": "LB",
     "team": "SF",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "7677": {
@@ -37592,8 +37592,8 @@
   "12164": {
     "name": "Curtis Jacobs",
     "position": "LB",
-    "team": null,
-    "status": "Inactive",
+    "team": "GB",
+    "status": "Active",
     "active": true
   },
   "3989": {
@@ -38215,8 +38215,8 @@
   "11004": {
     "name": "Titus Leo",
     "position": "LB",
-    "team": null,
-    "status": "Inactive",
+    "team": "SF",
+    "status": "Active",
     "active": true
   },
   "10229": {
@@ -42276,7 +42276,7 @@
     "name": "Josiah Trotter",
     "position": "LB",
     "team": "TB",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "2522": {
@@ -43654,7 +43654,7 @@
   "12796": {
     "name": "Roman Parodie",
     "position": "CB",
-    "team": null,
+    "team": "TB",
     "status": "Active",
     "active": true
   },
@@ -48484,7 +48484,7 @@
   "13809": {
     "name": "Nikhai Hill-Green",
     "position": "LB",
-    "team": "LAR",
+    "team": "LAC",
     "status": "Active",
     "active": true
   },
@@ -50339,7 +50339,7 @@
   "11837": {
     "name": "Jaden Davis",
     "position": "DB",
-    "team": null,
+    "team": "HOU",
     "status": "Active",
     "active": true
   },
@@ -52712,7 +52712,7 @@
   "11210": {
     "name": "Malik Heath",
     "position": "WR",
-    "team": "WAS",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -56254,7 +56254,7 @@
   "13857": {
     "name": "Bryce Phillips",
     "position": "DB",
-    "team": null,
+    "team": "TB",
     "status": "Active",
     "active": true
   },
@@ -64073,7 +64073,7 @@
   "7727": {
     "name": "Cameron Sample",
     "position": "DE",
-    "team": "IND",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -67209,7 +67209,7 @@
   "11350": {
     "name": "Mohamoud Diabate",
     "position": "LB",
-    "team": "GB",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -74167,7 +74167,7 @@
   "5230": {
     "name": "Michael Badgley",
     "position": "K",
-    "team": "PIT",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -77801,7 +77801,7 @@
     "name": "Antoine Winfield Jr.",
     "position": "DB",
     "team": "TB",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "3280": {
@@ -84044,7 +84044,7 @@
   "13719": {
     "name": "Corey Robinson II",
     "position": "OL",
-    "team": null,
+    "team": "ARI",
     "status": "Active",
     "active": true
   },

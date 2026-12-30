@@ -7416,7 +7416,7 @@
     "id": "12036",
     "name": "Ian Wheeler",
     "position": "RB",
-    "team": "LAC",
+    "team": null,
     "status": "Active"
   },
   {
@@ -9495,7 +9495,7 @@
     "id": "8143",
     "name": "Jerome Ford",
     "position": "RB",
-    "team": "ARI",
+    "team": null,
     "status": "Active"
   },
   {
@@ -12925,7 +12925,7 @@
     "id": "11210",
     "name": "Malik Heath",
     "position": "WR",
-    "team": "WAS",
+    "team": null,
     "status": "Active"
   },
   {
