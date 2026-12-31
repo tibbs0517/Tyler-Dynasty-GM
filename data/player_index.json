@@ -19694,7 +19694,7 @@
     "name": "Nick Gargiulo",
     "position": "OL",
     "team": "DEN",
-    "status": "Active",
+    "status": "Inactive",
     "active": true
   },
   "928": {
@@ -28828,7 +28828,7 @@
   "12575": {
     "name": "Seth McLaughlin",
     "position": "OL",
-    "team": "DET",
+    "team": "NO",
     "status": "Active",
     "active": true
   },
@@ -28940,7 +28940,7 @@
   "13147": {
     "name": "Gus Hartwig",
     "position": "C",
-    "team": null,
+    "team": "DET",
     "status": "Active",
     "active": true
   },
@@ -44207,7 +44207,7 @@
   "13904": {
     "name": "Jacob De Jesus",
     "position": "WR",
-    "team": null,
+    "team": "SEA",
     "status": "Active",
     "active": true
   },
