@@ -33231,7 +33231,7 @@
   "13356": {
     "name": "Trebor Pe\u00f1a",
     "position": "WR",
-    "team": "JAX",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -43808,7 +43808,7 @@
   "13313": {
     "name": "Emmanuel Henderson Jr.",
     "position": "WR",
-    "team": "SEA",
+    "team": "PHI",
     "status": "Active",
     "active": true
   },
@@ -64073,7 +64073,7 @@
   "7727": {
     "name": "Cameron Sample",
     "position": "DE",
-    "team": null,
+    "team": "LAR",
     "status": "Active",
     "active": true
   },
@@ -72571,7 +72571,7 @@
   "8756": {
     "name": "Brandon Johnson",
     "position": "WR",
-    "team": "PIT",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -81321,7 +81321,7 @@
   "11068": {
     "name": "Mitch Tinsley",
     "position": "WR",
-    "team": "CIN",
+    "team": null,
     "status": "Active",
     "active": true
   },

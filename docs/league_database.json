@@ -63,12 +63,8 @@
       "daily_waivers_last_ran": 31
     },
     "avatar": null,
-    "league_id": "1326711861197938688",
-    "shard": 470,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
     "company_id": null,
+    "league_id": "1326711861197938688",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -115,6 +111,10 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 470,
+    "sport": "nfl",
     "last_message_id": "1444084099382804480",
     "last_author_avatar": "e36a6748fbd53ab64ceb5f669bc6e27c",
     "last_author_display_name": "SammyA",
@@ -127,7 +127,6 @@
     "last_read_id": null,
     "draft_id": "1326711861202161664",
     "previous_league_id": "1228352285197746179",
-    "group_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -154,6 +153,7 @@
     ],
     "bracket_id": 1438818285658308608,
     "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": 1438818285662502912,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -34600,7 +34600,7 @@
     "13356": {
       "name": "Trebor Pe\u00f1a",
       "position": "WR",
-      "team": "JAX",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -45177,7 +45177,7 @@
     "13313": {
       "name": "Emmanuel Henderson Jr.",
       "position": "WR",
-      "team": "SEA",
+      "team": "PHI",
       "status": "Active",
       "active": true
     },
@@ -65442,7 +65442,7 @@
     "7727": {
       "name": "Cameron Sample",
       "position": "DE",
-      "team": null,
+      "team": "LAR",
       "status": "Active",
       "active": true
     },
@@ -73940,7 +73940,7 @@
     "8756": {
       "name": "Brandon Johnson",
       "position": "WR",
-      "team": "PIT",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -82690,7 +82690,7 @@
     "11068": {
       "name": "Mitch Tinsley",
       "position": "WR",
-      "team": "CIN",
+      "team": null,
       "status": "Active",
       "active": true
     },
@@ -88594,7 +88594,7 @@
       "id": "8756",
       "name": "Brandon Johnson",
       "position": "WR",
-      "team": "PIT",
+      "team": null,
       "status": "Active"
     },
     {
@@ -93424,7 +93424,7 @@
       "id": "13313",
       "name": "Emmanuel Henderson Jr.",
       "position": "WR",
-      "team": "SEA",
+      "team": "PHI",
       "status": "Active"
     },
     {
@@ -101131,7 +101131,7 @@
       "id": "11068",
       "name": "Mitch Tinsley",
       "position": "WR",
-      "team": "CIN",
+      "team": null,
       "status": "Active"
     },
     {
@@ -105233,7 +105233,7 @@
       "id": "13356",
       "name": "Trebor Pe\u00f1a",
       "position": "WR",
-      "team": "JAX",
+      "team": null,
       "status": "Active"
     },
     {

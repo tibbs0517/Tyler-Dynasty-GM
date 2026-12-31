@@ -1620,7 +1620,7 @@
     "id": "8756",
     "name": "Brandon Johnson",
     "position": "WR",
-    "team": "PIT",
+    "team": null,
     "status": "Active"
   },
   {
@@ -6450,7 +6450,7 @@
     "id": "13313",
     "name": "Emmanuel Henderson Jr.",
     "position": "WR",
-    "team": "SEA",
+    "team": "PHI",
     "status": "Active"
   },
   {
@@ -14157,7 +14157,7 @@
     "id": "11068",
     "name": "Mitch Tinsley",
     "position": "WR",
-    "team": "CIN",
+    "team": null,
     "status": "Active"
   },
   {
@@ -18259,7 +18259,7 @@
     "id": "13356",
     "name": "Trebor Pe\u00f1a",
     "position": "WR",
-    "team": "JAX",
+    "team": null,
     "status": "Active"
   },
   {
