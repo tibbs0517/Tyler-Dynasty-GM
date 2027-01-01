@@ -1855,6 +1855,13 @@
     "status": "Active"
   },
   {
+    "id": "11593",
+    "name": "Brevyn Spann-Ford",
+    "position": "TE",
+    "team": "DAL",
+    "status": "Active"
+  },
+  {
     "id": "4569",
     "name": "Brian Brown",
     "position": "WR",
@@ -16874,13 +16881,6 @@
     "name": "Sione Houma",
     "position": "RB",
     "team": null,
-    "status": "Active"
-  },
-  {
-    "id": "11729",
-    "name": "Sione Vaki",
-    "position": "RB",
-    "team": "DET",
     "status": "Active"
   },
   {

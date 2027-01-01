@@ -1,6 +1,6 @@
 # Tyler Dynasty GM Report
 
-Generated: 2027-01-01 01:09:01
+Generated: 2027-01-01 09:13:21
 
 ---
 
@@ -16,8 +16,8 @@ Available Players: 2801
 ## League Activity
 
 Trades: 0
-Waiver Claims: 10
-Free Agent Moves: 2
+Waiver Claims: 2
+Free Agent Moves: 0
 
 ---
 
@@ -37,34 +37,20 @@ No trades.
 
 ## Top Waiver Claims
 
-- Jameis Winston → SammyA
-- Tre' Harris → HebrewsHeroes
-- Brevyn Spann-Ford → HebrewsHeroes
-- Cade Klubnik → HebrewsHeroes
-- Drew Allar → HebrewsHeroes
-- Elijah Sarratt → tylerhjensen
-- Jahan Dotson → HebrewsHeroes
-- Will Howard → HebrewsHeroes
-- Isaac TeSlaa → HebrewsHeroes
-- Reggie Virgil → SammyA
+- Sione Vaki → HebrewsHeroes
+- Juwan Johnson → HebrewsHeroes
 
 ---
 
 ## Recently Dropped Players
 
-- Isaac TeSlaa
-- Joe Mixon
-- Roman Wilson
-- Josh Williams
-- Isaac TeSlaa
+- Brevyn Spann-Ford
 
 ---
 
 ## Most Active Managers
 
-- HebrewsHeroes: 7 moves
-- SammyA: 4 moves
-- tylerhjensen: 1 moves
+- HebrewsHeroes: 2 moves
 
 ---
 

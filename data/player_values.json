@@ -3990,6 +3990,20 @@
     "gm_score": 80
   },
   {
+    "id": "11729",
+    "name": "Sione Vaki",
+    "position": "RB",
+    "team": "DET",
+    "age": 25,
+    "years_exp": 2,
+    "active": true,
+    "injury_status": "Questionable",
+    "bye_week": null,
+    "rostered": true,
+    "roster_id": 7,
+    "gm_score": 80
+  },
+  {
     "id": "7581",
     "name": "Kellen Mond",
     "position": "QB",
@@ -14459,20 +14473,6 @@
     "bye_week": null,
     "rostered": false,
     "roster_id": null,
-    "gm_score": 70
-  },
-  {
-    "id": "11593",
-    "name": "Brevyn Spann-Ford",
-    "position": "TE",
-    "team": "DAL",
-    "age": 27,
-    "years_exp": 2,
-    "active": true,
-    "injury_status": null,
-    "bye_week": null,
-    "rostered": true,
-    "roster_id": 7,
     "gm_score": 70
   },
   {
@@ -27566,20 +27566,6 @@
     "gm_score": 60
   },
   {
-    "id": "11729",
-    "name": "Sione Vaki",
-    "position": "RB",
-    "team": "DET",
-    "age": 25,
-    "years_exp": 2,
-    "active": true,
-    "injury_status": "Questionable",
-    "bye_week": null,
-    "rostered": false,
-    "roster_id": null,
-    "gm_score": 60
-  },
-  {
     "id": "11483",
     "name": "Ellis Merriweather",
     "position": "RB",
@@ -36265,6 +36251,20 @@
     "position": "TE",
     "team": null,
     "age": 25,
+    "years_exp": 2,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": false,
+    "roster_id": null,
+    "gm_score": 50
+  },
+  {
+    "id": "11593",
+    "name": "Brevyn Spann-Ford",
+    "position": "TE",
+    "team": "DAL",
+    "age": 27,
     "years_exp": 2,
     "active": true,
     "injury_status": null,

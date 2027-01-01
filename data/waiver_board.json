@@ -10751,19 +10751,6 @@
     "roster_id": null
   },
   {
-    "id": "11729",
-    "name": "Sione Vaki",
-    "position": "RB",
-    "team": "DET",
-    "age": 25,
-    "years_exp": 2,
-    "active": true,
-    "injury_status": "Questionable",
-    "bye_week": null,
-    "rostered": false,
-    "roster_id": null
-  },
-  {
     "id": "8179",
     "name": "Snoop Conner",
     "position": "RB",
@@ -12733,6 +12720,19 @@
     "team": "HOU",
     "age": 26,
     "years_exp": 5,
+    "active": true,
+    "injury_status": null,
+    "bye_week": null,
+    "rostered": false,
+    "roster_id": null
+  },
+  {
+    "id": "11593",
+    "name": "Brevyn Spann-Ford",
+    "position": "TE",
+    "team": "DAL",
+    "age": 27,
+    "years_exp": 2,
     "active": true,
     "injury_status": null,
     "bye_week": null,

@@ -60,11 +60,15 @@
       "daily_waivers_base": 4,
       "reserve_slots": 4,
       "reserve_allow_cov": 1,
-      "daily_waivers_last_ran": 31
+      "daily_waivers_last_ran": 1
     },
     "avatar": null,
     "company_id": null,
     "league_id": "1326711861197938688",
+    "shard": 470,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 4.0,
@@ -111,22 +115,23 @@
       "pts_allow_7_13": 4.0,
       "st_ff": 1.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 470,
-    "sport": "nfl",
-    "last_message_id": "1444084099382804480",
-    "last_author_avatar": "e36a6748fbd53ab64ceb5f669bc6e27c",
-    "last_author_display_name": "SammyA",
-    "last_author_id": "429817971473403904",
-    "last_author_is_bot": false,
+    "last_message_id": "1444637084131270656",
+    "draft_id": "1326711861202161664",
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798658988383,
+    "last_message_time": 1798790830217,
     "last_pinned_message_id": null,
     "last_read_id": null,
-    "draft_id": "1326711861202161664",
     "previous_league_id": "1228352285197746179",
+    "bracket_id": 1438818285658308608,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438818285662502912,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "RB",
@@ -151,11 +156,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1438818285658308608,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438818285662502912,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "users": [
@@ -675,13 +675,13 @@
       },
       "starters": [
         "11560",
-        "4034",
+        "8228",
         "7594",
         "8137",
         "11620",
         "9487",
         "3214",
-        "8228",
+        "8408",
         "8134",
         "11563"
       ],
@@ -1041,7 +1041,7 @@
         "wins": 10
       },
       "starters": [
-        "4046",
+        "2306",
         "9506",
         "9509",
         "8144",
@@ -1049,7 +1049,7 @@
         "11632",
         "8131",
         "5967",
-        "12495",
+        "13414",
         "3294"
       ],
       "taxi": null
@@ -1072,8 +1072,8 @@
         "10236",
         "11564",
         "11583",
-        "11593",
         "11655",
+        "11729",
         "12487",
         "12490",
         "12492",
@@ -88829,6 +88829,13 @@
       "status": "Active"
     },
     {
+      "id": "11593",
+      "name": "Brevyn Spann-Ford",
+      "position": "TE",
+      "team": "DAL",
+      "status": "Active"
+    },
+    {
       "id": "4569",
       "name": "Brian Brown",
       "position": "WR",
@@ -103848,13 +103855,6 @@
       "name": "Sione Houma",
       "position": "RB",
       "team": null,
-      "status": "Active"
-    },
-    {
-      "id": "11729",
-      "name": "Sione Vaki",
-      "position": "RB",
-      "team": "DET",
       "status": "Active"
     },
     {
