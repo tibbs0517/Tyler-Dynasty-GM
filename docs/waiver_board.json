@@ -614,7 +614,7 @@
     "id": "3161",
     "name": "Carson Wentz",
     "position": "QB",
-    "team": "MIN",
+    "team": null,
     "age": 34,
     "years_exp": 10,
     "active": true,
@@ -18792,7 +18792,7 @@
     "age": 23,
     "years_exp": 0,
     "active": true,
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "bye_week": null,
     "rostered": false,
     "roster_id": null

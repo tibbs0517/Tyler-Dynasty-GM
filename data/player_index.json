@@ -14695,7 +14695,7 @@
   "5882": {
     "name": "Taylor Rapp",
     "position": "DB",
-    "team": "DEN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -24453,7 +24453,7 @@
   "12585": {
     "name": "James Pearce Jr.",
     "position": "DL",
-    "team": "ATL",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -60405,7 +60405,7 @@
   "3161": {
     "name": "Carson Wentz",
     "position": "QB",
-    "team": "MIN",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -79361,7 +79361,7 @@
   "11429": {
     "name": "Kaevon Merriweather",
     "position": "DB",
-    "team": "JAX",
+    "team": null,
     "status": "Active",
     "active": true
   },
@@ -84042,7 +84042,7 @@
     "active": true
   },
   "13719": {
-    "name": "Corey Robinson II",
+    "name": "Corey Robinson",
     "position": "OL",
     "team": "ARI",
     "status": "Active",
