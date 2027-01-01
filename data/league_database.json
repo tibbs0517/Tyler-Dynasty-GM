@@ -1120,12 +1120,12 @@
       "starters": [
         "6770",
         "12490",
-        "9221",
+        "5995",
         "13301",
         "7564",
         "7547",
         "10236",
-        "5995",
+        "9221",
         "12492",
         "8183"
       ],
@@ -5508,8 +5508,8 @@
     "13898": {
       "name": "Corey Rucker",
       "position": "WR",
-      "team": null,
-      "status": "Inactive",
+      "team": "PHI",
+      "status": "Active",
       "active": true
     },
     "13304": {
@@ -13432,7 +13432,7 @@
     "9483": {
       "name": "Zack Kuntz",
       "position": "TE",
-      "team": null,
+      "team": "DAL",
       "status": "Active",
       "active": true
     },
@@ -18725,7 +18725,7 @@
       "name": "Shavon Revel Jr.",
       "position": "DB",
       "team": "DAL",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "3719": {
@@ -25389,7 +25389,7 @@
       "name": "Donte Kent",
       "position": "CB",
       "team": "PIT",
-      "status": "Inactive",
+      "status": "Active",
       "active": true
     },
     "8186": {
@@ -29070,7 +29070,7 @@
     "12909": {
       "name": "Eli Pancol",
       "position": "WR",
-      "team": null,
+      "team": "DAL",
       "status": "Active",
       "active": true
     },
@@ -36659,7 +36659,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "3427": {
@@ -39256,7 +39256,7 @@
       "name": "Bernhard Raimann",
       "position": "OL",
       "team": "IND",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "5953": {
@@ -77042,7 +77042,7 @@
       "name": "Marcus Epps",
       "position": "DB",
       "team": "PHI",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "419": {
@@ -82690,7 +82690,7 @@
     "11068": {
       "name": "Mitch Tinsley",
       "position": "WR",
-      "team": null,
+      "team": "CIN",
       "status": "Active",
       "active": true
     },
@@ -90687,8 +90687,8 @@
       "id": "13898",
       "name": "Corey Rucker",
       "position": "WR",
-      "team": null,
-      "status": "Inactive"
+      "team": "PHI",
+      "status": "Active"
     },
     {
       "id": "8438",
@@ -93249,7 +93249,7 @@
       "id": "12909",
       "name": "Eli Pancol",
       "position": "WR",
-      "team": null,
+      "team": "DAL",
       "status": "Active"
     },
     {
@@ -97093,7 +97093,7 @@
       "name": "Jonathan Mingo",
       "position": "WR",
       "team": "DAL",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "id": "7087",
@@ -101131,7 +101131,7 @@
       "id": "11068",
       "name": "Mitch Tinsley",
       "position": "WR",
-      "team": null,
+      "team": "CIN",
       "status": "Active"
     },
     {
@@ -106493,7 +106493,7 @@
       "id": "9483",
       "name": "Zack Kuntz",
       "position": "TE",
-      "team": null,
+      "team": "DAL",
       "status": "Active"
     },
     {
