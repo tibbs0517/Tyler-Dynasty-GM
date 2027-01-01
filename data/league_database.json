@@ -967,9 +967,9 @@
         "3163",
         "8138",
         "12533",
-        "4983",
+        "13285",
         "9756",
-        "7525",
+        "9501",
         "4217",
         "10859",
         "5844",
@@ -10612,7 +10612,7 @@
       "name": "Omarr Norman-Lott",
       "position": "DT",
       "team": "KC",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "1017": {
@@ -34600,7 +34600,7 @@
     "13356": {
       "name": "Trebor Pe\u00f1a",
       "position": "WR",
-      "team": null,
+      "team": "KC",
       "status": "Active",
       "active": true
     },
@@ -35910,7 +35910,7 @@
       "name": "J.J. McCarthy",
       "position": "QB",
       "team": "NYG",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "11057": {
@@ -61774,7 +61774,7 @@
     "3161": {
       "name": "Carson Wentz",
       "position": "QB",
-      "team": null,
+      "team": "NYG",
       "status": "Active",
       "active": true
     },
@@ -73962,7 +73962,7 @@
       "name": "Taron Johnson",
       "position": "CB",
       "team": "LV",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "8711": {
@@ -80730,7 +80730,7 @@
     "11429": {
       "name": "Kaevon Merriweather",
       "position": "DB",
-      "team": null,
+      "team": "JAX",
       "status": "Active",
       "active": true
     },
@@ -89644,7 +89644,7 @@
       "id": "3161",
       "name": "Carson Wentz",
       "position": "QB",
-      "team": null,
+      "team": "NYG",
       "status": "Active"
     },
     {
@@ -105233,7 +105233,7 @@
       "id": "13356",
       "name": "Trebor Pe\u00f1a",
       "position": "WR",
-      "team": null,
+      "team": "KC",
       "status": "Active"
     },
     {
