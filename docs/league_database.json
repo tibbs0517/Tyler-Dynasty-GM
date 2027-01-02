@@ -22904,7 +22904,7 @@
       "name": "Tommy Togiai",
       "position": "DT",
       "team": "HOU",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "4347": {
@@ -68578,7 +68578,7 @@
     "11350": {
       "name": "Mohamoud Diabate",
       "position": "LB",
-      "team": null,
+      "team": "MIA",
       "status": "Active",
       "active": true
     },
@@ -74389,7 +74389,7 @@
       "name": "Nikko Remigio",
       "position": "WR",
       "team": "HOU",
-      "status": "Active",
+      "status": "Inactive",
       "active": true
     },
     "11766": {
@@ -101685,7 +101685,7 @@
       "name": "Nikko Remigio",
       "position": "WR",
       "team": "HOU",
-      "status": "Active"
+      "status": "Inactive"
     },
     {
       "id": "8107",
